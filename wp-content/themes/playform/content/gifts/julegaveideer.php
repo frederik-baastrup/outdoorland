@@ -6,6 +6,7 @@ return [
 	'seo_title'   => 'Julegaver til friluftsmennesket {year} → {n} gaveidéer til naturelskeren',
 	'description' => 'Find julegaver til alle, der elsker friluftsliv: vandrestøvler, soveposer, fiskegrej, stormkøkken og små pakkegaver – sorteret efter modtager og budget.',
 	'occasion'    => 'jul',
+	'aliases'     => [ 'julegaver-til-friluftsmennesket' ],
 	'hub'         => true,
 	'order'       => 0,
 	'intro'       => '<p>Leder du efter en julegave til en, der elsker at være ude? Her har vi samlet idéer til vandrere, campister, lystfiskere og jægere – fra små gaver til pakkeleg til den store gave under træet. Vælg efter modtager eller budget, og se varer, der er på lager hos de butikker, vi samarbejder med.</p><p>Priserne opdateres hver dag. Du køber hos butikken – vi viser dig vejen derhen.</p>',

@@ -31,5 +31,5 @@ return [
 		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt hos butikken, og deres sidste bestillingsdato før jul står på deres egne sider. Bestil i god tid, især hvis gaven er stor som et telt eller skal sendes til en anden adresse.' ],
 		[ 'Kan julegaven byttes efter jul?', 'Butikkernes regler for bytte er forskellige, og vilkårene står hos den enkelte butik. Mange giver forlænget bytteret på julegaver, men det skal du tjekke, før du bestiller. Gem ordrebekræftelsen, så soveposen eller teltet kan byttes, hvis det er nødvendigt, og at varen er uåbnet eller ubrugt.' ],
 	],
-	'related'     => [ 'julegave-til-ham', 'julegave-til-hende', 'julegave-til-vandreren', 'julegaver-til-friluftsmennesket' ],
+	'related'     => [ 'julegave-til-ham', 'julegave-til-hende', 'julegave-til-vandreren', 'julegaveideer' ],
 ];
