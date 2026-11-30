@@ -59,19 +59,19 @@ HTML,
 			'less'    => [ 'Dig, der har brug for mange størrelser at vælge imellem' ],
 		],
 		[
-			'ean'     => '7054977828214',
-			'eans'    => [ '7054977828221' ],
-			'price'   => 649,
-			'name'    => 'Viking Urban Explorer Mid GTX',
+			'ean'     => '8057963417750',
+			'eans'    => [ '8057963417767', '8057963417774', '8057963417798', '8057963417804', '8057963417811', '8057963417828', '8057963417835', '8057963417859', '8057963417866' ],
+			'price'   => 932,
+			'name'    => 'Scarpa Moraine Mid Pro GTX Herre',
 			'role'    => 'Bedst med Gore-Tex',
 			'reviews' => [],
-			'verdict' => 'Allround vandre- og trekkingsko med Gore-Tex, let foring og forstærket hæl i str. 42-47.',
+			'verdict' => 'Alsidig og komfortabel vandrestøvle til herre med Gore-Tex – god som første par og stærk nok til den rutinerede vandrer.',
 			'why'     => <<<'HTML'
-<p>Viking Urban Explorer Mid GTX er en all round-støvle til vandring og trekking med Gore-Tex. Den har let foring, forstærket hæl og klassisk snørelukning, og skaftet er mellemhøjt.</p>
-<p>Den fås i størrelse 42-47, så den er et godt valg for dig med herrefødder. Brug den på stier, i skov og til dagture med den lette rygsæk.</p>
+<p>Scarpa Moraine Mid Pro GTX er udviklet specielt til mænd og er tænkt som en indgang til vandring, men den er også et alsidigt bud til dig, der allerede har mange kilometer i benene. Den er teknisk solid og komfortabel, og skaftet er mellemhøjt, så anklen får støtte på stien.</p>
+<p>Gore-Tex holder vandet ude, når græsset er vådt, og stien er mudret. Den fås i mange herrestørrelser, så der er god chance for at finde et par, der sidder rigtigt.</p>
 HTML,
-			'good'    => [ 'Herre i størrelse 42-47', 'Vandring og trekking', 'Vådt vejr' ],
-			'less'    => [ 'Dig, der bruger under 42 i sko' ],
+			'good'    => [ 'Herre, der vil have Gore-Tex', 'Første par eller erfaren vandrer', 'Vådt vejr' ],
+			'less'    => [ 'Mindre budget – den er den dyreste i guiden' ],
 		],
 		[
 			'ean'     => '5045279087395',

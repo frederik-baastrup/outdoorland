@@ -28,18 +28,18 @@ HTML,
 			'less'    => [ 'Fjeldture og hårdt vejr' ],
 		],
 		[
-			'ean'     => '4001690102902',
-			'price'   => 489,
-			'name'    => 'High Peak Vision 3 Pop Up',
-			'role'    => 'Hurtigst at slå op',
+			'ean'     => '5045279534981',
+			'price'   => 499,
+			'name'    => 'Trespass Beatnik 2',
+			'role'    => 'Letvægtsvalget',
 			'reviews' => [],
-			'verdict' => 'Kompakt pop up-telt til 2-3 personer, der står klar på ingen tid, når I ankommer til festivalpladsen.',
+			'verdict' => 'Let festivaltelt til to på 1,8 kg med 1.500 mm vandsøjle, tapede sømme og hurtig opsætning.',
 			'why'     => <<<'HTML'
-<p>High Peak Vision 3 er teltet til dig, der hellere vil i gang med festen end bruge tid på stænger og vejledninger. Som pop up-telt folder det sig næsten selv ud, så du hurtigt kan pløkke det fast og komme videre.</p>
-<p>Der er plads til to personer med bagage eller tre, der ligger tæt. Teltet er kompakt, så det er nemt at have med i bilen eller på vej fra parkeringspladsen til campingområdet.</p>
+<p>Trespass Beatnik 2 er lavet til festival og til dig, der skal slæbe teltet fra parkeringspladsen til campingområdet sammen med alt det andet. Det vejer kun 1,8 kg og pakker kompakt, så det fylder ikke meget i bilen eller på ryggen.</p>
+<p>Der er plads til to personer, og opsætningen går hurtigt, så du kan komme i gang med festivalen. Oversejlet har 1.500 mm vandsøjle og tapede sømme – nok til en sommerbyge, men tag gerne en ekstra presenning med, hvis prognosen lover mange våde dage.</p>
 HTML,
-			'good'    => [ 'Hurtig opsætning', 'Festival og weekendcamping', 'Dig, der aldrig har slået telt op før' ],
-			'less'    => [ 'Lange ture med teltet på ryggen' ],
+			'good'    => [ 'Festival for to', 'Dig, der vil have et let telt', 'Hurtig opsætning' ],
+			'less'    => [ 'Mange dage med kraftig regn' ],
 		],
 		[
 			'ean'     => '4001690101646',

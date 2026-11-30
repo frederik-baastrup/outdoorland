@@ -44,16 +44,17 @@ HTML,
 			'less'    => [ 'Lavt budget' ],
 		],
 		[
-			'ean'     => '5709388149299',
-			'price'   => 2478,
-			'name'    => 'Outwell Arctic Chill 50',
+			'ean'     => '5740031303521',
+			'price'   => 2599,
+			'name'    => 'Isabella Kompressorkøleboks 40L',
 			'role'    => 'Mest køl for pengene',
 			'reviews' => [],
-			'verdict' => 'Kompressordrevet køleboks på 50 liter til en pris, der er til at have med at gøre.',
+			'verdict' => 'Kompressorkøleboks på 40 liter, som du styrer fra displayet på boksen eller fra en app på telefonen.',
 			'why'     => <<<'HTML'
-<p>Arctic Chill 50 giver dig kompressorkøling og 50 liters plads til betydeligt mindre end topmodellen. Den er et oplagt alternativ til et lille gaskøleskab i telt eller forhus, når du har strøm fra bilen eller campingpladsen.</p>
+<p>Isabellas kompressorkøleboks giver dig 40 liters kompressorkøling for en del mindre end topmodellen. Den er et oplagt alternativ til et lille gaskøleskab i telt eller forhus, når du har strøm fra bilen eller campingpladsen.</p>
+<p>Du kan tænde og slukke og justere temperaturen på det indbyggede display – eller fra telefonen via den tilhørende app, så du kan holde øje med kølingen uden at åbne låget.</p>
 HTML,
-			'good'    => [ 'Campingferie med strøm på pladsen', 'Mange drikkevarer' ],
+			'good'    => [ 'Campingferie med strøm på pladsen', 'Dig, der vil styre temperaturen fra telefonen' ],
 			'less'    => [ 'Steder helt uden strøm' ],
 		],
 		[

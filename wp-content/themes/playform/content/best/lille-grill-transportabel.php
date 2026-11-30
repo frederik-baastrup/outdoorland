@@ -28,19 +28,18 @@ HTML,
 			'less'    => [ 'Store selskaber' ],
 		],
 		[
-			'ean'     => '077924030062',
-			'price'   => 1299,
-			'name'    => 'Weber Go-Anywhere gasgrill',
-			'role'    => 'Klassikeren fra Weber',
+			'ean'     => '8720165898350',
+			'price'   => 1218,
+			'name'    => 'NomadiQ Compact bærbar gasgrill',
+			'role'    => 'Bedst sammenklappelig',
 			'reviews' => [],
-			'verdict' => 'Bærbar gasgrill fra Weber med regulator i kassen og 10 års garanti på låg og balje.',
+			'verdict' => 'Let og sammenklappelig gasgrill, der er nem at bruge og lavet til at tage med overalt.',
 			'why'     => <<<'HTML'
-<p>Weber Go-Anywhere er bygget til netop det, navnet lover: grillmad, hvor du end er. Den praktiske størrelse gør den nem at tage med på tur, og den varmer op på et øjeblik, så du ikke står og venter, når sulten melder sig ved stranden eller på campingpladsen.</p>
-<p>Håndtagene gør den nem at bære, og de har varmeskjold, så du kan flytte den uden at brænde fingrene. Regulatoren følger med i kassen, så du kan gå i gang med det samme. Grillen vejer 7,4 kg.</p>
-<p>Weber giver 10 års garanti på låg og balje, 5 år på håndtagene og 2 år på resten. Det er god ro i maven, når grillen skal tåle mange ture.</p>
+<p>NomadiQ Compact er til dig, der vil have et lille udekøkken med på tur uden at give plads til en klassisk grill. Den er en letvægts gasgrill, der klappes sammen, når du er færdig, så den er hurtig at pakke ned i bilen, cykeltasken eller ved siden af fiskegrejet.</p>
+<p>Grillen er tænkt til camping, cykelture, vandring og fisketure, og den er enkel at betjene. Fordi den kører på gas, slipper du for at vente på gløder og for at tage aske med hjem.</p>
 HTML,
-			'good'    => [ 'Bilen og campingpladsen', 'Dig, der vil have lang garanti', 'Hurtig opvarmning' ],
-			'less'    => [ 'Rygsækken – den vejer 7,4 kg' ],
+			'good'    => [ 'Camping og fisketure', 'Dig, der vil have en grill, der fylder lidt', 'Hurtig grillmad uden kul' ],
+			'less'    => [ 'Store selskaber' ],
 		],
 		[
 			'ean'     => '6001773120531',

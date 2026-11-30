@@ -57,17 +57,17 @@ HTML,
 			'less'    => [ 'Lange vandreture, hvor hver gram tæller' ],
 		],
 		[
-			'ean'     => '5709388105035',
-			'price'   => 710,
-			'name'    => 'Outwell Tally Lake',
+			'ean'     => '5709388078780',
+			'price'   => 822,
+			'name'    => 'Outwell Grenada Lake',
 			'role'    => 'Mest komfort',
 			'reviews' => [],
-			'verdict' => 'Stol fra Outwells Relax Range, som er mærkets mest luksuriøse serie af mobile campingmøbler.',
+			'verdict' => 'Polstret campingstol fra Outwells Relax Range – mærkets mest eksklusive serie af campingmøbler.',
 			'why'     => <<<'HTML'
-<p>Outwell Tally Lake er til dig, der ser camping som hygge og vil sidde rigtig godt. Den indgår i Outwells Relax Range, som er mærkets mest luksuriøse serie af mobile campingmøbler, og den er lavet til lange ophold i stolen.</p>
-<p>Det er et godt valg til campingvognen, forteltet og sommerhuset, hvor vægten ikke betyder så meget, og siddekomforten gør hele forskellen.</p>
+<p>Outwell Grenada Lake er til dig, der ser camping som hygge og vil sidde rigtig godt. Stolen hører til Outwells Relax Range, som er mærkets mest eksklusive serie, og den har tyk polstring på både sæde og ryg, så den er lavet til lange ophold.</p>
+<p>Det gør den til et godt valg til campingvognen, forteltet og sommerhuset, hvor vægten ikke betyder så meget, og hvor siddekomforten gør hele forskellen en kølig aften.</p>
 HTML,
-			'good'    => [ 'Campingvogn og fortelt', 'Dig, der sidder længe', 'Stolen, der skal være bedre end hjemme' ],
+			'good'    => [ 'Campingvogn og fortelt', 'Dig, der sidder længe', 'Dig, der vil have en blød, polstret stol' ],
 			'less'    => [ 'Rygsæksture og små bagagerum' ],
 		],
 		[
