@@ -1,0 +1,103 @@
+<?php
+/**
+ * Købsguide: køleboks. Fakta kun fra butikkernes produktdata.
+ */
+defined( 'ABSPATH' ) || exit;
+
+return [
+	'slug'     => 'bedste-koelebox',
+	'keyword'  => 'køleboks',
+	'title'    => 'Køleboks: Vores bud på de 5 bedste kølebokse til camping, fisketur og sommerhus',
+	'excerpt'  => 'Passiv eller elektrisk, lille eller stor? Her er vores bud på de 5 bedste kølebokse til camping og friluftsliv fra de butikker, vi samarbejder med.',
+	'more_cat' => 'koeletasker',
+	'intro'    => <<<'HTML'
+<p>Kold drikke og frisk mad gør en tur til en fornøjelse. Uden en god køleboks ender madpakken lunken, og mælken bliver sur, før du har fået kaffen i kog. Men en køleboks er ikke bare en køleboks: Nogle holder på kulden med tyk isolering, andre trækker strøm fra bilens 12 volt-udtag, og størrelserne spænder fra en lille kasse til frokosten til en stor model til hele campingugen.</p><p>Her har vi samlet fem kølebokse, der dækker forskellige behov: den lille til fisketur og strand, den store passive til udflugter, to elektriske modeller til dig, der har strøm i bilen, og en robust boks til flere dage. Valgene bygger på butikkernes produktdata og vores vurdering af, hvad der gør en køleboks god i praksis.</p>
+HTML,
+	'picks'    => [
+		[
+			'ean'     => '8720938605499',
+			'price'   => 599,
+			'name'    => 'Steamy Cool 28',
+			'role'    => 'Bedst samlet',
+			'reviews' => [],
+			'verdict' => 'Passiv køleboks med 3-lags isolering til udflugter og til at holde fangsten kold og frisk.',
+			'why'     => <<<'HTML'
+<p>Steamy Cool 28 er en køleboks, der er oplagt til udflugter i det fri eller til at holde din fangst kold og frisk. Den er lavet i et robust design med 3-lags isolering, som holder godt på kulden, og med et særligt design i bunden.</p>
+<p>Modellen er stor nok til familieudflugten, men ikke så stor, at den fylder hele bagagerummet. Den kræver ingen strøm, så du kan bruge den overalt, så længe du har køleelementer eller is med.</p>
+HTML,
+			'good'    => [ 'Familieudflugter og strand', 'Fisketur og campingweekend', 'Dig, der ikke har strøm i bilen' ],
+			'less'    => [ 'Dig, der vil have aktiv køling uden køleelementer' ],
+		],
+		[
+			'ean'     => '8720938605437',
+			'price'   => 369,
+			'name'    => 'Steamy Classy 12',
+			'role'    => 'Bedst til prisen',
+			'reviews' => [],
+			'verdict' => 'Kompakt kølekasse med isolerende låg og sider samt rumdeler, til fisketur, picnic og strand.',
+			'why'     => <<<'HTML'
+<p>Steamy Classy er en kompakt kølekasse, som passer til fisketuren, picnicen i det fri og turen til stranden i sommervarmen. Den har isolerende låg og sider, så du kan holde både fangst og drikkevarer kolde, og en rumdeler, der hjælper dig med at holde orden.</p>
+<p>Modellen 12 er den lille af slagsen og fylder derfor ikke meget i bilen eller på båden. Den er et godt valg, hvis du mest skal have drikke og frokost til en eller to personer, og den er blandt de billigste i guiden.</p>
+HTML,
+			'good'    => [ 'Fisketur og strand', 'Picnic til to', 'Dig, der vil have en lille og billig boks' ],
+			'less'    => [ 'Store grupper og flere dages ophold' ],
+		],
+		[
+			'ean'     => '5709388147912',
+			'price'   => 592,
+			'name'    => 'Easy Camp Arctic Bluebell 12V/230V',
+			'role'    => 'Bedst som elektrisk til prisen',
+			'reviews' => [],
+			'verdict' => 'Elektrisk køleboks, der kan køre på både 12 volt og 230 volt, til bilen og campingpladsen.',
+			'why'     => <<<'HTML'
+<p>Easy Camp Arctic Bluebell er en elektrisk køleboks, der kan tilsluttes både 12 volt og 230 volt. Det betyder, at du kan køre den fra bilens strømudtag på vejen og fra almindelig stikkontakt på campingpladsen eller i sommerhuset.</p>
+<p>En elektrisk boks giver mulighed for at holde en jævn temperatur uden at skulle købe is eller køleelementer undervejs. Den er et godt valg for dig, der kører langt, og som vil have maden kold fra dørtærsklen til teltet.</p>
+HTML,
+			'good'    => [ 'Biltur og campingplads', 'Dig, der vil undgå køleelementer', 'Sommerhuset' ],
+			'less'    => [ 'Steder uden strøm, hvor en passiv køleboks er nemmere' ],
+		],
+		[
+			'ean'     => '4251702501494',
+			'price'   => 1031,
+			'name'    => 'Zorn 29 L 12/230 V/USB',
+			'role'    => 'Bedst med USB og 29 liter',
+			'reviews' => [],
+			'verdict' => 'Elektrisk køleboks på 29 liter, der kan tilsluttes 12 volt, 230 volt og USB.',
+			'why'     => <<<'HTML'
+<p>Zorn 29 L er en elektrisk køleboks med et rumindhold på 29 liter. Den kan sluttes til 12 volt, 230 volt og USB, så du har flere muligheder for strøm, alt efter hvor du befinder dig.</p>
+<p>Størrelsen på 29 liter gør den velegnet til en lille familie på ferie, hvor du skal have mælk, pålæg og drikke med. Det er et valg til dig, der bruger køleboksen ofte, og som vil have mere fleksibilitet end en passiv model.</p>
+HTML,
+			'good'    => [ 'Længere bilture og ferier', 'Dig, der vil have flere strømmuligheder', 'Små familier' ],
+			'less'    => [ 'Dig, der vil have en meget billig og enkel boks' ],
+		],
+		[
+			'ean'     => '1200185026539',
+			'price'   => 1422,
+			'name'    => 'Stanley Easy-Carry 26 L',
+			'role'    => 'Bedst til flere dage',
+			'reviews' => [],
+			'verdict' => 'Robust passiv køleboks på 26 liter til camping, festival og sommerhusliv, udviklet til at holde mad frisk og drikke kold over flere dage.',
+			'why'     => <<<'HTML'
+<p>Stanley Easy-Carry Outdoor Cooler på 26 liter er udviklet til campingture, festivaler, sommerhusliv og lange dage i det fri. Når weekenden tilbringes udendørs, er det rart at vide, at maden holder sig frisk, og drikken kold, selv efter flere dage.</p>
+<p>Stanley er kendt for robust udstyr, og Easy-Carry-serien er netop bygget til at blive båret med og brugt hårdt. Det er den dyreste i guiden, men også den boks, du kan stole mest på, hvis turen varer flere dage.</p>
+HTML,
+			'good'    => [ 'Campingture på flere dage', 'Festival og sommerhus', 'Dig, der vil have en robust boks' ],
+			'less'    => [ 'Dig, der leder efter en billig kasse til en enkelt dagstur' ],
+		],
+	],
+	'guide'    => <<<'HTML'
+<h2>Sådan vælger du en køleboks</h2><p>Forskellen på en god og en dårlig køleboks mærker du først, når solen står højt, og maden skal holde sig kold. Her er de vigtigste punkter at tænke over.</p><h3>Passiv eller elektrisk</h3><p>En passiv køleboks bruger isolering og køleelementer eller is til at holde kulden. Den kræver ingen strøm, er enkel og passer til udflugter og dagsture. En elektrisk køleboks kan køre på 12 volt fra bilen eller 230 volt fra en stikkontakt og kan holde en jævn temperatur uden is. Den er en fordel på lange ture og på campingpladsen med strøm, men koster mere og kræver, at du har en strømkilde.</p><h3>Størrelse</h3><p>Tænk på, hvor mange I er, og hvor længe turen varer. En lille boks på 12 liter passer til en eller to personer på en dag. 25 til 30 liter er et godt udgangspunkt for en lille familie på weekendtur. Til længere ophold er større modeller nødvendige, men de fylder og vejer mere, både tomme og fyldte.</p><h3>Isolering</h3><p>Tykke vægge og et tætsluttende låg er afgørende for, hvor længe kulden holder. Modeller med flere lag isolering holder typisk bedre på kulden end tyndere kasser. Åbn kun køleboksen, når du skal bruge noget, og stil den i skygge.</p><h3>Håndtering og robusthed</h3><p>Hænder og håndtag betyder noget, når boksen er fyldt. Hjul eller bærestropper gør det lettere at flytte den. Vil du bruge boksen på båd eller i terræn, så vælg en robust model, der tåler stød.</p><h3>Pakketips</h3><p>Forkøl både boks og indhold, før du pakker. Læg tunge ting nederst og det, du skal bruge først, øverst. Fyld hulrum, så luften ikke cirkulerer, og brug køleelementer i bunden og i toppen.</p><p>Se alle <a href="/friluftskoekken/koeletasker/">køletasker, kølebokse og køleskabe</a>, og se også vores guide til et <a href="/gaskoeleskab/">gaskøleskab</a>.</p>
+HTML,
+	'faq'      => [
+		[ 'Hvad er den bedste køleboks til camping?', 'Til camping med strøm er en elektrisk køleboks god, mens en passiv boks med god isolering er bedst uden strøm. Vælg en størrelse, der passer til antal personer og antal dage.' ],
+		[ 'Hvor længe holder en køleboks kulden?', 'Det afhænger af isoleringen, udendørstemperaturen og hvor ofte du åbner den. En køleboks med tyk isolering kan holde kulden i flere dage, mens en lille kasse typisk klarer en dag.' ],
+		[ 'Hvad er forskellen på en passiv og en elektrisk køleboks?', 'En passiv køleboks bruger is eller køleelementer og kræver ingen strøm. En elektrisk køleboks tilsluttes 12 volt eller 230 volt og holder en jævn temperatur.' ],
+		[ 'Hvor stor en køleboks skal jeg vælge?', 'En lille boks på omkring 12 liter passer til en til to personer på en dag, mens 25 til 30 liter passer til en lille familie på weekendtur. Til længere ture skal du op i større størrelser.' ],
+		[ 'Kan en køleboks køre på bilens 12 volt?', 'Ja, de elektriske modeller kan tilsluttes bilens 12 volt-udtag. Tjek, at boksen kan slukkes, så den ikke tømmer bilens batteri, når motoren er slukket.' ],
+		[ 'Hvordan holder jeg maden koldest muligt?', 'Forkøl boksen og maden, brug køleelementer, og stil boksen i skygge. Åbn den så sjældent som muligt, og fyld hulrum ud.' ],
+		[ 'Skal en køleboks have køleelementer?', 'Ja, hvis den er passiv, har du brug for køleelementer eller is for at få kulden. En elektrisk boks kan køle uden, men kan også bruge dem som ekstra sikkerhed.' ],
+		[ 'Hvordan rengør jeg en køleboks?', 'Vask den med mild sæbe og varmt vand, og lad den tørre med låget åbent. Det forhindrer lugt og skimmel.' ],
+		[ 'Hvad er en kompressor-køleboks?', 'En kompressor-køleboks er elektrisk og køler som et lille køleskab. Den kan holde en lav temperatur uafhængigt af udendørstemperaturen, men koster mere.' ],
+		[ 'Kan jeg bruge en køleboks til at holde mad varm?', 'Mange kølebokse kan også holde varm mad varm i en kortere periode, fordi isoleringen virker begge veje. Tjek producentens anvisninger, før du bruger den sådan.' ],
+	],
+];
