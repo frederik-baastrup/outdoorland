@@ -30,7 +30,7 @@ HTML,
 		],
 		[
 			'ean'     => '7331090390225',
-			'price'   => 199,
+			'price'   => 299,
 			'name'    => 'Pinewood Daypack 22L',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

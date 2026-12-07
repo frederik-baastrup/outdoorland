@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7392158958252',
-			'price'   => 175,
+			'price'   => 199,
 			'name'    => 'Fjällräven Rain Cover 20–35 L',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -30,7 +30,7 @@ HTML,
 		],
 		[
 			'ean'     => '5714806001769',
-			'price'   => 79,
+			'price'   => 99,
 			'name'    => 'Helios Regnslag 35 L',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

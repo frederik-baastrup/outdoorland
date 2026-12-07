@@ -29,7 +29,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709388137579',
-			'price'   => 461,
+			'price'   => 649,
 			'name'    => 'Robens HybridCore 80',
 			'role'    => 'Bedst isoleret',
 			'reviews' => [],

@@ -72,7 +72,7 @@ HTML,
 		],
 		[
 			'ean'     => '7318860191237',
-			'price'   => 480,
+			'price'   => 499,
 			'name'    => 'Silva 58 Kayak',
 			'role'    => 'Til kajakken',
 			'reviews' => [],

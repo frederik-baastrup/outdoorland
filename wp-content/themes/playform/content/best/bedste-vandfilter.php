@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0604375214026',
-			'price'   => 449,
+			'price'   => 476,
 			'name'    => 'Katadyn BeFree 1,0 L',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -80,7 +80,7 @@ HTML,
 			'verdict' => 'Professionelt rensesystem med filtrering i tre trin, lavet til ekspeditioner, basecamp og stærkt forurenede vandkilder.',
 			'why'     => <<<'HTML'
 <p>Katadyn Explorer Pro Purifier hører til i den tunge ende af guiden. Det er et professionelt system til vandrensning, som Katadyn har udviklet til krævende ekspeditioner, til brug i en basecamp og til længere ophold, hvor vandkilderne er stærkt forurenede. Vandet renses i tre trin i stedet for ét.</p>
-<p>Det er altså ikke filteret til en weekend i Rold Skov. Det giver mening, hvis du rejser langt væk, bor i lejr i længere tid, eller vil have et solidt system liggende til nødsituationer, hvor du ikke kan vælge, hvilket vand du får. Til almindelige ture i Norden er en af de lettere modeller i guiden nok.</p>
+<p>Det er altså ikke filteret til en weekend i Rold Skov. Det giver mening, hvis du rejser langt væk, bor i lejr i længere tid, eller vil have et solidt system liggende til nødsituationer, hvor du ikke kan vælge, hvilket vand du får. Til almindelige ture i Norden er en af de lettere modeller i guiden nok, og skal du kun rense vand til dig selv på en rejse, findes der også purifier-flasker til en brøkdel af prisen. Pumpen her er til dig, der skal forsyne en hel lejr.</p>
 HTML,
 			'good'    => [ 'Ekspeditioner og lange rejser', 'Basecamp og længere ophold', 'Stærkt forurenede vandkilder' ],
 			'less'    => [ 'Lavt budget', 'Korte ture i Danmark' ],

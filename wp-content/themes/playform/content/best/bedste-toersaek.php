@@ -58,7 +58,7 @@ HTML,
 		],
 		[
 			'ean'     => '5031863596978',
-			'price'   => 183,
+			'price'   => 184,
 			'name'    => 'Lifeventure Storm Dry Bag 10 L',
 			'role'    => 'Bedst til hårdt brug',
 			'reviews' => [],

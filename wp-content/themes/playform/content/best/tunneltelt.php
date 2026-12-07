@@ -15,7 +15,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5703384121488',
-			'price'   => 3229,
+			'price'   => 3654,
 			'name'    => 'Nordisk Oppland 4 PU',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -45,7 +45,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709388157133',
-			'price'   => 1254,
+			'price'   => 1252,
 			'name'    => 'Easy Camp Pasvik 3',
 			'role'    => 'Bedst til tre',
 			'reviews' => [],

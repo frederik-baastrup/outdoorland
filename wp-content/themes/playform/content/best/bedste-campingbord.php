@@ -72,7 +72,7 @@ HTML,
 		],
 		[
 			'ean'     => '0811666036117',
-			'price'   => 1527,
+			'price'   => 1528,
 			'name'    => 'Nemo Moonlander Dual Height Table',
 			'role'    => 'Bedst til kompakt pakning',
 			'reviews' => [],

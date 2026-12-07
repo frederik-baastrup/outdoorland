@@ -44,7 +44,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709388159182',
-			'price'   => 8636,
+			'price'   => 8148,
 			'name'    => 'Outwell Florida 5 lufttelt',
 			'role'    => 'Hurtigst at slå op',
 			'reviews' => [],

@@ -58,7 +58,7 @@ HTML,
 		],
 		[
 			'ean'     => '4779022925337',
-			'price'   => 19998,
+			'price'   => 19999,
 			'name'    => 'Pulsar Thermion 2 XQ35 Pro',
 			'role'    => 'Bedst til præcision',
 			'reviews' => [],

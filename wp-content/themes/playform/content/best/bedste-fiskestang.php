@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5707549491560',
-			'price'   => 630,
+			'price'   => 699,
 			'name'    => 'Westin W2 Spin 8,1 fod 3-15 g',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

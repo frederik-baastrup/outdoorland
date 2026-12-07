@@ -59,7 +59,7 @@ HTML,
 		],
 		[
 			'ean'     => '0763332070713',
-			'price'   => 309,
+			'price'   => 349,
 			'name'    => 'Klean Kanteen TKPro 0,75 L',
 			'role'    => 'Bedst plastfri',
 			'reviews' => [],

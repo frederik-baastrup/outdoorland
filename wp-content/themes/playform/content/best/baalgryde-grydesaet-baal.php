@@ -15,7 +15,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7330033903980',
-			'price'   => 349,
+			'price'   => 373,
 			'name'    => 'Primus CampFire Pot 5 L',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -60,7 +60,7 @@ HTML,
 		],
 		[
 			'ean'     => '7315085012521',
-			'price'   => 179,
+			'price'   => 175,
 			'name'    => 'Trangia Billy 2,5 L',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

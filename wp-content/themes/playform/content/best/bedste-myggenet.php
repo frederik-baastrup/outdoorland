@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5031863370004',
-			'price'   => 252,
+			'price'   => 253,
 			'name'    => 'Lifesystems Micronet Single',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -72,7 +72,7 @@ HTML,
 		],
 		[
 			'ean'     => '9327868067787',
-			'price'   => 128,
+			'price'   => 129,
 			'name'    => 'Sea to Summit Ultra-Fine Mesh Headnet',
 			'role'    => 'Billigst',
 			'reviews' => [],

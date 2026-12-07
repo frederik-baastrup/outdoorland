@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0043178174449',
-			'price'   => 411,
+			'price'   => 412,
 			'name'    => 'Daiwa 23 Ninja LT 2500',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

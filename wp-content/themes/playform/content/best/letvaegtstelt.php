@@ -15,7 +15,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0811666036933',
-			'price'   => 3754,
+			'price'   => 3856,
 			'name'    => 'NEMO Hornet Elite OSMO 2P',
 			'role'    => 'Lettest til to',
 			'reviews' => [],
@@ -30,7 +30,7 @@ HTML,
 		],
 		[
 			'ean'     => '0811666036926',
-			'price'   => 3379,
+			'price'   => 3452,
 			'name'    => 'NEMO Hornet Elite OSMO 1P',
 			'role'    => 'Lettest solo',
 			'reviews' => [],

@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0850003383354',
-			'price'   => 2140,
+			'price'   => 2328,
 			'name'    => 'BioLite FirePit+',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -31,7 +31,7 @@ HTML,
 		],
 		[
 			'ean'     => '4250435742204',
-			'price'   => 2252,
+			'price'   => 2249,
 			'name'    => 'Petromax Tyropit',
 			'role'    => 'Mest stemning',
 			'reviews' => [],

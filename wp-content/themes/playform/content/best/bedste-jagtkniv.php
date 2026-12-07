@@ -68,7 +68,7 @@ HTML,
 		],
 		[
 			'ean'     => '4045011152047',
-			'price'   => 599,
+			'price'   => 649,
 			'name'    => 'Outdoor Edge Swingblade',
 			'role'    => 'Bedst til brækning',
 			'reviews' => [],

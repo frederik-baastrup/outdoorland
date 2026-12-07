@@ -15,7 +15,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0811666036926',
-			'price'   => 3379,
+			'price'   => 3452,
 			'name'    => 'NEMO Hornet Elite OSMO 1P',
 			'role'    => 'Lettest',
 			'reviews' => [],
@@ -60,7 +60,7 @@ HTML,
 		],
 		[
 			'ean'     => '5703384084264',
-			'price'   => 539,
+			'price'   => 538,
 			'name'    => 'Grand Canyon Apex 1',
 			'role'    => 'Billigst til én',
 			'reviews' => [],

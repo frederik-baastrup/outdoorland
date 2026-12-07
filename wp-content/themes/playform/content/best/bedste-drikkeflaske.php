@@ -44,7 +44,7 @@ HTML,
 		],
 		[
 			'ean'     => '0763332080521',
-			'price'   => 159,
+			'price'   => 249,
 			'name'    => 'Klean Kanteen Classic Flip Seal Sport 800 ml',
 			'role'    => 'Bedst i rustfrit stål',
 			'reviews' => [],

@@ -44,7 +44,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709388090171',
-			'price'   => 147,
+			'price'   => 148,
 			'name'    => 'Robens Custer',
 			'role'    => 'Billigst',
 			'reviews' => [],

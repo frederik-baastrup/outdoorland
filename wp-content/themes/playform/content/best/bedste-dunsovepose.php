@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5709388160133',
-			'price'   => 1595,
+			'price'   => 2350,
 			'name'    => 'Robens Serac 600 -14°C Long',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -30,7 +30,7 @@ HTML,
 		],
 		[
 			'ean'     => '4897028447261',
-			'price'   => 1455,
+			'price'   => 1456,
 			'name'    => 'JR Gear Down 550 -5°C',
 			'role'    => 'Billigst',
 			'reviews' => [],

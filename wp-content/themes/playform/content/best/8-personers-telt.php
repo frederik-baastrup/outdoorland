@@ -44,7 +44,7 @@ HTML,
 		],
 		[
 			'ean'     => '5703384087746',
-			'price'   => 2279,
+			'price'   => 2200,
 			'name'    => 'Grand Canyon Indiana 8',
 			'role'    => 'Bedste tipitelt',
 			'reviews' => [],

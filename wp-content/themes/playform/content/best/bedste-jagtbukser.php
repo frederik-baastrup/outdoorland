@@ -68,7 +68,7 @@ HTML,
 		],
 		[
 			'ean'     => '5702827226582',
-			'price'   => 1280,
+			'price'   => 1599,
 			'name'    => 'Deerhunter Game Pro Light',
 			'role'    => 'Til aktiv jagt',
 			'reviews' => [],

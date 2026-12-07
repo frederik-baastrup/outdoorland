@@ -16,7 +16,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '6410412869265',
-			'price'   => 362,
+			'price'   => 402,
 			'name'    => 'Mustang Caravan',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
@@ -30,7 +30,7 @@ HTML,
 		],
 		[
 			'ean'     => '6001773120531',
-			'price'   => 1202,
+			'price'   => 1254,
 			'name'    => 'Cadac Safari Chef 30 HP DeLuxe',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

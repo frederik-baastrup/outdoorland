@@ -60,7 +60,7 @@ HTML,
 		],
 		[
 			'ean'     => '5709388157133',
-			'price'   => 1254,
+			'price'   => 1252,
 			'name'    => 'Easy Camp Pasvik 3',
 			'role'    => 'Bedste tunneltelt',
 			'reviews' => [],

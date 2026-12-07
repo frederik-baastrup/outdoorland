@@ -30,7 +30,7 @@ HTML,
 		],
 		[
 			'ean'     => '7318860208744',
-			'price'   => 274,
+			'price'   => 276,
 			'name'    => 'Silva Seek 450 Recharge',
 			'role'    => 'Mest for pengene',
 			'reviews' => [],
