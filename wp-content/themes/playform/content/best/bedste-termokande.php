@@ -29,14 +29,15 @@ HTML,
 			'less'    => [ 'Store grupper, hvor 0,75 liter ikke rækker' ],
 		],
 		[
-			'ean'     => '5010576944351',
-			'price'   => 229,
-			'name'    => 'Thermos Ultralight 0,75 L',
+			'ean'     => '5010576944146',
+			'eans'    => [ '5010576944351' ],
+			'price'   => 263,
+			'name'    => 'Thermos Ultralight 0,5 L',
 			'role'    => 'Bedst til lav vægt',
 			'reviews' => [],
 			'verdict' => 'Termoflaske i en letvægtsudgave fra Thermos, som fås i to forskellige størrelser.',
 			'why'     => <<<'HTML'
-<p>Thermos Ultralight er en letvægtstermoflaske, som fås i to forskellige størrelser. Her er der tale om modellen på 0,75 liter, som ligger tæt på størrelsen på en almindelig vandflaske og dermed er nem at have med.</p>
+<p>Thermos Ultralight er en letvægtstermoflaske, som fås i to forskellige størrelser. Her er det den mindste af de to på 0,5 liter, som fylder lidt i tasken og passer til en person på dagstur.</p>
 <p>Den passer til dig, der tæller gram på vandreturen eller på cyklen, men stadig vil have varm kaffe med. Thermos er et af de mærker, mange forbinder med termoflasker, og Ultralight er mærkets bud på en model, hvor vægten har fået ekstra opmærksomhed.</p>
 HTML,
 			'good'    => [ 'Vandring og cykelture', 'Dig, der vil spare vægt', 'Solide dagture' ],

@@ -11,7 +11,7 @@ return [
 	'excerpt'  => 'Med et vandfilter kan du drikke fra bæk, sø og vandløb, uden at slæbe på flere liter vand. Her er vores bud på de 5 bedste vandfiltre fra de butikker, vi samarbejder med.',
 	'more_cat' => 'vandfilter',
 	'intro'    => <<<'HTML'
-<p>Vand er tungt, og det fylder. Hver liter vejer et kilo, og på en flerdagestur eller i en lejr med mange munde at mætte bliver det hurtigt en kæmpe byrde. Et vandfilter lader dig i stedet fylde op ved vandløbet og drikke direkte, så du kun behøver at bære det, du skal bruge i dag.</p><p>Et vandfilter er også en klog ting at have liggende til nødsituationer. Når hanen ikke virker, eller når en tur går anderledes end planlagt, giver det dig adgang til drikkevand fra de kilder, der er til stede.</p><p>Her er fem vandfiltre, der dækker de mest almindelige behov: flasken, der filtrerer direkte, den lette filterstrå, tyngdekraftsposen til lejren, filteret til de store mængder og pumpen til de mest krævende rejser.</p>
+<p>Vand er tungt, og det fylder. Hver liter vejer et kilo, og på en flerdagestur eller i en lejr med mange munde at mætte bliver det hurtigt en kæmpe byrde. Et vandfilter lader dig i stedet fylde op ved vandløbet og drikke direkte, så du kun behøver at bære det, du skal bruge i dag.</p><p>Et vandfilter er også en klog ting at have liggende til nødsituationer. Når hanen ikke virker, eller når en tur går anderledes end planlagt, giver det dig adgang til drikkevand fra de kilder, der er til stede.</p><p>Her er fem vandfiltre, der dækker de mest almindelige behov: flasken, der filtrerer direkte, den lette filterstrå, tyngdekraftsposen til lejren, filteret til de store mængder og rensesystemet til ekspeditioner og stærkt forurenede vandkilder.</p>
 HTML,
 	'picks'    => [
 		[
@@ -43,8 +43,9 @@ HTML,
 			'less'    => [ 'Store grupper og lange ophold i lejr' ],
 		],
 		[
-			'ean'     => '7640144286354',
-			'price'   => 465,
+			'ean'     => '7640144286361',
+			'eans'    => [ '7640144286354' ],
+			'price'   => 492,
 			'name'    => 'LifeStraw Peak Gravity 3 L',
 			'role'    => 'Bedst til lejren',
 			'reviews' => [],
@@ -71,17 +72,17 @@ HTML,
 			'less'    => [ 'Letvægtsture, hvor hvert gram tæller' ],
 		],
 		[
-			'ean'     => '0040818023709',
-			'price'   => 1782,
-			'name'    => 'MSR Guardian Purifier',
+			'ean'     => '0604375212923',
+			'price'   => 3563,
+			'name'    => 'Katadyn Explorer Pro Purifier',
 			'role'    => 'Til de krævende vandkilder',
 			'reviews' => [],
-			'verdict' => 'Vandrensningspumpe fra MSR, bygget til at give sikkert drikkevand – også fra de mest krævende vandkilder.',
+			'verdict' => 'Professionelt rensesystem med filtrering i tre trin, lavet til ekspeditioner, basecamp og stærkt forurenede vandkilder.',
 			'why'     => <<<'HTML'
-<p>MSR Guardian Purifier er til dig, der rejser langt væk fra hjemmet, eller som vil have et vandfilter, der er bygget til de mest krævende vandkilder. Det er en vandrensningspumpe, hvor du pumper vandet gennem apparatet i stedet for at suge eller klemme det.</p>
-<p>Det er bygget til at give sikkert drikkevand fra de mest krævende vandkilder og er nemt at bruge, og navnet Purifier fortæller, at det er lavet til at rense vandet grundigt. Det er et større og dyrere system end de andre i vores udvalg, så det er mest relevant, hvis du går på lange ekspeditioner, rejser til fjerne egne eller vil have et solidt system til nødsituationer.</p>
+<p>Katadyn Explorer Pro Purifier hører til i den tunge ende af guiden. Det er et professionelt system til vandrensning, som Katadyn har udviklet til krævende ekspeditioner, til brug i en basecamp og til længere ophold, hvor vandkilderne er stærkt forurenede. Vandet renses i tre trin i stedet for ét.</p>
+<p>Det er altså ikke filteret til en weekend i Rold Skov. Det giver mening, hvis du rejser langt væk, bor i lejr i længere tid, eller vil have et solidt system liggende til nødsituationer, hvor du ikke kan vælge, hvilket vand du får. Til almindelige ture i Norden er en af de lettere modeller i guiden nok.</p>
 HTML,
-			'good'    => [ 'Ekspeditioner og rejser', 'Nødsituationer', 'Krævende vandkilder' ],
+			'good'    => [ 'Ekspeditioner og lange rejser', 'Basecamp og længere ophold', 'Stærkt forurenede vandkilder' ],
 			'less'    => [ 'Lavt budget', 'Korte ture i Danmark' ],
 		],
 	],

@@ -15,7 +15,8 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '7323451156137',
+			'ean'     => '7323451156144',
+			'eans'    => [ '7323451156137' ],
 			'price'   => 346,
 			'name'    => 'Fjällräven Skule Kids',
 			'role'    => 'Bedst samlet',

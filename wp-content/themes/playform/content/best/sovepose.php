@@ -15,18 +15,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5709388149626',
-			'price'   => 673,
-			'name'    => 'Robens Moraine III -2°C Long',
+			'ean'     => '5709388160188',
+			'price'   => 799,
+			'name'    => 'Robens Snowfall I +2°C Long',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Alsidig fibersovepose med MicroThermo-isolering og en lang pasform til tre sæsoner.',
+			'verdict' => 'Gennemført fibersovepose i lang udgave til forårs- og sommerture, hvor vægt og pakkestørrelse betyder noget.',
 			'why'     => <<<'HTML'
-<p>Robens Moraine III er en alsidig og komfortabel sovepose til dig, der vil have pålidelig varme og fleksibilitet på turen. Den effektive MicroThermo-isolering holder på varmen, og soveposen kan pakkes lille, så den ikke fylder meget i rygsækken.</p>
-<p>Mærkningen -2 °C viser, at den er tænkt til kolde nætter i forår og efterår. Du får den i den lange udgave, som passer til dig, der er høj eller vil have lidt ekstra plads at strække benene på.</p>
+<p>Robens Snowfall I er en fibersovepose, der er bygget til ture, hvor du selv bærer det hele. Den er lavet til forår og sommer, til backpacking og cykelrejser, og vægt og pakkestørrelse har fået lige så meget opmærksomhed som komforten. Det gør den til et sikkert valg for de fleste, der vil i gang med at sove ude.</p>
+<p>Mærkningen +2 °C passer til lyse nætter og de mildere uger i skuldersæsonen. Du får den i den lange udgave, så der er plads til høje personer og til at strække benene ud i bunden af posen.</p>
 HTML,
-			'good'    => [ 'Tre-sæsonsture', 'Høje friluftsfolk', 'Dig, der vil pakke småt' ],
-			'less'    => [ 'Midvinter og arktiske forhold' ],
+			'good'    => [ 'Forårs- og sommerture', 'Backpacking og cykelrejser', 'Høje friluftsfolk' ],
+			'less'    => [ 'Midvinter og frostnætter' ],
 		],
 		[
 			'ean'     => '5703384138653',

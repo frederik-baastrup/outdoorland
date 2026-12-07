@@ -15,17 +15,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5709388159892',
-			'price'   => 554,
-			'name'    => 'Robens Pathfinder Large Light',
+			'ean'     => '5709388159915',
+			'price'   => 680,
+			'name'    => 'Robens Pilgrim Light',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Teknisk optimeret foldestol til camping, vandring og festival – komfort uden at gå på kompromis med vægt og pakkemål.',
+			'verdict' => 'Let foldestol med en stærk konstruktion, hvor komfort, vægt og holdbarhed er tænkt sammen.',
 			'why'     => <<<'HTML'
-<p>Robens Pathfinder Large Light er stolen til dig, der skal have den med mange steder hen. Den er udviklet til camping, vandreture, festivaler og andre friluftsaktiviteter, og målet har været maksimal komfort uden at give køb på hverken vægt eller pakkestørrelse.</p>
-<p>Det gør den til et godt valg, hvis du pakker bilen fuld eller vil have noget at sidde på, når du er gået et stykke fra parkeringspladsen. Modellen hedder Large, så den er bygget til dig, der gerne vil have lidt ekstra plads at sidde på.</p>
+<p>Robens Pilgrim Light er en gennemarbejdet foldestol, der skal give dig en behagelig siddeplads, uden at du betaler for det i vægt eller holdbarhed. Konstruktionen er bygget op om en meget let, men stærk ramme, så stolen er nem at bære med og samtidig tåler at blive brugt tur efter tur.</p>
+<p>Det er den alsidige stol i guiden. Den passer lige godt til campingpladsen, bålet i skoven og festivalen, og den er et godt bud, hvis du kun vil eje én stol, der kan følge med på det meste. Light i navnet viser, at vægten har haft høj prioritet.</p>
 HTML,
-			'good'    => [ 'Camping, vandreture og festivaler', 'Dig, der vil have lav vægt og lille pakkemål', 'Den, der vil have lidt ekstra plads' ],
+			'good'    => [ 'Camping, bål og festival', 'Dig, der vil have en let stol, der holder', 'Dig, der kun vil have én stol til det hele' ],
 			'less'    => [ 'Dig, der leder efter en rigtig lænestol med bagudlænet ryg' ],
 		],
 		[

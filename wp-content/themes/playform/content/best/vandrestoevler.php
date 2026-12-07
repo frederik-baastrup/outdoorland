@@ -45,18 +45,19 @@ HTML,
 			'less'    => [ 'Lange ture med tung oppakning' ],
 		],
 		[
-			'ean'     => '8806430759332',
-			'price'   => 499,
-			'name'    => 'Treksta Dovre GTX',
+			'ean'     => '0195981588385',
+			'eans'    => [ '0195981588392', '0195981588408', '0195981588286', '0195981588293', '0195981588309', '0195981588316' ],
+			'price'   => 717,
+			'name'    => 'Columbia Newton Ridge Plus II Waterproof Herre',
 			'role'    => 'Bedst til lange ture',
 			'reviews' => [],
-			'verdict' => 'Vandrestøvle med Gore-Tex, Nestfit-pasform og IST-teknologi, lavet til komfort på lange ture og ujævnt underlag.',
+			'verdict' => 'Vandtæt vandrestøvle til herre i klassisk bjergstøvlestil, lavet til komfort og beskyttelse på lange dagsture.',
 			'why'     => <<<'HTML'
-<p>Treksta Dovre GTX er støvlen til dig, der vil gå langt. Den har høj komfort, er velegnet til lange vandreture og klarer også ujævnt underlag. Den unikke Nestfit-pasform er bygget op omkring fodens anatomi for at give god komfort og mindre træthed i foden.</p>
-<p>Støvlen har Gore-Tex, så vand ikke trænger ind, og den har den prisvindende IST-teknologi. Prisen er fornuftig for en støvle med så mange detaljer.</p>
+<p>Columbia Newton Ridge Plus II Waterproof er en vandrestøvle til herre med et klassisk udtryk, der minder om de gamle bjergstøvler, men med nyere teknologi indeni. Fokus er komfort, beskyttelse og holdbarhed, og den er tænkt til de lange dagsture i bjergene og på stierne herhjemme.</p>
+<p>Den er vandtæt, så du kan gå videre, når stien bliver mudret, eller græsset er vådt af dug. Det er et godt valg, hvis du vil have en støvle, der kan klare mange timer i træk uden at være en tung fjeldstøvle.</p>
 HTML,
-			'good'    => [ 'Lange vandreture', 'Ujævnt terræn', 'Dig, der vil have Gore-Tex' ],
-			'less'    => [ 'Dig, der har brug for mange størrelser at vælge imellem' ],
+			'good'    => [ 'Lange dagsture', 'Våde stier og skovveje', 'Dig, der kan lide det klassiske udseende' ],
+			'less'    => [ 'Dig, der leder efter en dame-model' ],
 		],
 		[
 			'ean'     => '8057963417750',

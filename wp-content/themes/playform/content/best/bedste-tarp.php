@@ -29,17 +29,17 @@ HTML,
 			'less'    => [ 'Ultralet vandring, hvor hvert gram tæller' ],
 		],
 		[
-			'ean'     => '5902194521956',
-			'price'   => 345,
-			'name'    => 'Bushmen Easy Tarp 3x3',
+			'ean'     => '5902194521970',
+			'price'   => 405,
+			'name'    => 'Bushmen Easy Tarp 4x3',
 			'role'    => 'Billigst',
 			'reviews' => [],
-			'verdict' => 'Komplet tarppakke i 3 x 3 meter, hvor tilbehøret følger med, så du kan komme i gang med det samme.',
+			'verdict' => 'Tarp på 4 x 3 meter, der kommer som en samlet pakke med tilbehøret, så du kan slå den op med det samme.',
 			'why'     => <<<'HTML'
-<p>Bushmen Easy Tarp 3x3 er til dig, der skal have din første tarp og ikke vil rode rundt med at samle tilbehør. Den leveres som en komplet pakke, så du ikke skal købe snor og pløkker for sig, før du kan slå den op.</p>
-<p>Størrelsen på 3 x 3 meter giver plads til en hængekøje eller et par personer under taget, og prisen er blandt de laveste i guiden. Den er et godt valg til sommerhuset, haven, festivalen eller de første turer i skoven, hvor du finder ud af, hvordan du helst slår en tarp op.</p>
+<p>Bushmen Easy Tarp 4x3 er lavet til dig, der vil i gang uden først at skulle finde snor, pløkker og andet grej hver for sig. Tarpen kommer som en komplet pakke med det tilbehør, der skal til, så den er klar til første tur, når du pakker den ud.</p>
+<p>Med 4 x 3 meter har den en ekstra meter i den ene retning i forhold til en kvadratisk 3 x 3, og det giver mere tag over hængekøjen, bålpladsen eller campingbordet. Prisen er den laveste i guiden, så den er oplagt til sommerhuset, haven, festivalen og de første nætter i skoven.</p>
 HTML,
-			'good'    => [ 'Første tarp', 'Det lille budget', 'Sommerhus og festival' ],
+			'good'    => [ 'Første tarp', 'Det lille budget', 'Dig, der vil have lidt ekstra areal' ],
 			'less'    => [ 'Lange ture, hvor du skal bære vægten' ],
 		],
 		[
