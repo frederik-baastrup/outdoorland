@@ -1307,6 +1307,11 @@ add_action(
 			'next'         => wp_next_scheduled( 'playform_purge_excluded' ),
 			'reclass_next' => wp_next_scheduled( 'playform_reclassify' ),
 			'products'     => $wpdb->get_results( "SELECT post_status s, COUNT(*) c FROM {$wpdb->posts} WHERE post_type='product' GROUP BY post_status", ARRAY_A ),
+			'cron'         => array_map( static fn( $t, $h ) => gmdate( 'd H:i', (int) $t ) . ' ' . implode( ',', array_keys( $h ) ), array_keys( (array) _get_cron_array() ), array_values( (array) _get_cron_array() ) ),
+			'cron_lock'    => get_transient( 'doing_cron' ),
+			'img_done'     => get_option( 'playform_img_done' ),
+			'texts'        => [ get_option( 'playform_ai_texts_today' ), get_option( 'playform_ai_texts_last' ) ],
+			'wp_cron_off'  => defined( 'DISABLE_WP_CRON' ) && DISABLE_WP_CRON,
 		] );
 	},
 	1
