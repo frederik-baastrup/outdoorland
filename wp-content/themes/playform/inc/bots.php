@@ -19,6 +19,40 @@ function playform_bot_on_filter_url(): bool {
 	return (bool) preg_match( '~bot|crawl|spider|slurp~i', (string) ( $_SERVER['HTTP_USER_AGENT'] ?? '' ) );
 }
 
+/*
+ * Midlertidig CPU-log (10. dec. 2026): Outdoorland bruger ca. 40.000 CPU-sekunder i døgnet, mest kl. 2–7 om natten.
+ * Hver PHP-forespørgsel skriver én kort linje (time, robot/menneske, sidetype, CPU-ms) i uploads/playform/req/<dato>.log.
+ * Sammendraget står i ?pf_dbsize=… under 'req'. Filer over 3 dage slettes.
+ */
+$GLOBALS['playform_ru0'] = getrusage();
+register_shutdown_function(
+	static function () {
+		$r0 = $GLOBALS['playform_ru0'];
+		$r1 = getrusage();
+		$ms = (int) ( ( $r1['ru_utime.tv_sec'] - $r0['ru_utime.tv_sec'] + $r1['ru_stime.tv_sec'] - $r0['ru_stime.tv_sec'] ) * 1000
+			+ ( $r1['ru_utime.tv_usec'] - $r0['ru_utime.tv_usec'] + $r1['ru_stime.tv_usec'] - $r0['ru_stime.tv_usec'] ) / 1000 );
+		$ua = (string) ( $_SERVER['HTTP_USER_AGENT'] ?? '' );
+		if ( PHP_SAPI === 'cli' ) {
+			$who = 'cli';
+		} elseif ( preg_match( '~(Googlebot|bingbot|Applebot|DuckDuckBot|YandexBot|Baiduspider|OAI-SearchBot|ChatGPT-User|PerplexityBot|Claude-\w+|SiteGround[\w ]*|WordPress|facebookexternalhit|[\w-]*(bot|crawl|spider)[\w-]*)~i', $ua, $m ) ) {
+			$who = substr( $m[1], 0, 30 );
+		} else {
+			$who = '' === $ua ? 'tom' : 'menneske';
+		}
+		$uri  = (string) ( $_SERVER['REQUEST_URI'] ?? '' );
+		$path = parse_url( $uri, PHP_URL_PATH ) ?: '/';
+		$type = preg_match( '~^/produkt/~', $path ) ? 'produkt' : ( preg_match( '~^/wp-cron~', $path ) ? 'cron' : ( preg_match( '~^/wp-(admin|json|login)~', $path ) ? 'wp' : ( preg_match( '~^/go/~', $path ) ? 'go' : ( '/' === $path ? 'forside' : 'andet' ) ) ) );
+		if ( str_contains( $uri, '?' ) ) {
+			$type .= '?';
+		}
+		$dir = WP_CONTENT_DIR . '/uploads/playform/req';
+		if ( ! is_dir( $dir ) ) {
+			@mkdir( $dir, 0755, true ); // phpcs:ignore
+		}
+		@file_put_contents( $dir . '/' . gmdate( 'Ymd' ) . '.log', gmdate( 'H' ) . "|$who|$type|" . http_response_code() . "|$ms\n", FILE_APPEND ); // phpcs:ignore
+	}
+);
+
 if ( playform_heavy_bot() || playform_bot_on_filter_url() ) {
 	status_header( 403 );
 	// Aldrig cache: SiteGrounds cache skelner ikke mellem robotter og mennesker (en cachet 403 lukkede forsider ude, 20. nov. 2026).

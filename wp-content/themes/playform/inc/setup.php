@@ -1312,6 +1312,7 @@ add_action(
 			'img_done'     => get_option( 'playform_img_done' ),
 			'texts'        => [ get_option( 'playform_ai_texts_today' ), get_option( 'playform_ai_texts_last' ) ],
 			'wp_cron_off'  => defined( 'DISABLE_WP_CRON' ) && DISABLE_WP_CRON,
+			'req'          => playform_req_summary(),
 		] );
 	},
 	1
@@ -1362,3 +1363,32 @@ add_action(
 	},
 	50
 );
+
+
+/** Sammendrag af CPU-loggen (inc/bots.php): pr. dag og time, CPU-sekunder og antal pr. afsender og sidetype. */
+function playform_req_summary(): array {
+	$out = [];
+	foreach ( (array) glob( WP_CONTENT_DIR . '/uploads/playform/req/*.log' ) as $f ) {
+		$day = basename( $f, '.log' );
+		if ( filemtime( $f ) < time() - 3 * DAY_IN_SECONDS ) {
+			@unlink( $f ); // phpcs:ignore
+			continue;
+		}
+		$h = [];
+		$k = [];
+		foreach ( (array) file( $f, FILE_IGNORE_NEW_LINES ) as $l ) {
+			$p = explode( '|', $l );
+			if ( count( $p ) < 5 ) {
+				continue;
+			}
+			$sec          = (int) $p[4] / 1000;
+			$h[ $p[0] ]   = [ ( $h[ $p[0] ][0] ?? 0 ) + 1, round( ( $h[ $p[0] ][1] ?? 0 ) + $sec ) ];
+			$key          = $p[1] . ' ' . $p[2] . ' ' . $p[3];
+			$k[ $key ]    = [ ( $k[ $key ][0] ?? 0 ) + 1, round( ( $k[ $key ][1] ?? 0 ) + $sec, 1 ) ];
+		}
+		ksort( $h );
+		uasort( $k, static fn( $a, $b ) => $b[1] <=> $a[1] );
+		$out[ $day ] = [ 'hours' => $h, 'top' => array_slice( $k, 0, 25, true ) ];
+	}
+	return $out;
+}
