@@ -1,0 +1,39 @@
+name: Læs CPU-log (manuel)
+on: workflow_dispatch
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          set +e
+          H="$FTP_SERVER"; getent hosts "$H" >/dev/null || H=outdoorland.dk
+          for U in "$FTP_USERNAME" "${FTP_USERNAME%@*}@outdoorland.dk"; do
+            for D in outdoorland.dk/public_html frederikb12.sg-host.com/public_html; do
+              L=$(curl -sS -k --ssl-reqd --user "$U:$FTP_PASSWORD" --list-only "ftp://$H:21/$D/wp-content/uploads/playform/req/" 2>/dev/null)
+              if [ -n "$L" ]; then
+                for f in $L; do case "$f" in *.log) curl -sS -k --ssl-reqd --user "$U:$FTP_PASSWORD" "ftp://$H:21/$D/wp-content/uploads/playform/req/$f" -o "$f";; esac; done
+                break 2
+              fi
+            done
+          done
+          ls -la *.log
+          python3 - <<'PY'
+          import glob,collections
+          for f in sorted(glob.glob('*.log')):
+              h=collections.defaultdict(lambda:[0,0.0]); k=collections.defaultdict(lambda:[0,0.0]); kn=collections.defaultdict(lambda:[0,0.0])
+              for l in open(f):
+                  p=l.strip().split('|')
+                  if len(p)<5: continue
+                  s=int(p[4])/1000
+                  h[p[0]][0]+=1; h[p[0]][1]+=s
+                  key=f"{p[1]} {p[2]} {p[3]}"; k[key][0]+=1; k[key][1]+=s
+                  if 0<=int(p[0])<=6: kn[key][0]+=1; kn[key][1]+=s
+              print('==',f)
+              for x in sorted(h): print(' t',x,h[x][0],'kald',round(h[x][1]),'cpu-s')
+              print(' TOP døgn'); [print('  ',a,b[0],round(b[1])) for a,b in sorted(k.items(),key=lambda i:-i[1][1])[:20]]
+              print(' TOP nat 00-06 UTC'); [print('  ',a,b[0],round(b[1])) for a,b in sorted(kn.items(),key=lambda i:-i[1][1])[:20]]
+          PY
