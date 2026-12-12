@@ -11,4 +11,8 @@ return [
 	'bedste-madkasse' => 'friluftskoekken',
 	'bedste-rygsaek-til-boern' => 'dagsrygsaekke',
 	'bedste-termokrus' => 'termoflasker',
+	'bedste-campingbestik' => 'kogegrej',
+	'bedste-toersaek' => 'drybags',
+	'bedste-drikkeflaske' => 'termoflasker',
+	'bedste-regnslag-til-rygsaek' => 'rygsaekke',
 ];
