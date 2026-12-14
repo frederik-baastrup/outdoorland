@@ -268,6 +268,50 @@ add_shortcode(
 	}
 );
 
+// Prisudvikling for valgene (12. dec. 2026): vores egen prishistorik – data, man ikke finder andre steder.
+// Laveste pris pr. dag på tværs af butikkerne (PriceHistory::daily), de seneste 90 dage. Gemmes 6 timer pr. guide.
+add_shortcode(
+	'fitbase_prisudvikling',
+	static function (): string {
+		if ( ! class_exists( '\\Playform\\Feeds\\PriceHistory' ) ) {
+			return '';
+		}
+		$key  = 'pf_prisudv2_' . get_the_ID();
+		$html = get_transient( $key );
+		if ( is_string( $html ) ) {
+			return $html;
+		}
+		$rows = '';
+		$n    = 0;
+		foreach ( playform_picks() as $i => $pick ) {
+			$p = playform_pick_product( $pick );
+			if ( ! $p ) {
+				continue;
+			}
+			$days = \Playform\Feeds\PriceHistory::daily( $p->get_id(), 90 );
+			if ( count( $days ) < 14 ) { // for kort historik til at sige noget
+				continue;
+			}
+			$prices = array_column( $days, 'price' );
+			$now    = (float) end( $prices );
+			$low    = min( $prices );
+			$high   = max( $prices );
+			$avg    = array_sum( $prices ) / count( $prices );
+			$diff   = $avg > 0 ? (int) round( ( $now - $avg ) / $avg * 100 ) : 0;
+			$note   = $high - $low < 1 ? 'Uændret i perioden' : ( $now <= $low + 0.5 ? 'Laveste pris i perioden' : ( $diff <= -5 ? abs( $diff ) . ' % under gennemsnittet' : ( $diff >= 5 ? $diff . ' % over gennemsnittet' : 'Omkring gennemsnittet' ) ) );
+			$rows  .= '<tr><td><a href="#valg-' . ( $i + 1 ) . '">' . esc_html( $p->get_name() ) . '</a></td><td>' . esc_html( playform_kr( $now ) ) . '</td><td>'
+				. esc_html( playform_kr( $low ) ) . '</td><td>' . esc_html( playform_kr( $high ) ) . '</td><td>' . esc_html( $note ) . '</td></tr>';
+			++$n;
+		}
+		$html = $n >= 2
+			? '<h2>Prisudvikling de seneste 90 dage</h2><p>Vi registrerer hver dag den laveste pris hos de butikker, vi samarbejder med. Her kan du se, om prisen lige nu er lav eller høj i forhold til de seneste tre måneder – nyttigt, hvis du overvejer at vente på et bedre tilbud.</p>'
+				. '<table><thead><tr><th>Model</th><th>Pris nu</th><th>Laveste</th><th>Højeste</th><th>Lige nu</th></tr></thead><tbody>' . $rows . '</tbody></table>'
+			: '';
+		set_transient( $key, $html, 6 * HOUR_IN_SECONDS );
+		return $html;
+	}
+);
+
 // Flere populære modeller i kategorien (automatisk – ingen påstand om anbefaling).
 add_shortcode(
 	'fitbase_flere',
@@ -677,6 +721,7 @@ function playform_best_html( array $a ): string {
 		}
 		if ( count( $a['picks'] ) > 1 ) {
 			$h .= '<h2>Bedste ' . esc_html( playform_guide_keyword( $a ) ) . ': overblik over ' . ( count( $a['picks'] ) === 3 ? 'vores top 3' : 'vores valg' ) . "</h2>\n[fitbase_tabel]\n";
+			$h .= "[fitbase_prisudvikling]\n";
 		}
 	}
 	if ( ! empty( $a['more_cat'] ) ) {
@@ -1071,4 +1116,38 @@ add_action(
 		exit;
 	},
 	0
+);
+
+/**
+ * Nye afsnit i guider, som redaktøren har rettet i WordPress (12. dec. 2026): playform_seed_best() lader rettede indlæg
+ * være, så "Det skal du undgå" og prisudviklingen sættes ind ved visning, hvis de mangler – før FAQ'en.
+ */
+add_filter(
+	'the_content',
+	static function ( string $html ): string {
+		if ( ! is_singular( 'post' ) || ! in_the_loop() || ! is_main_query() ) {
+			return $html;
+		}
+		$slug = (string) get_post_field( 'post_name', get_the_ID() );
+		$file = get_template_directory() . '/content/best/' . $slug . '.php';
+		if ( ! preg_match( '~^[a-z0-9-]+$~', $slug ) || ! is_file( $file ) ) {
+			return $html;
+		}
+		$add = '';
+		if ( ! str_contains( $html, 'Prisudvikling de seneste' ) && ! str_contains( (string) get_post_field( 'post_content', get_the_ID() ), 'fitbase_prisudvikling' ) ) {
+			$add .= do_shortcode( '[fitbase_prisudvikling]' );
+		}
+		if ( ! str_contains( $html, 'Det skal du undgå' ) ) {
+			$a = require $file;
+			if ( is_array( $a ) && preg_match( '~<h3>Det skal du undgå</h3>.*$~s', (string) ( $a['guide'] ?? '' ), $m ) ) {
+				$add .= '<h2>Det skal du undgå</h2>' . substr( $m[0], strlen( '<h3>Det skal du undgå</h3>' ) );
+			}
+		}
+		if ( '' === $add ) {
+			return $html;
+		}
+		$pos = strpos( $html, '<h2>Ofte stillede spørgsmål' );
+		return false === $pos ? $html . $add : substr_replace( $html, $add, $pos, 0 );
+	},
+	9
 );

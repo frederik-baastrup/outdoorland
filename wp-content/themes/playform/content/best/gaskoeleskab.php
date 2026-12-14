@@ -99,6 +99,11 @@ HTML,
 <h3>Sikkerhed med gas</h3>
 <p>Brug kun gaskøleskabet, hvor der er god udluftning, og tjek slanger og regulator jævnligt. Et gaskøleskab til indbygning i campingvognen skal installeres efter producentens anvisninger, og gasinstallationer i fx kolonihavehuse kan være omfattet af regler for gasinstallationer – spørg en autoriseret gasinstallatør, hvis du er i tvivl.</p>
 <p>Se alle <a href="/friluftskoekken/koeletasker/">køletasker, kølebokse og køleskabe</a>, og se også vores guide til en <a href="/lille-grill-transportabel/">lille, transportabel grill</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>At tro, at en kompressorkøleboks kører på gas.</strong> Mange "køleskabe til camping" er kompressor- eller termoelektriske kølebokse, der kører på 12 V eller 230 V. Det er kun absorptionskøleskabe, der kan køre på gas. Står der ikke "gas" eller "3-vejs" i beskrivelsen, så regn med, at den skal have strøm.</p>
+<p><strong>At stille et gaskøleskab skævt.</strong> Absorptionskøleskabe køler kun ordentligt, når de står i vater. Står vognen eller teltet skævt, falder kølingen – og i værste fald holder den op.</p>
+<p><strong>At bruge gas i et lukket telt eller fortelt.</strong> Gasdrevne apparater skal have frisk luft. Brug kun gaskøleskabet, hvor der er god udluftning, og følg altid producentens anvisninger.</p>
+<p><strong>En termoelektrisk boks til lange ture i varmt vejr.</strong> De billigste bokse køler kun et vist antal grader under omgivelserne. På en varm sommerdag er det ofte ikke nok til kød og mejeriprodukter. En kompressorboks holder temperaturen uanset vejret.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvordan virker et gaskøleskab?', 'Et gaskøleskab (absorptionskøleskab) bruger en lille gasflamme til at drive et lukket kølesystem uden kompressor. Det er næsten lydløst og kan køre helt uden strøm.' ],

@@ -88,6 +88,11 @@ HTML,
 	],
 	'guide'    => <<<'HTML'
 <h2>Sådan vælger du en lille grill</h2><h3>Gas eller kul?</h3><p>En lille gasgrill er hurtig at tænde, nem at regulere og efterlader ingen aske. Den kører på gasdåser eller en lille gasflaske. En lille kulgrill giver den klassiske grillsmag og vejer ofte mindre, men skal have tid til at blive varm og køle af igen.</p><h3>Gasdåse eller gasflaske</h3><p>Gasdåser er små og lette at have med. En gasflaske med regulator er billigere i drift, hvis du griller meget. Tjek, hvilken tilslutning grillen har.</p><h3>Størrelse og vægt</h3><p>Mål bagagerummet eller altanbordet, før du køber. En grill til 2–4 personer er nok til de fleste ture.</p><h3>Sikkerhed</h3><p>Grill aldrig i telt, forhus eller under tag uden god udluftning – kulilte er livsfarlig. Tjek reglerne på campingpladsen og i boligforeningen, før du griller på altanen.</p><p>Se alle <a href="/friluftskoekken/grill/">grill til camping</a> og vores guide til <a href="/baalgryde-grydesaet-baal/">bålgryder</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>En grill, der er for lille til det, du vil lave.</strong> En lille grillrist er perfekt til pølser og et par bøffer, men skal hele familien have mad på én gang, tager det lang tid. Tjek grillfladen, ikke kun vægten.</p>
+<p><strong>At glemme, hvilket brændsel du kan få fat i.</strong> Kulgrill er billige, men kræver kul og tid. Gasgrill kræver den rigtige gasflaske – mange små gasgrill bruger engangspatroner, som kan være svære at finde.</p>
+<p><strong>En grill uden låg til vind og vejr.</strong> Uden låg er det svært at holde varmen i blæsevejr, og maden tager længere tid.</p>
+<p><strong>At grille på steder, hvor det ikke er tilladt.</strong> Mange strande, skove og parker har regler for åben ild og grill, og ved tørke kan der være afbrændingsforbud. Tjek reglerne der, hvor du er.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er den bedste lille gasgrill?', 'Til altan og camping er en kompakt gasgrill som O-Grill 500 et godt bud. Skal du lave mere end at grille, er Cadac Safari Chef meget alsidig.' ],

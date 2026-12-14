@@ -91,6 +91,11 @@ HTML,
 	],
 	'guide'    => <<<'HTML'
 <h2>Sådan vælger du en vandrerygsæk</h2><h3>Størrelse</h3><p>30–45 liter rækker til ture med overnatning i hytter. 50–65 liter er standard til ture i telt på 3–7 dage. 70 liter og derover er til lange ture, vinter og ekspeditioner.</p><h3>Pasform</h3><p>Rygsækken skal passe til din rygs længde. Mange modeller fås i flere størrelser eller har justerbar ryg. Hoftebæltet skal sidde på hoftekammen og bære det meste af vægten.</p><h3>Prøv med vægt</h3><p>Prøv rygsækken med 10–15 kg i, før du tager på tur, og justér skulderstropper, hoftebælte og load lifters.</p><p>Se alle <a href="/rygsaekke/vandrerygsaekke/">vandrerygsække</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>Den forkerte rygstørrelse.</strong> En vandrerygsæk skal passe til længden af din ryg, ikke til din højde. Mange modeller kan justeres – tjek, at din ryglængde ligger inden for intervallet.</p>
+<p><strong>For stor rygsæk.</strong> Er der plads, bliver den fyldt. Til vandreture med overnatning i hytte er 30–45 liter ofte nok; først til telt, sovepose og mad til flere dage skal du op i størrelse.</p>
+<p><strong>Hoftebælte uden polstring.</strong> Det meste af vægten skal bæres på hofterne, ikke på skuldrene. Et tyndt bælte gør lange dage tunge.</p>
+<p><strong>At gå i den første gang på den lange tur.</strong> Pak rygsækken med den vægt, du skal bære, og gå en kortere tur først. Så finder du ud af, om stropperne trykker, før det gælder.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvor stor skal en vandrerygsæk være?', '50–65 liter til ture i telt på 3–7 dage. Mindre, hvis du sover i hytter.' ],

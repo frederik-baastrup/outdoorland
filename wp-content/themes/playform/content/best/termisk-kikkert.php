@@ -87,6 +87,11 @@ HTML,
 	],
 	'guide'    => <<<'HTML'
 <h2>Sådan vælger du en termisk kikkert</h2><h3>Håndspotter, sigtekikkert eller clip-on</h3><p>En håndspotter bruger du til at finde og bedømme vildt. En termisk sigtekikkert erstatter den almindelige kikkert på riflen. En clip-on sættes foran din eksisterende optik. Tænk over, hvad du primært skal bruge den til.</p><h3>Sensor</h3><p>Opløsningen på sensoren fortæller, hvor detaljeret billedet er. 384x288 er et godt udgangspunkt til jagt, og en højere opløsning giver mere detalje på lang afstand.</p><h3>Følsomhed (mK)</h3><p>Jo lavere tal, jo bedre kan kikkerten skelne små forskelle i varme. Under 25 mK er et godt niveau i dag.</p><h3>Linse og synsfelt</h3><p>En større linse giver længere rækkevidde, men et smallere synsfelt. En mindre linse er bedre til skov og nærhed.</p><h3>Batteri og vægt</h3><p>Se efter batteritid, hvis du skal sidde lang tid på post. Vægten betyder noget, hvis du skal gå langt med den.</p><h3>Regler</h3><p>Reglerne for at bruge termisk udstyr under jagten kan være strenge. Læs jagtloven, før du køber, og spørg om rådgivning hos butikken.</p><p>Se alle <a href="/jagt/jagtoptik/">jagtoptik og vildtkameraer</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>At forveksle termisk med natkikkert.</strong> En termisk kikkert ser varme, ikke lys, og virker derfor også i fuldstændigt mørke og gennem let tåge. En digital natkikkert har brug for lidt lys eller en IR-lampe.</p>
+<p><strong>At købe efter forstørrelse alene.</strong> Ved termisk optik betyder sensorens opløsning mere end forstørrelsen. Lav opløsning med høj forstørrelse giver et grovkornet billede.</p>
+<p><strong>For kort batteritid.</strong> Kulde tærer på batteriet. Skal kikkerten bruges på lange nattejagter om vinteren, er udskifteligt batteri eller mulighed for powerbank værd at have.</p>
+<p><strong>At glemme reglerne.</strong> Brug af termisk optik til jagt er reguleret. Tjek de gældende regler i jagtloven og bekendtgørelserne, før du bruger kikkerten på jagt.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er forskellen på termisk kikkert og nattekikkert?', 'En termisk kikkert ser varme og virker i fuldstændigt mørke. En nattekikkert forstærker det lys, der er, og har brug for noget lys eller en IR-lampe.' ],

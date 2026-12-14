@@ -96,6 +96,11 @@ HTML,
 <p>Skal du bære teltet, betyder hvert kilo noget. Holder bilen ved siden af, kan du vælge efter plads og komfort i stedet.</p>
 <h3>Apsis og indgange</h3>
 <p>Apsis er det overdækkede område uden for indertelten, hvor sko og oppakning kan ligge tørt. To indgange gør det lettere at komme ud om natten uden at kravle over hinanden.</p><p>Se også vores guides til <a href="/2-personers-telt/">2 personers telt</a>, <a href="/4-personers-telt/">4 personers telt</a>, <a href="/familietelt/">familietelt</a> og <a href="/8-personers-telt/">8 personers telt</a>, og se alle <a href="/camping/telte/">telte</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>At spare vægt det forkerte sted.</strong> De letteste telte har ofte tynd dug og få barduner. Det er fint i godt vejr, men på en blæsende fjeldtur er stabilitet vigtigere end de sidste 200 gram.</p>
+<p><strong>Ét lag uden ordentlig ventilation.</strong> Enkeltdugstelte er lette, men kondens samler sig let på indersiden. Se efter ventilationsåbninger, eller vælg et dobbeltdugstelt, hvis du sover i fugtigt vejr.</p>
+<p><strong>Et telt, der kræver vandrestave, uden at du har dem.</strong> Mange ultralette telte bruger trekkingstave i stedet for teltstænger. Har du ikke stave med, skal du købe stænger ved siden af.</p>
+<p><strong>For lille apsis.</strong> I et lille telt skal rygsækken og støvlerne ligge i forteltet. Uden plads dér ender det hele inde i soverummet.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvor let er et letvægtstelt?', 'Et let 2-personers telt vejer typisk 1–2 kg. Ultralette telte kan veje under 1 kg.' ],

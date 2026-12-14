@@ -95,6 +95,11 @@ HTML,
 <p>Skal du bære teltet, betyder hvert kilo noget. Holder bilen ved siden af, kan du vælge efter plads og komfort i stedet.</p>
 <h3>Apsis og indgange</h3>
 <p>Apsis er det overdækkede område uden for indertelten, hvor sko og oppakning kan ligge tørt. To indgange gør det lettere at komme ud om natten uden at kravle over hinanden.</p><p>Se også vores guides til <a href="/2-personers-telt/">2 personers telt</a>, <a href="/4-personers-telt/">4 personers telt</a>, <a href="/familietelt/">familietelt</a> og <a href="/8-personers-telt/">8 personers telt</a>, og se alle <a href="/camping/telte/">telte</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>At købe efter antal personer alene.</strong> "6 personer" betyder typisk seks liggeunderlag tæt side om side – uden plads til bagage. Til en familie er det en god tommelfingerregel at vælge et telt til én eller to personer mere, end I er.</p>
+<p><strong>Lav vandsøjle.</strong> Teltdugens vandsøjle siger noget om, hvor meget regn den kan tåle. Til familieferie i dansk sommervejr er en høj vandsøjle og et tæt bundlag værd at betale for.</p>
+<p><strong>Et telt, der kræver tre voksne at slå op.</strong> Store tunneltelte og pumptelte er nemmere at rejse end store kuppeltelte med mange stænger. Se, hvordan teltet rejses, før du køber – især hvis du ofte er alene med børnene.</p>
+<p><strong>At glemme vægten.</strong> Et familietelt kan veje meget. Skal det bæres fra parkeringspladsen til pladsen, eller skal det på cykel, er vægten lige så vigtig som pladsen.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvor stort et familietelt skal man have?', 'Vælg et telt til 1–2 personer mere end jer, så der er plads til bagage.' ],
