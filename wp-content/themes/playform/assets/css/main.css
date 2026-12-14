@@ -1429,7 +1429,7 @@ ul.guide__facts { display: inline-flex; flex-wrap: wrap; align-items: center; ma
 .campaign-bar { background: var(--forest); }
 .campaign-bar__track, .campaign-bar__track:hover, .campaign-bar__track:focus { color: #DDE3D5; }
 .campaign-bar__item i { background: var(--sage); }
-.campaign-bar__btn { background: var(--accent); color: #fff; }
+.campaign-bar__btn { background: var(--accent); color: var(--on-accent, #fff); }
 .campaign-bar__btn:hover, .campaign-bar__btn:focus-visible { background: #3C6630; color: #fff; }
 
 /* Menuen: skovgrønne links med grøn understregning og hover. */
@@ -1538,7 +1538,7 @@ body { background: #FAFAF6; }
 .btn, .cc__btn--solid { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn:hover, .btn:focus-visible, .cc__btn--solid:hover { background: #3C6630; border-color: #3C6630; color: #fff; }
 .btn-out:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
-.offer--best .btn-out { border-color: var(--accent); background: var(--accent); color: #fff; }
+.offer--best .btn-out { border-color: var(--accent); background: var(--accent); color: var(--on-accent, #fff); }
 .offer--best .btn-out:hover { border-color: #3C6630; background: #3C6630; }
 
 /* Anmeldelseslinks i købsguides: kompakt og lys (ejerens ønske 7. nov. 2026) – fylder én linje, ikke en sort boks. */
@@ -1925,3 +1925,10 @@ html { scroll-behavior: smooth; }
 
 /* "Flere guides" under artikler: kun én streg (listens egen), ikke også stregen ved overskriften (14. dec. 2026). */
 .guide-more .section__line { background: none; }
+
+/* Tilbudsbaren (14. dec. 2026): lys accentfarve, sort tekst, sort knap. */
+.campaign-bar.campaign-bar--deals { background: color-mix(in srgb, var(--accent) 16%, #fff); color: #0B0B0A; border-bottom: 1px solid color-mix(in srgb, var(--accent) 28%, #fff); }
+.campaign-bar--deals .campaign-bar__track, .campaign-bar--deals .campaign-bar__track:hover, .campaign-bar--deals .campaign-bar__track:focus { color: #0B0B0A; }
+.campaign-bar--deals .campaign-bar__item b, .campaign-bar--deals .campaign-bar__track:hover .campaign-bar__item b { color: #0B0B0A; }
+.campaign-bar--deals .campaign-bar__btn { background: #0B0B0A; color: #fff; }
+.campaign-bar--deals .campaign-bar__btn:hover, .campaign-bar--deals .campaign-bar__btn:focus-visible { background: var(--accent); color: var(--on-accent, #fff); }
