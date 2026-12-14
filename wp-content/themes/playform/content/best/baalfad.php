@@ -30,16 +30,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have et bål helt uden teknik og strøm' ],
 		],
 		[
-			'ean'     => '4250435742204',
-			'price'   => 2249,
+			'ean'     => '4250435703540',
+			'eans'    => [ '4250435703540', '4250435742204' ],
+			'price'   => 3699,
 			'name'    => 'Petromax Tyropit',
 			'role'    => 'Mest stemning',
 			'reviews' => [],
-			'verdict' => 'Dobbeltvægget ildfad i rustfrit stål med sekundær forbrænding, der giver næsten røgfri flammer og meget lidt aske.',
+			'verdict' => 'Dobbeltvægget ildfad med sekundær forbrænding, der giver næsten røgfri flammer og meget lidt aske.',
 			'why'     => <<<'HTML'
-<p>Petromax Tyropit er til dig, der vil have et solidt bålsted i haven, som kan samle familie og venner aften efter aften. Med en diameter på 62,3 cm er der plads til et ordentligt bål og mange stole rundt om.</p>
+<p>Petromax Tyropit er til dig, der vil have et solidt bålsted i haven, som kan samle familie og venner aften efter aften. Der er plads til et ordentligt bål og mange stole rundt om.</p>
 <p>Den dobbelte væg og Petromax' Tyropit Dome-system sender ekstra luft ind til flammerne, så brændet brænder rent med næsten ingen røg og lidt aske – det gør også oprydningen let. Et indbygget varmeskjold i bunden beskytter terrassen eller græsset, og tre kraftige ben holder fadet stabilt, også på ujævnt underlag.</p>
-<p>Det rustfri stål får med tiden en flot patina. Tyropit kan udvides med en grillplade og bruges sammen med Petromax' gryder, perkolatorer, vaffeljern og grillspyd. Den vejer 14,4 kg, så den bliver stående, hvor du sætter den.</p>
+<p>Tyropit kan udvides med en grillplade og bruges sammen med Petromax' gryder, perkolatorer, vaffeljern og grillspyd.</p>
 HTML,
 			'good'    => [ 'Store selskaber i haven', 'Mad over åben ild', 'Træterrasser, hvor underlaget skal skånes' ],
 			'less'    => [ 'Små altaner', 'Dig, der vil flytte bålfadet tit' ],

@@ -67,16 +67,16 @@ HTML,
 			'less'    => [ 'Dig, der har uro i hænderne eller vil bruge kikkerten uden støtte hele dagen' ],
 		],
 		[
-			'ean'     => '8002620023270',
-			'price'   => 1038,
-			'name'    => 'Konus Titanium Evo 8x42 WP',
+			'ean'     => '5710002002715',
+			'price'   => 1295,
+			'name'    => 'Jaeger Elite 8x42',
 			'role'    => 'Til den kræsne',
 			'reviews' => [],
-			'verdict' => '8x42-kikkert med åbent brodesign og WP-mærkning – til dig, der vil have en kikkert at holde længe ad gangen.',
+			'verdict' => '8x42-håndkikkert med HD-linser, fasecoatede BAK-4-prismer, nitrogenfyldt hus og twist-up-øjestykker – til jagt og lange timer i felten.',
 			'why'     => <<<'HTML'
-<p>Konus Titanium Evo er til dig, der bruger kikkerten i timevis ad gangen. Den har 8x forstørrelse og 42 mm objektiv, og det åbne brodesign gør, at du kan få fingrene godt om kikkerten og holde den roligt.</p><p>Objektivet lader meget lys slippe ind, og det giver et klart billede. Modellen er mærket WP, som normalt betyder vandtæt. Det er den dyreste kikkert i vores udvalg og den, der er rettet mod dig, som vil have lidt mere i hånden og i billedet.</p>
+<p>Jaeger Elite 8x42 er til dig, der vil have lidt mere optik end i de billigste modeller, men stadig holde dig til det klassiske 8x42-format. Linserne er HD og multicoatede, og BAK-4-prismerne er fasecoatede. Den slags detaljer handler om kontrast og om, at farverne ser naturlige ud, når du kigger ind i skovbrynet.</p><p>Huset er nitrogenfyldt, og kikkerten er vandtæt og dugfri, så den kan komme med ud i regn og skiftende temperaturer. Øjestykkerne skrues op og ned, hvilket er rart, hvis du bruger briller. Det er den dyreste kikkert i vores udvalg og er især lavet med jægeren og andre, der bruger meget tid udendørs, for øje.</p>
 HTML,
-			'good'    => [ 'Lange observationspas', 'Dig, der sætter pris på et godt greb', 'Fugle- og dyreinteresserede med høje krav' ],
+			'good'    => [ 'Jagt og lange timer på posten', 'Brillebrugere, der vil kunne justere øjestykkerne', 'Fugle- og dyreinteresserede med høje krav' ],
 			'less'    => [ 'Lille budget – en af de billigere 8x42 gør jobbet for færre penge' ],
 		],
 	],

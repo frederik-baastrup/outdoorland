@@ -43,15 +43,15 @@ HTML,
 			'less'    => [ 'Lange ture, hvor du skal bære vægten' ],
 		],
 		[
-			'ean'     => '5703384098278',
-			'price'   => 668,
-			'name'    => 'Nordisk Voss 14 m2 PU Tarp',
+			'ean'     => '5703384098285',
+			'price'   => 755,
+			'name'    => 'Nordisk Voss 20 PU Tarp',
 			'role'    => 'Mest dækning',
 			'reviews' => [],
-			'verdict' => 'Rummelig tarp på 14 kvadratmeter med PU-belægning og pakpose – til lejren, hvor flere skal sidde tørt.',
+			'verdict' => 'Stor tarp på 460 x 430 cm i ripstop-polyester med PU-belægning og 21 forstærkede fastgørelsespunkter – til lejren, hvor mange skal sidde tørt.',
 			'why'     => <<<'HTML'
-<p>Nordisk Voss 14 m2 er en stor tarp til dig, der vil have god plads under taget. Den er tænkt som beskyttelse mod let regn og dug, enten alene eller som udbygning af et telt, og den er stor nok til, at flere kan sidde eller lave mad i læ.</p>
-<p>Tarpen leveres i en pakkepose og vejer 1.310 g, så den er mest til bil, kano eller korte ture frem for ultralet vandring. Nordisk er kendt for kvalitetsudstyr til nordisk vejr, og Voss-serien giver en rummelig overdækning til lejrpladsen.</p>
+<p>Nordisk Voss 20 er guidens største tarp og den, du vælger, når der skal være plads til hele selskabet under taget. Med 460 x 430 cm kan den dække et bord, et køkken og flere stole på én gang eller bygge en stor forhal foran teltet.</p>
+<p>Stoffet er ripstop-polyester med PU-belægning, som er slidstærkt og holder vandet ude. Der sidder 21 forstærkede fastgørelsespunkter langs kanterne og på midten, så du kan spænde den ud på mange måder. Til gengæld er en så stor tarp mest til bil, kano og faste lejrpladser, ikke til rygsækken på en lang vandretur.</p>
 HTML,
 			'good'    => [ 'Lejren med flere personer', 'Overdækning foran teltet', 'Bil- og kanoture' ],
 			'less'    => [ 'Dig, der vil have laveste vægt' ],
@@ -86,7 +86,7 @@ HTML,
 		],
 	],
 	'guide'    => <<<'HTML'
-<h2>Sådan vælger du en tarp</h2><h3>Størrelse</h3><p>3 x 3 meter er en god størrelse til en hængekøje eller to personer. Skal du kun have læ til dig selv og et lille underlag, kan du nøjes med en solotarp på omkring 2 x 2,5 meter. Til lejren med bord, køkken og flere personer skal du op i større arealer, som 14 kvadratmeter.</p><h3>Vægt og materiale</h3><p>Tykkere polyester er robust og billigt, men tungere. Tynd nylon er let og pakker småt, men skal behandles med lidt mere omtanke. Vælg efter, hvor langt du skal bære den.</p><h3>Vandsøjle</h3><p>Vandsøjlen i millimeter viser, hvor meget vand stoffet kan holde ude. Under en tarp, hvor du ikke har gulv, er 1.500 mm til 3.000 mm tilstrækkeligt til almindeligt dansk regnvejr. Husk, at sømme og knuder også skal være i orden.</p><h3>Fastgørelsespunkter</h3><p>Jo flere forstærkede øjer og løkker, desto flere måder kan du slå tarpen op på. Med 16 til 20 punkter kan du lave alt fra skråtag til lukket læ.</p><h3>Snor, pløkker og træer</h3><p>De fleste tarps leveres kun som stof. Medbring snor, pløkker og evt. stænger eller vandrestave til opsætning, hvis der ikke er træer. Slå tarpen skråt, så regnen løber af, og lad den hænge lidt over jorden, så der kommer frisk luft ind.</p><p>Se alle <a href="/camping/tarp-shelter/">tarps og shelters</a>, find en <a href="/outdoor-haengekoeje-med-myggenet/">hængekøje med myggenet</a> og kig på <a href="/camping/liggeunderlag/">liggeunderlag</a> til natten.</p>
+<h2>Sådan vælger du en tarp</h2><h3>Størrelse</h3><p>3 x 3 meter er en god størrelse til en hængekøje eller to personer. Skal du kun have læ til dig selv og et lille underlag, kan du nøjes med en solotarp på omkring 2 x 2,5 meter. Til lejren med bord, køkken og flere personer skal du op i større arealer på omkring 20 kvadratmeter.</p><h3>Vægt og materiale</h3><p>Tykkere polyester er robust og billigt, men tungere. Tynd nylon er let og pakker småt, men skal behandles med lidt mere omtanke. Vælg efter, hvor langt du skal bære den.</p><h3>Vandsøjle</h3><p>Vandsøjlen i millimeter viser, hvor meget vand stoffet kan holde ude. Under en tarp, hvor du ikke har gulv, er 1.500 mm til 3.000 mm tilstrækkeligt til almindeligt dansk regnvejr. Husk, at sømme og knuder også skal være i orden.</p><h3>Fastgørelsespunkter</h3><p>Jo flere forstærkede øjer og løkker, desto flere måder kan du slå tarpen op på. Med 16 til 20 punkter kan du lave alt fra skråtag til lukket læ.</p><h3>Snor, pløkker og træer</h3><p>De fleste tarps leveres kun som stof. Medbring snor, pløkker og evt. stænger eller vandrestave til opsætning, hvis der ikke er træer. Slå tarpen skråt, så regnen løber af, og lad den hænge lidt over jorden, så der kommer frisk luft ind.</p><p>Se alle <a href="/camping/tarp-shelter/">tarps og shelters</a>, find en <a href="/outdoor-haengekoeje-med-myggenet/">hængekøje med myggenet</a> og kig på <a href="/camping/liggeunderlag/">liggeunderlag</a> til natten.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er en tarp?', 'En tarp er et stykke vandtæt stof med fastgørelsespunkter, som du spænder ud som tag over lejren. Den bruges til hængekøjer, bushcraft og som ekstra læ ved teltet.' ],
@@ -95,7 +95,7 @@ HTML,
 		[ 'Er en tarp vandtæt?', 'Ja, de fleste tarps har en PU-belægning, der giver en vandsøjle fra omkring 1.200 mm og opefter. Sømme og knuder kan stadig lække, så slå tarpen stramt op.' ],
 		[ 'Hvordan slår jeg en tarp op?', 'Bind to hjørner fast i træer eller stænger i højden, og pløk de andre hjørner ud til siderne. Slå den skråt, så regnvandet løber af, og stram snorene, så den ikke flagrer i vinden.' ],
 		[ 'Kan jeg sove under en tarp uden telt?', 'Ja, mange sover under tarp i hængekøje eller med sovepose og liggeunderlag. Det kræver lidt øvelse, og i insektsæsonen er et myggenet en fordel.' ],
-		[ 'Hvor meget vejer en tarp?', 'Det varierer meget. En ultralet solotarp vejer meget lidt, mens en stor tarp til lejren som Nordisk Voss 14 m2 vejer 1.310 g.' ],
+		[ 'Hvor meget vejer en tarp?', 'Det varierer meget. En ultralet solotarp i tynd nylon vejer meget lidt, mens en stor tarp til lejren i polyester er tungere og bedst egnet til bil- og kanoture.' ],
 		[ 'Hvordan holder jeg en tarp i god stand?', 'Tør den helt, før du pakker den sammen, så undgår du fugt og lugt. Fjern grene og sand, og opbevar den tørt og løst pakket.' ],
 		[ 'Kan jeg bruge en tarp i haven eller på festival?', 'Ja, en tarp er et billigt og fleksibelt tag til haven, sommerhuset og festivalen. Husk snor og pløkker, og vælg en stor størrelse, hvis I skal sidde flere under den.' ],
 	],

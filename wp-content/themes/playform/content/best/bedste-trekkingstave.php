@@ -11,7 +11,7 @@ return [
 	'excerpt'  => 'Skal du have trekkingstave med på vandreturen? Her er vores bud på de 5 bedste trekkingstave fra de butikker, vi samarbejder med – fra enkle aluminiumsstave til ultralette carbonmodeller.',
 	'more_cat' => 'vandrestave',
 	'intro'    => <<<'HTML'
-<p>Trekkingstave aflaster knæ og ryg, giver stabilitet på ujævnt underlag og hjælper dig med at holde tempoet, når rygsækken er tung. Mange fortæller, at de først for alvor opdager forskellen efter den første lange nedstigning, hvor stavene tager en del af belastningen.</p><p>Her er fem trekkingstave, der dækker forskellige behov: en robust allround-stav, en prisvenlig aluminiumsstav, en ultraletvægts carbonstav, en stav med bred justering og en kompromisløs stav til hele året. Nedenfor kan du også læse, hvad du skal kigge efter, når du vælger.</p>
+<p>Trekkingstave aflaster knæ og ryg, giver stabilitet på ujævnt underlag og hjælper dig med at holde tempoet, når rygsækken er tung. Mange fortæller, at de først for alvor opdager forskellen efter den første lange nedstigning, hvor stavene tager en del af belastningen.</p><p>Her er fem trekkingstave, der dækker forskellige behov: en robust allround-stav, en prisvenlig aluminiumsstav, en ultraletvægts carbonstav, det billigste sæt i let aluminium og en kompromisløs stav til hele året. Nedenfor kan du også læse, hvad du skal kigge efter, når du vælger.</p>
 HTML,
 	'picks'    => [
 		[
@@ -59,18 +59,18 @@ HTML,
 			'less'    => [ 'Dig, der vil holde budgettet lavt' ],
 		],
 		[
-			'ean'     => '4021504283139',
-			'price'   => 368,
-			'name'    => 'Origin Outdoors Twist-Lock',
-			'role'    => 'Mest justerbare',
+			'ean'     => '5709388149978',
+			'price'   => 383,
+			'name'    => 'Robens Grasmere T7',
+			'role'    => 'Billigst',
 			'reviews' => [],
-			'verdict' => 'Justerbare vandrestave med Twist-Lock lukning og et længdeinterval på 65 til 135 cm.',
+			'verdict' => 'Sæt med lette og stærke vandrestave i 7075-aluminium til vandreture, trekking og ujævnt terræn.',
 			'why'     => <<<'HTML'
-<p>Origin Outdoors Twist-Lock er et par justerbare vandrestave med Twist-Lock lukning. Længden kan indstilles fra 65 til 135 cm, så de kan bruges af både små og høje vandrere.</p>
-<p>Det store justeringsområde gør dem til et godt valg, hvis flere i familien skal bruge dem, eller hvis du vil kunne forkorte dem på opstigninger og forlænge dem på nedstigninger. De fås til en lav pris, og de egner sig fint til dagsture.</p>
+<p>Robens Grasmere T7 er guidens billigste bud og et sæt stave, der giver dig ekstra støtte og balance, uden at du skal bruge mange penge. Stavene er lavet af 7075-aluminium, som er en let og samtidig stærk legering, og de er tænkt til både almindelige vandreture og mere krævende terræn.</p>
+<p>Det gør dem til et oplagt valg, hvis du vil finde ud af, om trekkingstave er noget for dig, eller hvis du vil have et ekstra sæt til familien eller sommerhuset. Går du mange kilometer hver uge, kan det betale sig at se på de lettere eller mere robuste modeller i guiden.</p>
 HTML,
-			'good'    => [ 'Familiebrug', 'Dig, der vil have en lav pris', 'Dagsture' ],
-			'less'    => [ 'Meget krævende ture i hårdt terræn' ],
+			'good'    => [ 'Dig, der vil holde budgettet lavt', 'Dagsture og weekendture', 'Et ekstra sæt til familien' ],
+			'less'    => [ 'Dig, der vil have kulfiber og laveste vægt' ],
 		],
 		[
 			'ean'     => '0040818102381',

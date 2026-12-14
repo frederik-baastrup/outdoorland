@@ -71,15 +71,16 @@ HTML,
 			'less'    => [ 'Dig, der vil have en meget billig og enkel boks' ],
 		],
 		[
-			'ean'     => '1200185026539',
-			'price'   => 1422,
-			'name'    => 'Stanley Easy-Carry 26 L',
+			'ean'     => '1210001903449',
+			'eans'    => [ '1210001903449', '6939236374675' ],
+			'price'   => 1649,
+			'name'    => 'Stanley Outdoor Cooler 28,3 L',
 			'role'    => 'Bedst til flere dage',
 			'reviews' => [],
-			'verdict' => 'Robust passiv køleboks på 26 liter til camping, festival og sommerhusliv, udviklet til at holde mad frisk og drikke kold over flere dage.',
+			'verdict' => 'Kraftig passiv køleboks på 28,3 liter, der er lavet til at holde mad og drikke kolde i op til 4 dage.',
 			'why'     => <<<'HTML'
-<p>Stanley Easy-Carry Outdoor Cooler på 26 liter er udviklet til campingture, festivaler, sommerhusliv og lange dage i det fri. Når weekenden tilbringes udendørs, er det rart at vide, at maden holder sig frisk, og drikken kold, selv efter flere dage.</p>
-<p>Stanley er kendt for robust udstyr, og Easy-Carry-serien er netop bygget til at blive båret med og brugt hårdt. Det er den dyreste i guiden, men også den boks, du kan stole mest på, hvis turen varer flere dage.</p>
+<p>Stanley Outdoor Cooler på 28,3 liter er til dig, der skal væk i en lang weekend eller mere og ikke har strøm at sætte boksen til. Den er bygget meget robust, og den kan holde på kulden i op til 4 dage, også når det er varmt omkring den. Isoleringen virker begge veje, så du kan også bruge den til at holde noget varmt.</p>
+<p>Størrelsen passer til en lille familie på tur, og den kraftige konstruktion gør den til et godt valg i bilen, på båden eller på pladsen ved teltet. Det er den dyreste boks i guiden, men også den, vi ville tage med, når turen varer flere dage.</p>
 HTML,
 			'good'    => [ 'Campingture på flere dage', 'Festival og sommerhus', 'Dig, der vil have en robust boks' ],
 			'less'    => [ 'Dig, der leder efter en billig kasse til en enkelt dagstur' ],

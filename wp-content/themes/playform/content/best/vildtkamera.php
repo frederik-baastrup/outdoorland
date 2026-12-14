@@ -15,17 +15,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6974004642686',
-			'price'   => 1695,
-			'name'    => 'Hikmicro M15 4G',
+			'ean'     => '5744006970008',
+			'price'   => 1495,
+			'name'    => 'Hunters Choice LPV Live Panorama',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Robust 4G-vildtkamera med app, hurtig bevægelsessensor og skarpe billeder og videoer dag og nat.',
+			'verdict' => 'Vildtkamera med panoramavisning og live video på mobilen via 4G eller wifi – dag og nat.',
 			'why'     => <<<'HTML'
-<p>Hikmicro M15 4G er et robust mobilt vildtkamera, som sender dine billeder direkte til telefonen, så du ikke skal gå ud i skoven for at hente hukommelseskortet. Du følger med via en app.</p>
-<p>Kameraet har en lynhurtig PIR-bevægelsessensor, så det ikke misser dyret, der springer forbi. Om dagen tager det skarpe billeder og videoklip, og om natten får du meget klare sort-hvide billeder og videoer.</p>
+<p>Hunters Choice LPV Live Panorama er til dig, der vil kunne se, hvad der sker ved foderpladsen, uden at gå derud. Kameraet forbinder via 4G med SIM-kort eller via wifi, og du kan følge med i live video direkte på telefonen – både i dagslys og om natten.</p>
+<p>Panoramavisningen giver et bredere billede end et almindeligt vildtkamera, så du kan holde øje med et helt skovbryn eller en stor del af jagtområdet med ét kamera. Det gør det til et alsidigt valg for jægere og naturinteresserede, der gerne vil have overblikket i realtid.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have billeder direkte på telefonen', 'Foderplads og vildtbane', 'Hurtig udløsning' ],
+			'good'    => [ 'Dig, der vil se live video på telefonen', 'Foderplads, skovbryn og vildtbane', 'Overblik over et stort område' ],
 			'less'    => [ 'Dig, der ikke vil have SIM-kort og mobildækning' ],
 		],
 		[
@@ -43,18 +43,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have billeder direkte i telefonen' ],
 		],
 		[
-			'ean'     => '8718127036124',
-			'price'   => 699,
-			'name'    => 'Stealth Gear Racoon Solar 4K',
+			'ean'     => '8718127036223',
+			'price'   => 1072,
+			'name'    => 'Stealth Gear Fox Solar 4K Wifi',
 			'role'    => 'Bedst med solpanel',
 			'reviews' => [],
-			'verdict' => '4K-video, kraftfuldt nattesyn og indbygget solpanel, så kameraet altid er klar.',
+			'verdict' => 'Vildtkamera med 4K-optagelse, indbygget solpanel og internt batteri samt wifi, så du kan hente billederne på telefonen.',
 			'why'     => <<<'HTML'
-<p>Stealth Gear Racoon Solar 4K er kameraet til dig, der vil ud og glemme det i lang tid. Det har indbygget solpanel, så det er klar, selv når du ikke har været forbi længe, og du slipper for at skifte batterier så ofte.</p>
-<p>Videoen optages i 4K Ultra HD, og kameraet har kraftfuldt nattesyn. Det passer til dig, der vil observere dyrelivet eller holde øje med din ejendom.</p>
+<p>Stealth Gear Fox Solar 4K Wifi er kameraet til dig, der vil sætte det op og lade det passe sig selv i lang tid. Det indbyggede solpanel holder det interne batteri i gang, så kameraet kan blive ude længere, uden at du skal forbi og skifte batterier.</p>
+<p>Billeder og video optages i 4K, og via wifi kan du se og hente optagelserne på telefonen, når du er i nærheden af kameraet. Det passer til dig, der vil følge dyrelivet eller holde øje med en grund.</p>
 HTML,
-			'good'    => [ '4K-video', 'Længere tid i marken', 'Observation af dyreliv og ejendom' ],
-			'less'    => [ 'Steder, hvor solen aldrig når ind' ],
+			'good'    => [ '4K-optagelser', 'Længere tid i marken', 'Observation af dyreliv og ejendom' ],
+			'less'    => [ 'Steder, hvor solen aldrig når ind', 'Dig, der vil have billederne sendt hjem over mobilnettet' ],
 		],
 		[
 			'ean'     => '74166510',
