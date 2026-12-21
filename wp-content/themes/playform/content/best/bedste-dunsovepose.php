@@ -57,18 +57,18 @@ HTML,
 			'less'    => [ 'Midvinter og meget lave temperaturer' ],
 		],
 		[
-			'ean'     => '5709388160034',
-			'price'   => 2252,
-			'name'    => 'Robens Couloir 750 -15°C Long',
+			'ean'     => '5709388160546',
+			'price'   => 2250,
+			'name'    => 'Robens Scoria UL -6°C Long',
 			'role'    => 'Bedst til lav vægt',
 			'reviews' => [],
-			'verdict' => 'Letvægtsdunsovepose bygget af lette materialer, mærket til -15 °C, i Long.',
+			'verdict' => 'Ultralet dunsovepose fra Robens’ Ultralight-serie til to-tre sæsoner, mærket -6 °C og i Long.',
 			'why'     => <<<'HTML'
-<p>Robens Couloir 750 er til dig, der skal bære posen langt og alligevel vil have rigtig varme. Couloir-serien er Robens’ eksklusive og superlette dunsoveposer, hvor der er brugt lette materialer for at sænke vægten.</p>
-<p>Posen er mærket til -15 °C og passer til vinter. Du får den i Long, som giver god plads til høje brugere. Skal du på vinterture i fjeldet eller længere tur med sne, er dette en pose, der giver meget varme for vægten.</p>
+<p>Robens Scoria UL er til dig, der tæller gram og vil have en pose, der fylder lidt i rygsækken. Den hører til Robens’ Ultralight-serie og er bygget til backpacking, trekking og bikepacking, hvor hver ting skal bæres hele dagen.</p>
+<p>Posen er mærket -6 °C og hører hjemme i spændet fra forår til efterår, så den passer til nætter med let frost. I Long er der god plads til høje brugere. Skal du ud i rigtig vinterkulde, er en af de varmere poser i guiden et bedre valg – men til lange ture i de lyse måneder er det her den lette løsning.</p>
 HTML,
-			'good'    => [ 'Lange vinterture', 'Dig, der bærer alt selv', 'Frostnætter i telt' ],
-			'less'    => [ 'Dig, der vil have det billigste' ],
+			'good'    => [ 'Lange vandreture med rygsæk', 'Dig, der bærer alt selv', 'Høje brugere' ],
+			'less'    => [ 'Vinternætter med hård frost' ],
 		],
 		[
 			'ean'     => '9327868157945',

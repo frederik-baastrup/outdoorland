@@ -29,29 +29,29 @@ HTML,
 			'less'    => [ 'Dig, der vil have aktiv køling uden køleelementer' ],
 		],
 		[
-			'ean'     => '8720938605437',
-			'price'   => 369,
-			'name'    => 'Steamy Classy 12',
+			'ean'     => '8720938605840',
+			'price'   => 399,
+			'name'    => 'Steamy Sport 14',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Kompakt kølekasse med isolerende låg og sider samt rumdeler, til fisketur, picnic og strand.',
+			'verdict' => 'Kompakt, passiv køleboks til fisketuren og dagsturen, hvor der kun skal være plads til det nødvendige.',
 			'why'     => <<<'HTML'
-<p>Steamy Classy er en kompakt kølekasse, som passer til fisketuren, picnicen i det fri og turen til stranden i sommervarmen. Den har isolerende låg og sider, så du kan holde både fangst og drikkevarer kolde, og en rumdeler, der hjælper dig med at holde orden.</p>
-<p>Modellen 12 er den lille af slagsen og fylder derfor ikke meget i bilen eller på båden. Den er et godt valg, hvis du mest skal have drikke og frokost til en eller to personer, og den er blandt de billigste i guiden.</p>
+<p>Steamy Sport 14 er den lille, enkle løsning til dig, der skal have frokost, drikke eller dagens fangst med på en kortere tur. Den er kompakt, så den passer i bagagerummet, i båden eller ved siden af fiskestolen uden at være i vejen.</p>
+<p>Den kræver ingen strøm – kom et par køleelementer i, og stil den i skygge, så holder den på kulden gennem dagen. Er I flere, eller skal I være væk i flere dage, er en af de større bokse i guiden et bedre bud, men til en eller to personer er den en billig og praktisk boks.</p>
 HTML,
-			'good'    => [ 'Fisketur og strand', 'Picnic til to', 'Dig, der vil have en lille og billig boks' ],
+			'good'    => [ 'Fisketur og strand', 'En eller to personer på dagstur', 'Dig, der vil have en lille og billig boks' ],
 			'less'    => [ 'Store grupper og flere dages ophold' ],
 		],
 		[
-			'ean'     => '5709388147912',
-			'price'   => 593,
-			'name'    => 'Easy Camp Arctic Bluebell 12V/230V',
+			'ean'     => '5709388136831',
+			'price'   => 850,
+			'name'    => 'Outwell Ecocool Lite 24 12V/230V',
 			'role'    => 'Bedst som elektrisk til prisen',
 			'reviews' => [],
-			'verdict' => 'Elektrisk køleboks, der kan køre på både 12 volt og 230 volt, til bilen og campingpladsen.',
+			'verdict' => 'Elektrisk køleboks fra Outwell, der kører på både 12 volt i bilen og 230 volt fra stikkontakten.',
 			'why'     => <<<'HTML'
-<p>Easy Camp Arctic Bluebell er en elektrisk køleboks, der kan tilsluttes både 12 volt og 230 volt. Det betyder, at du kan køre den fra bilens strømudtag på vejen og fra almindelig stikkontakt på campingpladsen eller i sommerhuset.</p>
-<p>En elektrisk boks giver mulighed for at holde en jævn temperatur uden at skulle købe is eller køleelementer undervejs. Den er et godt valg for dig, der kører langt, og som vil have maden kold fra dørtærsklen til teltet.</p>
+<p>Outwell Ecocool Lite 24 er den billigste elektriske boks i guiden, der både kan køre på 12 volt og 230 volt. Undervejs sætter du den i bilens strømudtag, og når I er fremme på campingpladsen eller i sommerhuset, flytter du stikket over i en almindelig stikkontakt.</p>
+<p>Fordelen ved en elektrisk boks er, at du ikke skal ud og købe is eller fryse køleelementer hver dag. Størrelsen passer til mad og drikke til et par personer på en længere tur. Husk at slukke den, når bilen holder stille i længere tid, så batteriet ikke bliver tømt.</p>
 HTML,
 			'good'    => [ 'Biltur og campingplads', 'Dig, der vil undgå køleelementer', 'Sommerhuset' ],
 			'less'    => [ 'Steder uden strøm, hvor en passiv køleboks er nemmere' ],

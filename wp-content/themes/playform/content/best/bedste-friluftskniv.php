@@ -30,17 +30,17 @@ HTML,
 			'less'    => [ 'Dig, der har brug for en kraftigere klinge til hårdt arbejde' ],
 		],
 		[
-			'ean'     => '7317843802719',
-			'price'   => 255,
-			'name'    => 'Hultafors Friluftskniv OK4',
+			'ean'     => '0013658158313',
+			'price'   => 355,
+			'name'    => 'Gerber Spine Fixed',
 			'role'    => 'Bedst til hårdt brug',
 			'reviews' => [],
-			'verdict' => 'Robust kniv med 3 mm klinge i japansk stål, skridhæmmende greb og skandinavisk slibning.',
+			'verdict' => 'Robust kniv med gennemgående klinge og gummibelagt greb, der er lavet til at blive brugt i al slags vejr.',
 			'why'     => <<<'HTML'
-<p>Hultafors Friluftskniv OK4 er lavet til et aktivt friluftsliv og til hårdt brug. Klingen er 3 mm tyk og lavet af japansk stål, der er hærdet til 58–60 HRC, og den har fået en skandinavisk slibning, som er nem at vedligeholde og giver god kontrol i træ.</p>
-<p>Skæftet er belagt med sanoprene, som ligger godt i hånden og har et skridhæmmende greb, også når fingrene er våde eller kolde. Det gør den til et godt valg, hvis du bruger kniven meget og vil have noget, der ikke svigter, når du snitter og arbejder i alt slags vejr.</p>
+<p>Gerber Spine Fixed er kniven til dig, der bruger den meget og ikke vil være nervøs for at give den hårdt arbejde. Klingen går hele vejen gennem skaftet, og det gør kniven stærk og stabil, når du snitter optænding eller skærer reb i lejren.</p>
+<p>Grebet er belagt med gummi, så det ligger sikkert i hånden – også når fingrene er våde af regn eller stive af kulde. Det er en enkel kniv uden dikkedarer, der passer til de daglige opgaver på stien og ved bålet, og som er nem at tørre af og lægge tilbage i skeden.</p>
 HTML,
-			'good'    => [ 'Hårdt brug og lange ture', 'Våde og kolde fingre', 'Dig, der vil have en tyk, stærk klinge' ],
+			'good'    => [ 'Hårdt brug i lejren', 'Regn, kulde og våde fingre', 'Dig, der vil have en enkel og stærk kniv' ],
 			'less'    => [ 'Dig, der vil have den billigste kniv' ],
 		],
 		[

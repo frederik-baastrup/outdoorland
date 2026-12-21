@@ -11,7 +11,7 @@ return [
 	'excerpt'  => 'Med en solcelleoplader kan du lade telefon, powerbank og lygter, selv når der ikke er stikkontakt i nærheden. Her er vores bud på de 5 bedste solcelleopladere fra de butikker, vi samarbejder med.',
 	'more_cat' => 'udstyr',
 	'intro'    => <<<'HTML'
-<p>På en weekend i skoven klarer telefonen sig som regel. På en uge i bjergene, en festival uden strøm eller en campingtur, hvor GPS, lommelygte og kamera alle skal bruge saft, er det en anden sag. En solcelleoplader giver dig mulighed for at hente energi fra solen og fylde den op i batteriet, mens du går, spiser frokost eller slapper af foran teltet.</p><p>Det er vigtigt at forstå forskellen på de forskellige typer. Nogle er powerbanks med små solceller på bagsiden, som mest virker som en nødløsning, mens andre er foldbare paneler, der lader hurtigt, når solen står højt. Her er fem solcelleopladere, der dækker begge dele: den billige nødløsning, den robuste powerbank, den store powerbank med udfoldelige paneler, det foldbare panel og det kraftige panel til lejren.</p>
+<p>På en weekend i skoven klarer telefonen sig som regel. På en uge i bjergene, en festival uden strøm eller en campingtur, hvor GPS, lommelygte og kamera alle skal bruge saft, er det en anden sag. En solcelleoplader giver dig mulighed for at hente energi fra solen og fylde den op i batteriet, mens du går, spiser frokost eller slapper af foran teltet.</p><p>Det er vigtigt at forstå forskellen på de forskellige typer. Nogle er powerbanks med små solceller på bagsiden, som mest virker som en nødløsning, mens andre er foldbare paneler, der lader hurtigt, når solen står højt. Her er fem solcelleopladere, der dækker begge dele: den billige nødløsning, den robuste powerbank, den store powerbank med udfoldelige paneler, det foldbare panel og panelet med indbygget batteri.</p>
 HTML,
 	'picks'    => [
 		[
@@ -57,18 +57,18 @@ HTML,
 			'less'    => [ 'Letvægtsture – den er større og tungere' ],
 		],
 		[
-			'ean'     => '5710927064812',
-			'price'   => 899,
-			'name'    => 'Lakuda Solcellepanel 80W',
-			'role'    => 'Kraftigst til lejren',
+			'ean'     => '0850003383729',
+			'price'   => 1119,
+			'name'    => 'BioLite SolarPanel 10+',
+			'role'    => 'Bedst med indbygget batteri',
 			'reviews' => [],
-			'verdict' => 'Solcellepanel på 80 W med to USB-udgange og 18 V DC.',
+			'verdict' => 'Foldbart 10 W solcellepanel med indbygget 3.200 mAh batteri, solur og støtteben, der kan drejes 360 grader. IPX4.',
 			'why'     => <<<'HTML'
-<p>Lakuda Solcellepanel 80W er til dig, der har en fast base – en campingplads, en autocamper eller et sommerhus uden strøm – og vil have et panel med god effekt. Med 80 W er det et af de kraftigste paneler i vores udvalg, og det kan hente meget mere strøm end de små solceller på en powerbank.</p>
-<p>Panelet har to USB-udgange til telefon og mindre udstyr samt en 18 V DC-udgang, som du kan bruge til at lade et kompatibelt batteri eller en el-station. Det er et større panel, der kræver plads og et stabilt sted at stå i solen, men til gengæld får du en oplader, der er til at stole på, når du bor i lejren i flere dage.</p>
+<p>BioLite SolarPanel 10+ er til dig, der vil have panel og batteri i én enhed. Det foldbare panel på 10 W lader et indbygget batteri på 3.200 mAh op i løbet af dagen, så du kan lade telefonen eller lygten om aftenen, når solen er gået ned – uden at skulle have en ekstra powerbank med.</p>
+<p>Et lille solur hjælper dig med at vende panelet rigtigt mod solen, og støttebenet kan drejes hele vejen rundt, så panelet kan stå på jorden i den rette vinkel. Det er IPX4-klassificeret og tåler dermed vandsprøjt. Panelet vejer 560 g, så det kan komme med i rygsækken, men det gør sig bedst, når du bliver et par dage samme sted.</p>
 HTML,
-			'good'    => [ 'Camping og autocamper', 'Sommerhus uden strøm', 'Dig, der vil have meget effekt' ],
-			'less'    => [ 'Rygsækture, hvor vægten tæller' ],
+			'good'    => [ 'Lejrliv og campingture', 'Dig, der vil lade om aftenen uden ekstra powerbank', 'Dig, der vil have det nemt at vende panelet mod solen' ],
+			'less'    => [ 'Dig, der skal lade store enheder hurtigt' ],
 		],
 		[
 			'ean'     => '4040849492167',

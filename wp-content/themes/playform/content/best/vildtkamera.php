@@ -57,18 +57,18 @@ HTML,
 			'less'    => [ 'Steder, hvor solen aldrig når ind', 'Dig, der vil have billederne sendt hjem over mobilnettet' ],
 		],
 		[
-			'ean'     => '74166510',
-			'price'   => 800,
-			'name'    => 'KeepGuard KW571',
+			'ean'     => '4047865001830',
+			'price'   => 1179,
+			'name'    => 'Zeiss Secacam 3',
 			'role'    => 'Bedst til billedkvalitet',
 			'reviews' => [],
-			'verdict' => 'Vildtkamera med 30 megapixel og hurtig reaktionstid til dig, der kræver driftssikkerhed og højopløselige billeder.',
+			'verdict' => 'Vildtkamera fra Zeiss med 60 sorte LED’er til natbilleder og video i op til 1920 × 1080 pixel.',
 			'why'     => <<<'HTML'
-<p>KeepGuard KW571 er til dig, der stiller krav om driftssikkerhed og gode billeder i høj opløsning. Kameraet har en opløsning på 30 megapixel og en hurtig reaktionstid, så du får billedet, mens dyret stadig er i feltet.</p>
-<p>Du kan også finde det under navnet KG571, men det er den samme model.</p>
+<p>Zeiss Secacam 3 er til dig, der vil have skarpe billeder af det, der bevæger sig på foderpladsen eller veksler – både dag og nat. Kameraet tager stillbilleder og video i op til 1920 × 1080 pixel, så du kan se detaljer som gevir, køn og kondition, når du gennemgår optagelserne.</p>
+<p>Om natten lyser kameraet op med infrarød flash fra 60 sorte LED’er. Det giver brugbare natbilleder uden et synligt hvidt blitz. Zeiss er et af de store navne inden for jagtoptik, og Secacam 3 er et godt valg, hvis billedkvaliteten er det vigtigste for dig.</p>
 HTML,
-			'good'    => [ 'Billeder i høj opløsning', 'Hurtig reaktion', 'Fast opsætning i marken' ],
-			'less'    => [ 'Dig, der vil have billederne direkte på telefonen' ],
+			'good'    => [ 'Skarpe billeder dag og nat', 'Video i Full HD', 'Fast opsætning i marken' ],
+			'less'    => [ 'Dig, der vil have det billigste kamera' ],
 		],
 		[
 			'ean'     => '34119549',

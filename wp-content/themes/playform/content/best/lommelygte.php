@@ -44,19 +44,18 @@ HTML,
 			'less'    => [ 'Meget lang rækkevidde', 'Lader med micro-USB, ikke USB-C' ],
 		],
 		[
-			'ean'     => '0015286303301',
-			'price'   => 577,
-			'name'    => 'COAST XP6R',
+			'ean'     => '7318860208553',
+			'price'   => 429,
+			'name'    => 'Silva Zoomlight 1000',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Kun 9,5 cm lang, men med 400 lumen, 180 meters rækkevidde og skydefokus fra bredt lys til spot.',
+			'verdict' => 'Silvas kraftigste lommelygte: 1000 lumen, zoom fra bredt til samlet lys, IP68 og genopladeligt 18650-batteri med i købet.',
 			'why'     => <<<'HTML'
-<p>COAST XP6R er lommelygten, du rent faktisk har på dig. Den er knap 10 cm lang og let, så den forsvinder i lommen eller tasken og er klar, når du får brug for den – på arbejdet, i bilen eller på tur.</p>
-<p>Med 400 lumen lyser den op til 180 meter frem. Du vælger mellem lav, mellem og høj, og med skydefokus går du fra bredt lys til et samlet spot på et øjeblik. På højeste trin holder batteriet knap to timer, og på lavt lys op til 10 timer.</p>
-<p>Det indbyggede Zithion-X-batteri lades op, så du slipper for at købe nye batterier. Løber det tørt, kan lygten også køre på et CR123-litiumbatteri, som du dog selv skal købe. Den er IP54-beskyttet mod støv og vandsprøjt.</p>
+<p>Silva Zoomlight 1000 er til dig, der vil have meget lys uden at betale for det dyreste. Den giver 1000 lumen, og med zoomen indstiller du strålen, så du enten lyser bredt op omkring teltet eller samler lyset og ser langt ned ad stien.</p>
+<p>Lygten er kompakt og robust, og den er IP68-klassificeret, så den er tæt mod støv og vand og ikke giver op i et regnvejr. Et genopladeligt 18650-batteri følger med, så du slipper for at købe engangsbatterier. Det er Silvas mest kraftfulde lommelygte, og den er et godt valg til turen, bilen og skuffen derhjemme.</p>
 HTML,
-			'good'    => [ 'Allround til lommen og tasken', 'Fornuftigt budget', 'Backup med CR123-batteri' ],
-			'less'    => [ 'Kraftig regn og vand – den er kun stænktæt' ],
+			'good'    => [ 'Allround til tur, bil og hjem', 'Fornuftigt budget', 'Regn og fugt' ],
+			'less'    => [ 'Dig, der vil køre på almindelige AA-batterier' ],
 		],
 		[
 			'ean'     => '0038739530420',
@@ -74,8 +73,9 @@ HTML,
 			'less'    => [ 'Meget kraftigt lys' ],
 		],
 		[
-			'ean'     => '5060063228198',
-			'price'   => 553,
+			'ean'     => '5060063229102',
+			'eans'    => [ '5060063229102', '5060063228198' ],
+			'price'   => 769,
 			'name'    => 'Nebo Davinci 3500',
 			'role'    => 'Mest lys',
 			'reviews' => [],

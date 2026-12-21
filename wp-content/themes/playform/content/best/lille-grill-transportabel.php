@@ -10,7 +10,7 @@ return [
 	'excerpt'  => 'En lille, transportabel grill gør enhver tur til en grillfest. Her er vores bud på de 5 bedste små gasgrill og campinggrill fra de butikker, vi samarbejder med.',
 	'more_cat' => 'grill',
 	'intro'    => <<<'HTML'
-<p>Duften af grillmad ved stranden, på campingpladsen eller på altanen – det kræver ikke en stor grill. En lille, transportabel grill kan stå i bagagerummet, er hurtig at tænde og kan bruges overalt, hvor der er plads til at grille sikkert.</p><p>Herunder er vores bud på de 5 bedste små grill hos de butikker, vi samarbejder med, lige nu – fra den lette gasgrill i kuffertformat til den lille kulgrill til rygsækken.</p>
+<p>Duften af grillmad ved stranden, på campingpladsen eller på altanen – det kræver ikke en stor grill. En lille, transportabel grill kan stå i bagagerummet, er hurtig at tænde og kan bruges overalt, hvor der er plads til at grille sikkert.</p><p>Herunder er vores bud på de 5 bedste små grill hos de butikker, vi samarbejder med, lige nu – fra den lette gasgrill i kuffertformat til den lille kulgrill til skovturen.</p>
 HTML,
 	'picks'    => [
 		[
@@ -71,19 +71,18 @@ HTML,
 			'less'    => [ 'Den, der kun vil have en simpel grill' ],
 		],
 		[
-			'ean'     => '0054269000875',
-			'price'   => 393,
-			'name'    => 'UCO Grilliput',
-			'role'    => 'Bedst til rygsækken',
+			'ean'     => '0077924003134',
+			'price'   => 675,
+			'name'    => 'Weber Smokey Joe Premium',
+			'role'    => 'Bedste lille kulgrill',
 			'reviews' => [],
-			'verdict' => 'Minigrill i rustfrit stål på 560 g, der pakkes ned i ét rør på 28 cm.',
+			'verdict' => 'Lille, bærbar kulgrill fra Weber, der er nem at have med i bagagerummet og har varmeskjold på håndtaget.',
 			'why'     => <<<'HTML'
-<p>UCO Grilliput er til dig, der vil have grillen med på vandreturen, cykelturen eller til stranden uden at mærke det i rygsækken. Den vejer kun 560 g, og alle delene pakkes ned i et rør på 2,2 × 28 cm, der let finder plads i en sidelomme.</p>
-<p>Den er hurtig at pakke ud og samle, og samlet måler den 28 × 27 × 15 cm – en lille, solid grill til frokosten i det fri. Grillen er lavet af rustfrit stål, så den er både holdbar og står stabilt.</p>
-<p>Når I har spist, kan grillen komme i opvaskemaskinen, så den er ren og klar til næste tur.</p>
+<p>Weber Smokey Joe Premium er til dig, der vil have den klassiske kulgrillsmag med på skovturen, stranden eller campingpladsen. Det er en lille, kompakt kulgrill, der er nem at bære og nem at få plads til i bagagerummet ved siden af kølekassen og tæppet.</p>
+<p>Håndtaget har et varmeskjold, så du kan tage fat i låget, mens der er gang i kullene. Som med alle kulgrill skal du give den tid til at blive varm og til at køle af igen, før den skal i bilen – men til gengæld kræver den hverken gasdåser eller strøm.</p>
 HTML,
-			'good'    => [ 'Vandreture og picnic', 'Lavt budget', 'Dig, der tæller gram' ],
-			'less'    => [ 'Store selskaber' ],
+			'good'    => [ 'Skovtur og strand', 'Dig, der vil have kulgrillsmag', 'Grill uden gas og strøm' ],
+			'less'    => [ 'Store selskaber', 'Altaner, hvor kulgrill ikke er tilladt' ],
 		],
 	],
 	'guide'    => <<<'HTML'

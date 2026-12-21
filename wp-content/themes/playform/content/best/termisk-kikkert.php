@@ -15,17 +15,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6974004644079',
-			'price'   => 7445,
-			'name'    => 'Hikmicro Lynx 2.0',
+			'ean'     => '6976144456031',
+			'price'   => 7996,
+			'name'    => 'Pixfra Arc',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Termisk håndspotter, der slukker selv, når du tager den fra øjet, optager direkte i enheden og kører på 18650-batteri.',
+			'verdict' => 'Håndholdt termisk spotter, der er enkel at bruge og har både menu og manual på dansk.',
 			'why'     => <<<'HTML'
-<p>Hikmicro Lynx 2.0 er den termiske håndspotter, der gør det nemt at komme i gang. Den slukker selv, når du tager den væk fra øjet, så du sparer på batteriet, og du kan optage sekvenser direkte i enheden.</p>
-<p>Strømmen kommer fra et 18650-batteri, og den nyeste version har fået endnu bedre følsomhed end sin forgænger. Den er det oplagte første skridt, hvis du vil spotte vildt i mørket og ikke har brug for at skyde med termisk optik.</p>
+<p>Pixfra Arc er en termisk håndspotter til dig, der vil i gang med varmesøgende optik uden at skulle sætte dig ind i et kompliceret system. Den er lavet til at være enkel og brugervenlig, og både menuen og manualen er på dansk, så du hurtigt finder rundt i indstillingerne – også i mørket på hochsitzen.</p>
+<p>Som håndspotter bruger du den til at finde og bedømme vildt på marken og i skovkanten, før du beslutter, hvad der skal ske. Den er det oplagte første skridt, hvis du vil spotte i mørke og tåge og ikke har brug for termisk optik på riflen.</p>
 HTML,
-			'good'    => [ 'Spotting af vildt', 'Dig, der vil starte med termisk optik', 'Optagelse af observationer' ],
+			'good'    => [ 'Spotting af vildt', 'Dig, der vil starte med termisk optik', 'Dig, der vil have menu og manual på dansk' ],
 			'less'    => [ 'Dig, der skal bruge optikken som sigte på riflen' ],
 		],
 		[

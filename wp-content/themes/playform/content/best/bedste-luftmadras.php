@@ -28,33 +28,31 @@ HTML,
 			'less'    => [ 'Vandreture', 'Kolde nætter uden ekstra underlag' ],
 		],
 		[
-			'ean'     => '5709388137579',
-			'price'   => 649,
-			'name'    => 'Robens HybridCore 80',
+			'ean'     => '4021504290199',
+			'price'   => 799,
+			'name'    => 'Origin Outdoors Silver-Air',
 			'role'    => 'Bedst isoleret',
 			'reviews' => [],
-			'verdict' => 'R-værdi 3,5 til ned mod -7 °C på kun 630 g – varm søvn, der kan bæres i rygsækken.',
+			'verdict' => 'Oppusteligt liggeunderlag med R-værdi 5,6, Thermolite-fyld og reflekterende belægning – og det vejer kun 590 g.',
 			'why'     => <<<'HTML'
-<p>Robens HybridCore 80 er til dig, der vil sove varmt i teltet uden at slæbe på en tung madras. Med en R-værdi på 3,5 holder den kulden fra jorden ned mod -7 °C, så den kan bruges forår, sommer og efterår. Alligevel vejer den kun 630 g og pakkes ned til 25 × 12 cm.</p>
-<p>Isoleringen består af to lag MicroThermo Highloft i genanvendt polyester med et folielag imellem. Folien sidder i midten, så madrassen ikke knitrer, når du vender dig. De vandrette luftkamre former sig efter kroppen og giver god støtte, og stoffet i stærk strækpolyester er blødt mod huden.</p>
-<p>Peak Valve-ventilen har envejsteknologi og stort luftflow, så den er hurtig at puste op og tømme. Transporttaske følger med, og madrassen er PFC-fri og lavet af 100 % genanvendt polyester.</p>
+<p>Origin Outdoors Silver-Air er til dig, der vil sove varmt i teltet, også når nætterne bliver kolde. Med en R-værdi på 5,6 er det det bedst isolerede valg i guiden, og det er netop isoleringen, der adskiller et liggeunderlag fra en almindelig luftmadras, hvor kulden fra jorden trænger op.</p>
+<p>Varmen kommer fra to ting: et fyld af Thermolite og en reflekterende belægning, der holder mere af kropsvarmen inde. Underlaget er 6 cm tykt, så du ligger blødt, og med en vægt på 590 g kan det sagtens komme med i rygsækken på en vandretur.</p>
 HTML,
-			'good'    => [ 'Kølige nætter i telt', 'Vandre- og cykelture', 'Tre årstider' ],
-			'less'    => [ 'Dig, der vil have en bred og høj madras (51 × 8 cm)' ],
+			'good'    => [ 'Kolde nætter i telt', 'Vandre- og cykelture', 'Dig, der fryser let' ],
+			'less'    => [ 'Dig, der vil have en høj madras som en rigtig seng' ],
 		],
 		[
-			'ean'     => '5740000800198',
-			'price'   => 299,
-			'name'    => 'NordicHike luftmadras med fodpumpe',
+			'ean'     => '5045274557503',
+			'price'   => 499,
+			'name'    => 'Trespass Night Hive',
 			'role'    => 'Bedst til vandring og festival',
 			'reviews' => [],
-			'verdict' => 'Ultralet luftmadras i vandtæt polyester med indbygget fodpumpe – fyldt på få sekunder og rullet sammen på ingen tid.',
+			'verdict' => 'Kompakt liggeunderlag med luftfyldte skumkamre, der er nemt at have med på turen.',
 			'why'     => <<<'HTML'
-<p>NordicHikes luftmadras er til dig, der vil sove godt på turen, men ikke vil bære rundt på en tung madras. Den er designet ultralet og rulles sammen til en lille pakke, der kan ligge i rygsækken eller festivaltasken. Den passer lige så godt til vandreturen og fjeldet som til campingpladsen og roadtrippen.</p>
-<p>Den indbyggede fodpumpe gør, at du ikke skal have en ekstra pumpe med – og du slipper for at puste dig svimmel. Madrassen er fyldt på få sekunder, og den hurtige ventil gør det lige så nemt at få luften ud igen om morgenen.</p>
-<p>Stoffet er 190T polyester med vandtæt belægning, så den tåler fugt fra græs og teltbund. Bliver den beskidt, tørrer du den af, og den er hurtigt tør igen.</p>
+<p>Trespass Night Hive er til dig, der skal bære underlaget selv – på vandreturen, til festivalen eller på cykelferien. Pakket sammen er det meget kompakt, så det kan ligge i eller på rygsækken uden at fylde det hele.</p>
+<p>Underlaget er bygget med luftfyldte skumkamre. Luften giver komfort, og skummet hjælper med at holde på varmen, så du ikke mærker kulden fra jorden på samme måde som på en almindelig luftmadras. Det er ikke lige så tykt som en gæstemadras, men til en nat eller to i teltet er det et let og praktisk valg.</p>
 HTML,
-			'good'    => [ 'Festival og vandring', 'Dig, der rejser let', 'Lavt budget' ],
+			'good'    => [ 'Festival og vandring', 'Dig, der rejser let', 'Telt med lidt plads' ],
 			'less'    => [ 'Gæsteseng derhjemme' ],
 		],
 		[

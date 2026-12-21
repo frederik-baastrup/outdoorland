@@ -30,17 +30,17 @@ HTML,
 			'less'    => [ 'Dig, der kun skal bruge den til en kort picnic' ],
 		],
 		[
-			'ean'     => '4960589867912',
-			'price'   => 750,
-			'name'    => 'Snow Peak Soft Cooler 15',
+			'ean'     => '4960589867936',
+			'price'   => 600,
+			'name'    => 'Snow Peak Soft Cooler 13',
 			'role'    => 'Bedst til picnic og strandtur',
 			'reviews' => [],
-			'verdict' => 'Blød køletaske på 15 liter med plads til madpakke, kolde drikke og råvarer til et måltid under åben himmel.',
+			'verdict' => 'Kompakt køletaske på 13 liter med en høj, smal form, så store flasker kan stå op uden at tage meget plads.',
 			'why'     => <<<'HTML'
-<p>Snow Peak Soft Cooler 15 er en overskuelig køletaske, der er let at pakke til strandturen, picnicen eller en dag væk fra campingpladsen. Med 15 liter er der plads til madpakken, de kolde drikkevarer og råvarerne til et måltid, uden at tasken bliver så stor, at den fylder i bilen eller på cyklen.</p>
-<p>Den bløde konstruktion gør, at tasken kan presses sammen og stuves væk, når den ikke er i brug. Det er et godt valg, hvis du leder efter en køletaske med japansk friluftsdesign og et pænt, enkelt udtryk, og hvis du gerne vil have noget, der ser godt ud ved siden af tæppet i parken.</p>
+<p>Snow Peak Soft Cooler 13 er lavet til en dag ude: kolde drikke, madpakken og råvarerne til et enkelt måltid på stranden, i parken eller ved søen. Med 13 liter er den til et par personer, og den er nem at bære med fra bilen eller cyklen.</p>
+<p>Det særlige er formen. Tasken er høj og smal, så en stor flaske vand eller vin kan stå oprejst, og den fylder kun lidt på tæppet eller i fodrummet. Skal der mad og drikke med til hele familien, er en af de større tasker i guiden et bedre valg.</p>
 HTML,
-			'good'    => [ 'Picnic og strand', 'Dagsture i bil eller på cykel', 'Dig, der vil have en køletaske, der også ser godt ud' ],
+			'good'    => [ 'Picnic og strand', 'Store flasker, der skal stå op', 'Dagsture for et par personer' ],
 			'less'    => [ 'Flere dage uden adgang til is' ],
 		],
 		[

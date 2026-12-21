@@ -57,18 +57,19 @@ HTML,
 			'less'    => [ 'Lange vandreture, hvor hver gram tæller' ],
 		],
 		[
-			'ean'     => '5709388078780',
-			'price'   => 822,
-			'name'    => 'Outwell Grenada Lake',
+			'ean'     => '8712757478798',
+			'eans'    => [ '8712757478798', '8712757494101' ],
+			'price'   => 800,
+			'name'    => 'Travellife Barletta Recliner Comfort L',
 			'role'    => 'Mest komfort',
 			'reviews' => [],
-			'verdict' => 'Polstret campingstol fra Outwells Relax Range – mærkets mest eksklusive serie af campingmøbler.',
+			'verdict' => 'Positionsstol i 2D-mesh med 7 indstillinger og hovedpude – lavet til lange aftener i lejren.',
 			'why'     => <<<'HTML'
-<p>Outwell Grenada Lake er til dig, der ser camping som hygge og vil sidde rigtig godt. Stolen hører til Outwells Relax Range, som er mærkets mest eksklusive serie, og den har tyk polstring på både sæde og ryg, så den er lavet til lange ophold.</p>
-<p>Det gør den til et godt valg til campingvognen, forteltet og sommerhuset, hvor vægten ikke betyder så meget, og hvor siddekomforten gør hele forskellen en kølig aften.</p>
+<p>Travellife Barletta Recliner er til dig, der ser camping som hygge og vil sidde rigtig godt i mange timer. Ryggen kan stilles i 7 forskellige positioner, så du kan sidde op ved bordet til aftensmaden og lægge dig længere tilbage, når kaffen og bogen kommer frem. En hovedpude giver støtte til nakken.</p>
+<p>Stoffet er 2D-mesh, der lader luften komme igennem, så du ikke bliver svedig på ryggen en varm sommerdag. Det er en stor stol til campingvognen, forteltet og sommerhuset – ikke en, du bærer langt – men her gør siddekomforten hele forskellen.</p>
 HTML,
-			'good'    => [ 'Campingvogn og fortelt', 'Dig, der sidder længe', 'Dig, der vil have en blød, polstret stol' ],
-			'less'    => [ 'Rygsæksture og små bagagerum' ],
+			'good'    => [ 'Campingvogn og fortelt', 'Dig, der sidder længe', 'Varme sommerdage' ],
+			'less'    => [ 'Rygsækture og små bagagerum' ],
 		],
 		[
 			'ean'     => '0811666036735',
