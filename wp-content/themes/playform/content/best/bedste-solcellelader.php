@@ -43,18 +43,18 @@ HTML,
 			'less'    => [ 'Dem, der skal lade store enheder fra solen alene' ],
 		],
 		[
-			'ean'     => '5705730420733',
-			'price'   => 1000,
-			'name'    => 'Sandberg Solar 6-Panel Powerbank 20000',
+			'ean'     => '5705730421068',
+			'price'   => 1500,
+			'name'    => 'Sandberg Solar 5-Panel Powerbank 27000',
 			'role'    => 'Mest kapacitet',
 			'reviews' => [],
-			'verdict' => 'Powerbank med indbygget 20.000 mAh Li-Polymer-batteri og 6 udfoldelige solpaneler.',
+			'verdict' => 'Stor powerbank på 27.000 mAh med 5 udfoldelige solceller, der lader med op til 8 W i direkte sol, og trådløs opladning af mobilen.',
 			'why'     => <<<'HTML'
-<p>Sandberg Solar 6-Panel Powerbank 20000 er til dig, der vil have en stor powerbank med solceller, som du kan folde ud og lade i solen. Den har et indbygget Li-Polymer-batteri på 20.000 mAh, som du kan lade hjemmefra via USB-C eller Micro-USB, og de seks udfoldelige solpaneler kan hente ekstra strøm i løbet af dagen.</p>
-<p>Med 20.000 mAh er der strøm nok til at lade en telefon mange gange, og det er en klar fordel på ture, hvor stikkontakten er langt væk. Panelerne er tænkt som et supplement, så du bør lade den fuldt op hjemmefra, før du tager af sted.</p>
+<p>Sandberg Solar 5-Panel Powerbank 27000 er valget, når du har brug for et stort lager af strøm på turen. Batteriet rummer 27.000 mAh, og når du folder de fem solceller ud, kan de tilsammen levere op til 8 W i direkte sollys. Et lille LCD-display gør det nemt at holde øje med, hvor meget der er tilbage.</p>
+<p>Du kan lægge telefonen oven på powerbanken og lade den trådløst, hvis den understøtter det, så du slipper for et ekstra kabel i teltet. Selv med fem paneler er solen et tilskud og ikke hovedkilden til så stort et batteri, så lad den helt op hjemmefra, før du tager af sted, og brug panelerne til at holde den i gang undervejs.</p>
 HTML,
-			'good'    => [ 'Længere ture uden stikkontakt', 'Flere, der deler strøm', 'Rejser og lejrliv' ],
-			'less'    => [ 'Letvægtsture – den er større og tungere' ],
+			'good'    => [ 'Længere ture uden stikkontakt', 'Flere, der deler strøm', 'Dig, der vil lade mobilen uden kabel' ],
+			'less'    => [ 'Letvægtsture – så stor en kapacitet giver mere vægt' ],
 		],
 		[
 			'ean'     => '0850003383729',
