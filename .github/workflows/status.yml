@@ -1,0 +1,13 @@
+name: Status for baggrundsjob
+# Viser, hvor langt oprydning og omsortering er nået (headeren X-PF-Status). Ændrer intet på sitet.
+on: workflow_dispatch
+permissions: {}
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    env:
+      SITE_HOST: outdoorland.dk
+      ORIGIN_IP: 89.233.108.169
+    steps:
+      - run: |
+          curl -s -o /dev/null -D - --max-time 60 --resolve "$SITE_HOST:443:$ORIGIN_IP" "https://$SITE_HOST/wp-json/?pf_deploy=status-$GITHUB_RUN_ID" | grep -i "^x-pf-\|^HTTP"

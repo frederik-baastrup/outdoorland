@@ -30,5 +30,5 @@ return [
 		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt hos butikken, og deres sidste bestillingsdato før jul står på deres egne sider. Bestil i god tid, hvis du er i tvivl, især hvis gaven skal sendes til en anden adresse eller først er på lager hos en leverandør.' ],
 		[ 'Kan julegaven byttes efter jul?', 'Butikkernes regler for bytte er forskellige, og vilkårene står hos den enkelte butik. Mange giver forlænget bytteret på julegaver, men det skal du tjekke, før du bestiller. Bed om en byttebon eller gem ordrebekræftelsen, så hun kan bytte størrelse eller farve.' ],
 	],
-	'related'     => [ 'julegave-til-ham', 'julegave-til-campisten', 'julegave-til-vandreren', 'julegave-under-300-kr' ],
+	'related'     => [ 'julegave-til-ham', 'julegave-til-campisten', 'julegave-til-vandreren' ],
 ];

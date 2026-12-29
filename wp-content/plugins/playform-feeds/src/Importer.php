@@ -353,30 +353,48 @@ final class Importer {
 	public static function too_cheap( array $offer ): bool {
 		$min = method_exists( Config::class, 'min_price' ) ? (float) Config::min_price() : 0.0;
 		$p   = (float) ( $offer['price'] ?? 0 );
-		return $min > 0 && $p > 0 && $p < $min && ! ( (float) ( $offer['list_price'] ?? 0 ) > $p );
+		// Normalprisen tæller: en vare til 400 kr på tilbud til 250 kr bliver, en vare til 150 kr på tilbud gør ikke (30. dec. 2026).
+		if ( $min <= 0 || $p <= 0 || max( $p, (float) ( $offer['list_price'] ?? 0 ) ) >= $min || self::in_guide( $offer ) ) {
+			return false;
+		}
+		return ! self::other_shop_above_min( $offer, $min );
 	}
 
-	/** Kategori-minimumspris (Config::category_min_price()): billigere varer udelukkes, medmindre de er på tilbud. */
-	public static function cat_min( string $cat, array $offer ): string {
-		$mins = method_exists( Config::class, 'category_min_price' ) ? Config::category_min_price() : [];
-		$p    = (float) ( $offer['price'] ?? 0 );
-		if ( isset( $mins[ $cat ] ) && $p > 0 && $p < (float) $mins[ $cat ] && ! ( (float) ( $offer['list_price'] ?? 0 ) > $p ) ) {
-			return 'exclude';
+	/** Købsguidernes varer kommer altid med. */
+	public static function in_guide( array $offer ): bool {
+		return isset( Config::guide_eans()[ ltrim( (string) ( $offer['ean'] ?? '' ), '0' ) ] );
+	}
+
+	/** Har en anden butik varen over mindsteprisen? Så skal det billige tilbud med, ellers viser vi en forkert laveste pris. */
+	private static function other_shop_above_min( array $offer, float $min ): bool {
+		$ean = (string) ( $offer['ean'] ?? '' );
+		if ( '' === $ean ) {
+			return false;
 		}
-		return $cat;
+		global $wpdb;
+		return (bool) $wpdb->get_var( $wpdb->prepare( 'SELECT 1 FROM ' . Offers::table() . " WHERE ean = %s AND shop <> %s AND active = 1 AND category <> 'exclude' AND GREATEST( price, list_price ) >= %f LIMIT 1", $ean, (string) ( $offer['shop'] ?? '' ), $min ) );
+	}
+
+	/** Fjernede varetyper (Config::dropped_type()) udelukkes, medmindre varen er i en købsguide. */
+	public static function cat_min( string $cat, array $offer ): string {
+		return ! self::in_guide( $offer ) && Config::dropped_type( $cat, (string) ( $offer['name'] ?? '' ), (string) ( $offer['shop_category'] ?? '' ) ) ? 'exclude' : $cat;
 	}
 
 	public static function reclassify(): array {
 		global $wpdb;
 		$t       = Offers::table();
-		$rows    = $wpdb->get_results( "SELECT id, product_id, shop, name, brand, shop_category, price, list_price, category FROM $t", ARRAY_A );
+		$rows    = $wpdb->get_results( "SELECT id, product_id, shop, name, brand, shop_category, price, list_price, ean, category FROM $t", ARRAY_A );
 		$changed = [];
 		$moves   = [];
 		$shops   = Config::shops();
-		foreach ( $rows as $r ) {
-			$offer = [ 'shop' => (string) $r['shop'], 'name' => (string) $r['name'], 'brand' => (string) $r['brand'], 'shop_category' => (string) $r['shop_category'], 'price' => (float) $r['price'] ];
-			// Butikker, der er fjernet fra Config (fx Proshop 21. nov. 2026), ryddes også væk.
-			$cat   = ( ! isset( $shops[ $r['shop'] ] ) || self::too_cheap( $offer + [ 'list_price' => (float) $r['list_price'] ] ) ) ? 'exclude' : self::cat_min( Classifier::classify( $offer ), $offer + [ 'list_price' => (float) $r['list_price'] ] );
+		foreach ( $rows as $i => $r ) {
+			if ( $i % 1000 === 0 ) {
+				update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . " sorterer $i af " . count( $rows ), false );
+				update_option( 'playform_reclassify_due', time(), true ); // livstegn
+			}
+			$offer = [ 'shop' => (string) $r['shop'], 'name' => (string) $r['name'], 'brand' => (string) $r['brand'], 'shop_category' => (string) $r['shop_category'], 'price' => (float) $r['price'], 'ean' => (string) $r['ean'] ];
+			// Butikker, der er fjernet fra Config (fx lukkede programmer), ryddes væk (som Outdoorland).
+			$cat   = ! isset( $shops[ $r['shop'] ] ) ? 'exclude' : ( self::too_cheap( $offer + [ 'list_price' => (float) $r['list_price'] ] ) ? 'exclude' : self::cat_min( Classifier::classify( $offer ), $offer ) );
 			if ( $cat === $r['category'] ) {
 				continue;
 			}
@@ -388,8 +406,17 @@ final class Importer {
 			}
 			$changed[ (int) $r['product_id'] ] = true;
 		}
+		// Blev en tidligere kørsel afbrudt, kan produkter stå udgivet, selvom alle deres tilbud er udelukket: tag dem med.
+		foreach ( (array) $wpdb->get_col( "SELECT p.ID FROM {$wpdb->posts} p WHERE p.post_type = 'product' AND p.post_status = 'publish' AND EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.category = 'exclude' ) AND NOT EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.active = 1 AND x.category <> 'exclude' )" ) as $pid ) {
+			$changed[ (int) $pid ] = true;
+		}
+		update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' fundet ' . count( $changed ), false );
 		$today = current_time( 'Y-m-d' );
 		foreach ( array_keys( $changed ) as $n => $id ) {
+			if ( $n % 200 === 0 ) {
+				update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . " $n af " . count( $changed ), false );
+				update_option( 'playform_reclassify_due', time(), true ); // livstegn
+			}
 			ProductSync::refresh( $id, $today );
 			if ( ! Offers::for_product( $id ) ) {
 				wp_update_post( [ 'ID' => $id, 'post_status' => 'draft' ] );

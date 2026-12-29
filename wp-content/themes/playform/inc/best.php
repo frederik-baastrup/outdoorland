@@ -481,6 +481,7 @@ add_filter(
  */
 function playform_legacy_redirects(): array {
 	return [
+		'julegave-under-300-kr' => '/julegaveideer/', // varer under 300 kr er fjernet 30. dec. 2026
 		// Købsguides fra det gamle site: de fleste ligger på samme adresse (content/best/ eller 1:1 fra Internet Archive).
 		'bedste-luftmadras-test' => '/bedste-luftmadras/',
 		// Sider og kategorier fra det gamle site

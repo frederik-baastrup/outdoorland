@@ -150,6 +150,8 @@ add_filter(
 	static function ( $response ) {
 		if ( isset( $_GET['pf_deploy'] ) && $response instanceof WP_REST_Response ) { // phpcs:ignore
 			$response->header( 'X-PF-Upgrade', ! empty( $GLOBALS['pf_upgrade_ran'] ) ? 'ran' : 'skipped' );
+			$pf_n = wp_count_posts( 'product' );
+			$response->header( 'X-PF-Status', rawurlencode( get_option( 'playform_reclassify_progress', '-' ) . ' | sidst faerdig ' . ( ( (array) get_option( 'playform_reclassify_last' ) )['time'] ?? '-' ) . ' | udgivet ' . $pf_n->publish . ' kladder ' . $pf_n->draft . ' | slettet ' . (int) get_option( 'playform_purge_excluded_count' ) . ' | due ' . get_option( 'playform_reclassify_due', '-' ) . ' next ' . wp_next_scheduled( 'playform_reclassify' ) . ' | nu ' . gmdate( 'H:i:s' ) . ' ' . time() ) );
 			$response->header( 'X-PF-Purge', (string) get_option( 'playform_last_purge', 'never' ) );
 			$response->header( 'X-PF-Css', (string) filemtime( get_template_directory() . '/assets/css/main.css' ) );
 			// Produkter i købsguides, der ikke kan købes: guide:EAN=status (status, lager, kategori).
@@ -248,6 +250,10 @@ function playform_run_upgrades(): void {
 	playform_ensure_how_page();
 	playform_ensure_method_page();
 	playform_ensure_about_page();
+	// Sletning af kategorier er tung (varerne tælles om): i cron, ikke i et besøg.
+	if ( ! wp_next_scheduled( 'playform_drop_categories' ) ) {
+		wp_schedule_single_event( time() + 10, 'playform_drop_categories' );
+	}
 	playform_vary_default_texts();
 	playform_fix_default_site_name();
 	playform_author_profile();
@@ -272,7 +278,8 @@ function playform_run_upgrades(): void {
 		if ( get_option( 'playform_config_hash' ) === md5( $raw ) ) { // gammel nøgle (hele filen) – skift uden omsortering
 			update_option( 'playform_config_hash', $hash, false );
 		}
-		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '1' ) && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '1' ) && ! wp_next_scheduled( 'playform_reclassify' ) && ! get_option( 'playform_reclassify_due' ) ) {
+			update_option( 'playform_reclassify_due', 1, true ); // genstartes af vagthunden, hvis cron-opgaven går tabt
 			update_option( 'playform_resub_v', '1', false ); // 5. nov. 2026: underkategorier sættes på alle produkter én gang
 			wp_schedule_single_event( time() + 60, 'playform_reclassify' );
 		}
@@ -1104,16 +1111,25 @@ add_action(
 	'playform_reclassify',
 	static function () {
 		@set_time_limit( 0 ); // phpcs:ignore
+		update_option( 'playform_reclassify_due', time(), true );
+		update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' startet ' . PHP_SAPI, false );
+		register_shutdown_function(
+			static function () {
+				$e = error_get_last();
+				if ( $e && in_array( $e['type'], [ E_ERROR, E_CORE_ERROR, E_COMPILE_ERROR, E_RECOVERABLE_ERROR ], true ) ) {
+					update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' FEJL ' . mb_substr( $e['message'], 0, 300 ) . ' ' . basename( $e['file'] ) . ':' . $e['line'], false );
+				}
+			}
+		);
 		$res = \Playform\Feeds\Importer::reclassify();
 		update_option( 'playform_config_hash', md5( (string) preg_replace( '~public static function site\(\).*?\n\t}\n~s', '', (string) file_get_contents( WP_PLUGIN_DIR . '/playform-feeds/src/Config.php' ) ) ), false ); // phpcs:ignore
 		update_option( 'playform_reclassify_last', [ 'time' => current_time( 'mysql' ) ] + $res, false );
-		playform_remove_dropped_categories();
-		if ( ! wp_next_scheduled( 'playform_purge_excluded' ) ) {
-			wp_schedule_single_event( time() + 120, 'playform_purge_excluded' );
-		}
+		do_action( 'playform_purge_excluded' );
 		if ( method_exists( '\\Playform\\Feeds\\ImageCache', 'purge_inactive' ) ) {
 			update_option( 'playform_image_purge_last', [ 'time' => current_time( 'mysql' ), 'deleted' => \Playform\Feeds\ImageCache::purge_inactive() ], false );
 		}
+		delete_option( 'playform_reclassify_due' );
+		do_action( 'litespeed_purge_all' );
 	}
 );
 
@@ -1152,7 +1168,8 @@ add_action(
 		}
 		update_option( 'playform_purge_excluded_count', (int) get_option( 'playform_purge_excluded_count', 0 ) + count( $ids ), false );
 		wp_cache_flush();
-		wp_schedule_single_event( time() + 60, 'playform_purge_excluded' );
+		update_option( 'playform_reclassify_due', time(), true );
+		do_action( 'playform_purge_excluded' ); // næste portion med det samme
 	}
 );
 
@@ -1172,6 +1189,17 @@ add_action(
  * så adresserne giver 404 og playform_legacy_redirects() sender dem videre. Produkterne er allerede skjult af reclassify.
  */
 function playform_remove_dropped_categories(): void {
+	$old = get_page_by_path( 'julegave-under-300-kr' );
+	if ( $old ) {
+		wp_trash_post( $old->ID );
+	}
+	foreach ( playform_dropped_categories() as $slug => $parent ) {
+		$t = get_term_by( 'slug', $slug, 'product_cat' );
+		$p = get_term_by( 'slug', $parent, 'product_cat' );
+		if ( $t instanceof WP_Term && $p instanceof WP_Term && (int) $t->parent === (int) $p->term_id ) {
+			wp_delete_term( $t->term_id, 'product_cat' );
+		}
+	}
 	$keep = array_keys( \Playform\Feeds\Config::categories() );
 	foreach ( [ 'outdoortoej', 'gummistoevler', 'vinterstoevler', 'trailsko' ] as $slug ) {
 		if ( in_array( $slug, $keep, true ) ) {
@@ -1441,4 +1469,28 @@ add_action(
 			\Playform\Feeds\Sales::refresh_all( current_time( 'Y-m-d' ) );
 		}
 	}
+);
+
+add_action(
+	'playform_drop_categories',
+	static function (): void {
+		@set_time_limit( 0 ); // phpcs:ignore
+		wp_defer_term_counting( true );
+		playform_remove_dropped_categories();
+		wp_defer_term_counting( false );
+		do_action( 'litespeed_purge_all' );
+	}
+);
+
+// Vagthund: omsorteringen startes igen, hvis cron-opgaven er gået tabt (et andet langt job kan overskrive cron-listen),
+// eller hvis kørslen blev afbrudt (intet livstegn i 60 min). Værdien er 1 = venter, ellers tidspunktet for sidste livstegn.
+add_action(
+	'init',
+	static function (): void {
+		$due = (int) get_option( 'playform_reclassify_due' );
+		if ( $due && $due < time() - 60 * MINUTE_IN_SECONDS && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+			wp_schedule_single_event( time(), 'playform_reclassify' );
+		}
+	},
+	60
 );

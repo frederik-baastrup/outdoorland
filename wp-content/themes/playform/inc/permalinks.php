@@ -123,6 +123,12 @@ add_action(
 		}
 		$last = end( $segs );
 		$last = $aliases[ $last ] ?? $last;
+		$drop = playform_dropped_categories();
+		$last = 'tilbud' === $last && $n > 1 && isset( $drop[ $segs[ count( $segs ) - 2 ] ] ) ? $segs[ count( $segs ) - 2 ] : $last;
+		if ( isset( $drop[ $last ] ) ) { // fjernet underkategori: til hovedkategoriens første side
+			$page = 0;
+			$last = $drop[ $last ];
+		}
 		$t    = get_term_by( 'slug', sanitize_title( $last ), 'product_cat' );
 		if ( $t ) {
 			$go( $with_page( $t, $page ) );
@@ -165,3 +171,14 @@ add_filter(
 	10,
 	3
 );
+
+/** Fjernede underkategorier: slug => hovedkategori (content/dropped-categories.php). */
+function playform_dropped_categories(): array {
+	static $d = null;
+	if ( null === $d ) {
+		$f = get_template_directory() . '/content/dropped-categories.php';
+		$d = is_file( $f ) ? (array) require $f : [];
+	}
+	return $d;
+}
+

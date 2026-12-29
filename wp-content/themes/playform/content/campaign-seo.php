@@ -20,7 +20,7 @@ return [
 <p>Se tilbud på {cat:vandrerygsaekke|vandrerygsække}, {cat:pandelamper|pandelamper}, {cat:knive|knive}, {cat:stormkoekken|stormkøkkener} og {cat:termoflasker|termoflasker} – udstyr, der også er gode julegaver til den, der elsker at være ude.</p>
 
 <h3>Fiskeri og jagt</h3>
-<p>Fiskeforhandlerne har ofte tilbud på {cat:fiskestaenger|fiskestænger}, {cat:fiskehjul|fiskehjul} og {cat:endegrej|endegrej} i november, og jagtbutikkerne på {cat:jagttoej|jagttøj} og {cat:jagtoptik|optik}.</p>
+<p>Fiskeforhandlerne har ofte tilbud på {cat:fiskestaenger|fiskestænger}, {cat:fiskehjul|fiskehjul} og {cat:waders|waders} i november, og jagtbutikkerne på {cat:jagtoptik|optik} og {cat:jagtstoevler|jagtstøvler}.</p>
 
 <h3>Klar til næste tur: råd før du handler</h3>
 <ul>

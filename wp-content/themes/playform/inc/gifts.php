@@ -413,8 +413,7 @@ function playform_gift_tiers( string $slug, array $g ): array {
 
 function playform_gift_tier_labels(): array {
 	return [
-		[ 50, 200, 'Gaveidéer under 200 kr', 'Små gaver, der bliver brugt – oplagte til pakkeleg, kalendergaver eller som en ekstra lille pakke.' ],
-		[ 200, 500, 'Gaveidéer fra 200 til 500 kr', 'Det klassiske julegavebudget: gaver, der føles som noget, uden at budgettet sprænges.' ],
+		[ 100, 500, 'Gaveidéer under 500 kr', 'Det klassiske julegavebudget: gaver, der føles som noget, uden at budgettet sprænges.' ],
 		[ 500, 1000, 'Gaveidéer fra 500 til 1.000 kr', 'Til den nærmeste familie og kæresten – gaver af en kvalitet, der holder i mange år.' ],
 		[ 1000, 50000, 'Den store gave – over 1.000 kr', 'Skal det være den helt store julegave, er her udstyr, der virkelig gør en forskel i hverdagen.' ],
 	];

@@ -216,7 +216,7 @@ function playform_menu_top(): array {
 		[ 'rygsaekke', 'Rygsække', [ 'vandrerygsaekke', 'dagsrygsaekke', 'duffelbags' ], [ 'vandrerygsaek' => 'Bedste vandrerygsæk', 'bedste-dagsrygsaek' => 'Bedste dagsrygsæk' ] ],
 		[ 'fodtoej', 'Fodtøj', [ 'vandrestoevler', 'vandresko' ], [ 'vandrestoevler' => 'Bedste vandrestøvler' ] ],
 		[ 'udstyr', 'Udstyr', [ 'kikkerter', 'pandelamper', 'lommelygter', 'knive', 'multitools', 'vandrestave' ], [ 'bedste-kikkert' => 'Bedste kikkert', 'bedste-pandelampe' => 'Bedste pandelampe', 'lommelygte' => 'Bedste lommelygte' ] ],
-		[ 'fiskeri', 'Fiskeri & jagt', [ 'fiskestaenger', 'fiskehjul', 'waders', 'jagttoej', 'jagtoptik', 'jagtstoevler' ], [ 'bedste-waders' => 'Bedste waders', 'termisk-kikkert' => 'Bedste termiske kikkert', 'vildtkamera' => 'Bedste vildtkamera' ], 'jagt' ],
+		[ 'fiskeri', 'Fiskeri & jagt', [ 'fiskestaenger', 'fiskehjul', 'waders', 'jagtoptik', 'jagtstoevler', 'luftvaaben' ], [ 'bedste-waders' => 'Bedste waders', 'termisk-kikkert' => 'Bedste termiske kikkert', 'vildtkamera' => 'Bedste vildtkamera' ], 'jagt' ],
 	];
 }
 

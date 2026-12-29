@@ -94,7 +94,6 @@ final class Config {
 			'profgear'         => [ 'name' => 'ProfGear', 'url' => "$b&bannerid=109619&feedid=3592" ],
 			// Tilføjet 10. nov. 2026: brede butikker, hvor kun enkelte butikskategorier hører til nichen ('?' = vores regler afgør).
 			// Specialbutikken (arbejdstøj, værktøj, landbrug): kun vandrestøvler, waders, friluftsliv, rygsække, lygter, økser og jagt.
-			'specialbutikken'  => [ 'name' => 'Specialbutikken', 'url' => "$b&bannerid=101274&feedid=2934", 'category_map' => self::specialbutikken_map(), 'group_variants' => true, 'variant_strip' => [ '/\\s*\\((?:[^()]|\\([^()]*\\))*\\)\\s*$/u' ] ],
 			// Millida (madkasser til børn): kun køletasker og termo – ikke madkasser og bestik.
 			'millida'          => [ 'name' => 'Millida', 'url' => "$b&bannerid=115560&feedid=4180", 'category_map' => [ 'montii' => '?:køletaske|drikkedunk|termo', 'yumbox zuppa termomadkasser' => '?:køletaske|drikkedunk|termo' ] ],
 			// Solarcamp.dk (solcellelamper til haven): kun solcelleopladere og powerbanks.
@@ -246,7 +245,6 @@ final class Config {
 				'liggeunderlag'    => [ 'name' => 'Liggeunderlag', 'match' => 'liggeunderlag|sovemåtte|luftmadras|selvoppustelig|sleeping ?pad|oppusteligt? underlag|feltseng|campingseng' ],
 				// Vinterudgaver (står også under Soveposer/Liggeunderlag): navnet skal sige vinter, frostgrad eller høj R-værdi.
 				'vintersoveposer'      => [ 'name' => 'Vintersoveposer', 'match' => '^(?=.*(sovepose|sleeping ?bag)).*(vinter|winter|arctic|polar|ekspedition|expedition|-\s?(1[0-9]|[2-4][0-9]|[5-9])\s?°|komfort\s?-\s?\d)', 'not' => 'underlag|måtte|madras|lagen' ],
-				'vinterliggeunderlag'  => [ 'name' => 'Vinterliggeunderlag', 'match' => '^(?=.*(liggeunderlag|sovemåtte|sleeping ?(pad|mat)|selvoppustelig|oppusteligt? underlag)).*(vinter|winter|xtherm|x-therm|downmat|4[- ]?sæson|4[- ]?season|\br[- ]?(værdi|value)?:?\s?[4-9])' ],
 				'haengekoejer'     => [ 'name' => 'Hængekøjer', 'match' => 'hængekøje|hammock' ],
 				'campingmoebler'   => [ 'name' => 'Campingmøbler', 'match' => 'campingstol|campingbord|campingmøbel|klapstol|foldestol|festivalstol|\bstol\b|\bbord\b' ],
 				'telttilbehoer'    => [ 'name' => 'Telttilbehør', 'match' => 'pløk|bardun|footprint|teltunderlag|teltstang|myggenet|ydertelt|indertelt' ],
@@ -258,13 +256,11 @@ final class Config {
 				'vandfilter'       => [ 'name' => 'Vandfilter', 'match' => 'vandfilter|vandrensning|lifestraw|sawyer|katadyn' ],
 				'koeletasker'      => [ 'name' => 'Køletasker, kølebokse & køleskabe', 'match' => 'køletaske|køleboks|kølebox|cool ?box|cooler|køleskab' ],
 				'grill'            => [ 'name' => 'Grill til camping', 'match' => 'grill', 'not' => 'tang|børste|rist til|overtræk|termometer|handske|spyd|stick' ],
-				'turmad'           => [ 'name' => 'Turmad', 'match' => 'turmad|frysetørret|trekking ?mad|real turmat|drytech|måltid|morgenmad|dessert' ],
 				'baal'             => [ 'name' => 'Bål & ildsted', 'match' => 'bål|baal|fyrfad|ildsted|havepejs|terrassepejs|tændstål|firesteel|ildstål|optænding', 'not' => 'gryde|pande|kedel|saucepan|kasserolle|kop\b|krus|tallerken|bestik|stick|spyd|pind|tang\b|handske|kogebog' ], // kun selve ildstedet – ikke gryder og grejtilbehør med "bål" i butikkens navn (9. nov. 2026)
 			],
 			'rygsaekke' => [
 				'vandrerygsaekke'  => [ 'name' => 'Vandrerygsække', 'match' => 'vandrerygsæk|trekking|\b(4\d|5\d|6\d|7\d|8\d) ?l(iter)?\b|\b(4\d|5\d|6\d|7\d|8\d)\b(?!.*cm)', 'not' => 'drybag|pose' ],
 				'dagsrygsaekke'    => [ 'name' => 'Dagsrygsække', 'match' => 'daypack|dagsrygsæk|\b(1\d|2\d|3\d) ?l(iter)?\b', 'not' => 'drybag|pose' ],
-				'drybags'          => [ 'name' => 'Drybags & pakkeposer', 'match' => 'drybag|dry ?bag|pakkepose|kompressionspose|packing cube|vandtæt pose' ],
 				'duffelbags'       => [ 'name' => 'Duffelbags', 'match' => 'duffel' ],
 			],
 			'udstyr' => [
@@ -274,35 +270,23 @@ final class Config {
 				'multitools'       => [ 'name' => 'Multitools', 'match' => 'multitool|multi-tool|leatherman' ],
 				'kikkerter'        => [ 'name' => 'Kikkerter', 'match' => 'kikkert|binocular|monokular|afstandsmåler' ],
 				'vandrestave'      => [ 'name' => 'Vandrestave', 'match' => 'vandrestav|trekkingstav|nordic walking|stave?\b' ],
-				'foerstehjaelp'    => [ 'name' => 'Førstehjælp & overlevelse', 'match' => 'førstehjælp|nødtæppe|overlevelse|survival|prepping|nødradio' ],
 			],
 			'fodtoej' => [
 				'vandrestoevler'   => [ 'name' => 'Vandrestøvler', 'match' => 'vandrestøvle|trekkingstøvle|hiking ?boot|\bmid\b|støvle|boot', 'not' => 'gummistøvle|rubber boot|vinterstøvle|termostøvle|jagtstøvle' ],
 				'vandresko'        => [ 'name' => 'Vandresko', 'match' => 'vandresko|trekkingsko|hiking ?shoe|approach|\blow\b|\bsko\b' ],
-				'sandaler'         => [ 'name' => 'Sandaler', 'match' => 'sandal' ],
 			],
 			'fiskeri' => [
 				'fiskestaenger'    => [ 'name' => 'Fiskestænger', 'match' => 'stang|rod\b|rods\b', 'not' => 'holder|tasker?|rør|stangholder' ],
 				'fiskehjul'        => [ 'name' => 'Fiskehjul', 'match' => 'hjul|reel', 'not' => 'spole til|ekstraspole' ],
-				'endegrej'         => [ 'name' => 'Endegrej & agn', 'match' => 'wobler|wobbler|blink|spinner|gennemløber|jig|softbait|soft ?plastic|swimbait|crankbait|jerkbait|pirk|\bflue\b|\bfluer\b|lure|bait' ],
-				'fiskeline'        => [ 'name' => 'Fiskeline & forfang', 'match' => 'line\b|fletline|monofil|fluorocarbon|forfang|leader|braid' ],
 				'waders'           => [ 'name' => 'Waders & fisketøj', 'match' => 'wader|vadestøvle|vadebukser|fiskejakke|fiskevest|wading' ],
-				'fluebinding'      => [ 'name' => 'Fluebinding', 'match' => 'fly tying|fluebind|dubbing|hackle|marabou|tinsel|chenille|bindestik|fjer\b|saddle' ],
-				'fluefiskeri'      => [ 'name' => 'Fluefiskeri', 'match' => 'flue|fly\b|fly fishing', 'not' => 'fly tying|fluebind' ],
 			],
 			'vandsport' => [
 				'kajak-kano'       => [ 'name' => 'Kajak & kano', 'match' => 'kano|canoe|\\bkajak|kayak|gummibåd|belly ?boat|flydering' ],
-				'sup'              => [ 'name' => 'SUP-boards', 'match' => '\\bsup\\b|stand.?up|paddle ?board|padleboard' ],
-				'pagajer'          => [ 'name' => 'Pagajer', 'match' => 'pagaj|paddel|\\bpaddle\\b(?!.?board)' ],
-				'redningsveste'    => [ 'name' => 'Redningsveste', 'match' => 'redningsvest|svømmevest|secumar|flydevest' ],
-				'vaaddragter'      => [ 'name' => 'Våddragter & neopren', 'match' => 'våddragt|wetsuit|neopren|shorty|badesko|bootie' ],
 			],
 			'jagt' => [
-				'jagttoej'         => [ 'name' => 'Jagttøj', 'match' => 'jakke|jacket|bukser|trousers|vest|skjorte|trøje|hue|handske|camo|beklædning|\btøj\b|strømper|sokker|t-shirt|fleece|shorts|strik(?!er)|sweater|\bshirt|overshirt|\bcap\b|\bhat\b|onepiece|overtræk|regnfrakke|poncho|halsedisse|pandebånd|baselayer|bælte\b|\bseler\b|kasket|flatcap|beanie|pullover|half ?zip|sweatshirt|breeks|smock|rain ?set|gaiters|treggings' ],
 				'jagtstoevler'     => [ 'name' => 'Jagtstøvler', 'match' => 'støvle|boot|sko\b' ],
 				'jagtoptik'        => [ 'name' => 'Optik & vildtkameraer', 'match' => 'kikkert|optik|afstandsmåler|vildtkamera|jagtkamera|trail ?cam|termisk|nattesyn|night ?vision|spotter|digital scope|clip-?on|monokular|binokular' ],
 				'luftvaaben'       => [ 'name' => 'Luftpistoler & luftgeværer', 'match' => 'luftpistol|luftgevær|hagl til luft|skydekasse' ],
-				'jagthund'         => [ 'name' => 'Til jagthunden', 'match' => 'hund|halsbånd|apport|dummy|fløjte|sporline' ],
 			],
 		];
 	}
@@ -312,17 +296,56 @@ final class Config {
 		return [ 'trangia' => 'friluftskoekken', 'jetboil' => 'friluftskoekken', 'primus' => 'friluftskoekken', 'helinox' => 'camping', 'thermarest' => 'camping', 'therm-a-rest' => 'camping', 'exped' => 'camping', 'nordisk' => 'camping', 'hilleberg' => 'camping', 'msr' => 'friluftskoekken', 'petzl' => 'udstyr', 'led lenser' => 'udstyr', 'ledlenser' => 'udstyr', 'fenix' => 'udstyr', 'morakniv' => 'udstyr', 'leatherman' => 'udstyr' ];
 	}
 
-	/** Produkter, der aldrig skal med (navn eller butikkens kategori). */
-	/** Varer under denne pris kommer ikke med, medmindre de er på tilbud (ejerens valg 21. nov. 2026, spar CPU). */
+	/** Varer med normalpris under dette kommer ikke med, medmindre de er i en købsguide (ejerens valg 30. dec. 2026, før 100). */
 	public static function min_price(): float {
-		return 100;
+		return 300;
 	}
 
-	/** Højere minimumspris for enkelte kategorier (ejerens valg 26. nov. 2026). Tilbud tæller stadig med. */
-	public static function category_min_price(): array {
-		return [ 'fiskeri' => 150 ];
+	/** EAN'er i købsguiderne: kommer altid med, også under mindsteprisen. */
+	public static function guide_eans(): ?array {
+		static $eans = null;
+		if ( null === $eans ) {
+			$eans = [];
+			foreach ( glob( WP_CONTENT_DIR . '/themes/playform/content/best/*.php' ) ?: [] as $f ) {
+				if ( preg_match_all( "~'eans?'\s*=>\s*(?:\[([^\]]*)\]|'(\d{8,14})')~", (string) file_get_contents( $f ), $m, PREG_SET_ORDER ) ) {
+					foreach ( $m as $x ) {
+						preg_match_all( '~\d{8,14}~', ( $x[1] ?? '' ) . ' ' . ( $x[2] ?? '' ), $d );
+						foreach ( $d[0] as $e ) {
+							$eans[ ltrim( $e, '0' ) ] = true;
+						}
+					}
+				}
+			}
+		}
+		return $eans;
 	}
 
+	/**
+	 * Varetyper, der er fjernet 30. dec. 2026 (ejerens valg: færre, stærkere sider): fiskeri er kun stænger, hjul og
+	 * waders, og jagt er uden jagttøj. Købsguidernes varer kommer altid med (Importer::cat_min()).
+	 */
+	public static function dropped_type( string $cat, string $name, string $shop_cat = '' ): bool {
+		if ( ! in_array( $cat, [ 'fiskeri', 'jagt' ], true ) || Subcategories::match( $cat, $name, [], '' ) ) {
+			return false;
+		}
+		$path = explode( '>', $shop_cat );
+		$last = trim( (string) end( $path ) );
+		if ( 'fiskeri' === $cat ) {
+			// Mange stænger og hjul har ikke ordet i navnet ("Scott Swing"): butikkens egen kategori eller længden i fod afgør det.
+			$keep = preg_match( '~\b(rods?|reels?)$|combos|stang\b|stænger|hjul\b|baitrunner|spinnesæt|waders$|waders /|åndbare? waders~iu', $last ) && ! preg_match( '~holder|accessor|tilbehør~iu', $last );
+			return ! $keep && ! preg_match( '~\bfod\b.*(\d ?g\b|#)|\d ?-?delt\b~iu', $name );
+		}
+		if ( preg_match( '~fishing|fiskeri|fiskegrej|flueline~iu', $shop_cat ) ) {
+			return true; // flueliner m.m. med "camo" i navnet
+		}
+		if ( preg_match( '~camouflagenet|slørnet|rygsæk|telt\b|taske|skjul|stol\b|sigte|kikkert|\bbag\b|kniv~iu', $name ) ) {
+			return false;
+		}
+		return preg_match( '~jakke|jacket|bukser|trousers|vest|skjorte|trøje|hue|handske|beklædning|\btøj\b|strømper|sokker|t-shirt|fleece|shorts|strik(?!er)|sweater|\bshirt|overshirt|\bcap\b|\bhat\b|onepiece|overtræk|regnfrakke|poncho|halsedisse|pandebånd|baselayer|bælte\b|\bseler\b|kasket|flatcap|beanie|pullover|half ?zip|sweatshirt|breeks|smock|rain ?set|gaiters|treggings|vanter|glomitts|base ?layer|\bpolo|overall|gilet|undertøj|underbuks|long johns|regnsæt|cardigan|\buldsok|buks|tights|gloves|\bbib\b~iu', $name )
+			|| ( preg_match( '~jagttøj|bukser|jakke|skjorte|veste?\b|trøje|handske|kasket|hatte|strømpe|shorts|undertøj|fleece|t-shirt|tøj og sko|beklædning|regntøj~iu', $shop_cat ) && ! preg_match( '~fodtøj$|støvle|sko$|taske|rygsæk|kniv|optik~iu', $last ) );
+	}
+
+	/** Produkter, der aldrig skal med (navn eller butikkens kategori). */
 	public static function exclude(): array {
 		return [
 			// Fluebinding er fjernet (ejerens valg 21. nov. 2026, spar CPU).

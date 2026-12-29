@@ -5,14 +5,14 @@ defined( 'ABSPATH' ) || exit;
 return [
 	'bedste-campingbord' => 'campingmoebler',
 	'bedste-duffelbag' => 'duffelbags',
-	'bedste-jagtbukser' => 'jagttoej',
+	'bedste-jagtbukser' => 'jagt',
 	'bedste-jagtkniv' => 'knive',
 	'bedste-liggeunderlag' => 'liggeunderlag',
 	'bedste-madkasse' => 'friluftskoekken',
 	'bedste-rygsaek-til-boern' => 'dagsrygsaekke',
 	'bedste-termokrus' => 'termoflasker',
 	'bedste-campingbestik' => 'kogegrej',
-	'bedste-toersaek' => 'drybags',
+	'bedste-toersaek' => 'rygsaekke',
 	'bedste-drikkeflaske' => 'termoflasker',
 	'bedste-regnslag-til-rygsaek' => 'rygsaekke',
 ];
