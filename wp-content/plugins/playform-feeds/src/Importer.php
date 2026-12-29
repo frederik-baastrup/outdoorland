@@ -406,9 +406,9 @@ final class Importer {
 			}
 			$changed[ (int) $r['product_id'] ] = true;
 		}
-		// Blev en tidligere kørsel afbrudt, kan produkter stå udgivet, selvom alle deres tilbud er udelukket: tag dem med.
-		foreach ( (array) $wpdb->get_col( "SELECT p.ID FROM {$wpdb->posts} p WHERE p.post_type = 'product' AND p.post_status = 'publish' AND EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.category = 'exclude' ) AND NOT EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.active = 1 AND x.category <> 'exclude' )" ) as $pid ) {
-			$changed[ (int) $pid ] = true;
+		// Produkter uden et eneste gyldigt tilbud skjules samlet; resten opdateres enkeltvis nedenfor.
+		foreach ( self::draft_excluded() as $pid ) {
+			unset( $changed[ $pid ] );
 		}
 		update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' fundet ' . count( $changed ), false );
 		$today = current_time( 'Y-m-d' );
@@ -430,6 +430,21 @@ final class Importer {
 		// hvis hovedkategori ikke flyttede sig. Før blev nye underkategorier stående tomme, indtil et produkt blev opdateret.
 		$resubbed = self::resubcategorize( array_keys( $changed ) );
 		return [ 'changed' => count( $changed ), 'moves' => $moves, 'subcategories' => $resubbed ];
+	}
+
+	/**
+	 * Skjuler alle udgivne produkter, hvis tilbud alle er udelukket eller inaktive – direkte i databasen, for enkeltvis
+	 * (wp_update_post) tager tusindvis af varer timer. Fanger også rester fra en afbrudt kørsel. Returnerer id'erne.
+	 */
+	public static function draft_excluded(): array {
+		global $wpdb;
+		$t   = Offers::table();
+		$ids = array_map( 'intval', (array) $wpdb->get_col( "SELECT p.ID FROM {$wpdb->posts} p WHERE p.post_type = 'product' AND p.post_status = 'publish' AND EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.category = 'exclude' ) AND NOT EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.active = 1 AND x.category <> 'exclude' )" ) );
+		foreach ( array_chunk( $ids, 1000 ) as $part ) {
+			$wpdb->query( "UPDATE {$wpdb->posts} SET post_status = 'draft' WHERE ID IN (" . implode( ',', $part ) . ')' );
+		}
+		wp_cache_flush();
+		return $ids;
 	}
 
 	/** Regner underkategorier om for alle udgivne produkter (undtagen $skip, der lige er opdateret). Returnerer antal ændrede. */
