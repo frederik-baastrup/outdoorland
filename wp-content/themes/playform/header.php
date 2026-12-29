@@ -52,6 +52,7 @@ $pf_usps  = [
 				if ( is_singular( 'product' ) ) {
 					$current = playform_root_slug( (string) get_post_meta( get_the_ID(), '_pf_category', true ) );
 				}
+				$current = 'jagt' === $current ? 'fiskeri' : $current; // jagt ligger under "Fiskeri & jagt"
 				foreach ( playform_menu() as $item ) :
 					?>
 					<div class="mm__item" data-mm>
@@ -61,49 +62,28 @@ $pf_usps  = [
 							echo esc_html( $item['label'] );
 							?></a>
 						<div class="mm__panel">
-							<div class="mm__inner">
-								<div class="mm__cats<?php echo count( $item['primary'] ) > 7 ? ' mm__cats--2' : ''; ?>">
-									<span class="mm__title">Kategorier</span>
-									<a class="mm__all" href="<?php echo esc_url( $item['url'] ); ?>">Se alle <?php echo esc_html( mb_strtolower( $item['label'] ) ); ?></a>
-									<?php foreach ( $item['primary'] as $i => $p ) : ?>
-										<a href="<?php echo esc_url( $p['url'] ); ?>" class="mm__cat<?php echo $i === 0 ? ' is-active' : ''; ?>" data-pane="<?php echo (int) $i; ?>"><?php echo esc_html( $p['label'] ); ?><?php echo playform_icon( 'chevron', 14 ); // phpcs:ignore ?></a>
+							<div class="mm__inner mm__inner--flat">
+								<div class="mm__col">
+									<span class="mm__title"><?php echo esc_html( $item['label'] ); ?></span>
+									<?php foreach ( $item['primary'] as $p ) : ?>
+										<a href="<?php echo esc_url( $p['url'] ); ?>"><?php echo esc_html( $p['label'] ); ?></a>
+									<?php endforeach; ?>
+									<?php foreach ( $item['all'] as [ $label, $url ] ) : ?>
+										<a href="<?php echo esc_url( $url ); ?>" class="mm__more"><?php echo esc_html( $label ); ?> &rarr;</a>
 									<?php endforeach; ?>
 								</div>
-								<?php foreach ( $item['primary'] as $i => $p ) : ?>
-									<div class="mm__pane<?php echo $i === 0 ? ' is-active' : ''; ?>" data-pane="<?php echo (int) $i; ?>">
-										<?php if ( $p['subs'] ) : ?>
-											<div class="mm__col">
-												<span class="mm__title"><?php echo esc_html( $p['label'] ); ?></span>
-												<?php foreach ( $p['subs'] as [ $label, $url ] ) : ?>
-													<a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?></a>
-												<?php endforeach; ?>
-												<a href="<?php echo esc_url( $p['url'] ); ?>" class="mm__more">Se alle <?php echo esc_html( mb_strtolower( $p['label'] ) ); ?> &rarr;</a>
-											</div>
-											<?php if ( $p['prices'] ) : ?>
-												<div class="mm__col">
-													<span class="mm__title">Pris</span>
-													<?php foreach ( $p['prices'] as [ $label, $url ] ) : ?>
-														<a href="<?php echo esc_url( $url ); ?>" rel="nofollow"><?php echo esc_html( $label ); ?></a>
-													<?php endforeach; ?>
-												</div>
-											<?php endif; ?>
-										<?php else : ?>
-											<?php // Ingen underkategorier: pris står i midten, så panelet ikke ser tomt ud. ?>
-											<div class="mm__col">
-												<span class="mm__title"><?php echo esc_html( $p['label'] ); ?> efter pris</span>
-												<?php foreach ( $p['prices'] as [ $label, $url ] ) : ?>
-													<a href="<?php echo esc_url( $url ); ?>" rel="nofollow"><?php echo esc_html( $label ); ?></a>
-												<?php endforeach; ?>
-												<a href="<?php echo esc_url( $p['url'] ); ?>" class="mm__more">Se alle &rarr;</a>
-											</div>
-										<?php endif; ?>
-										<a href="<?php echo esc_url( $p['tilbud'] ); ?>" class="mm__promo">
-											<img src="<?php echo esc_url( $p['img'] ); ?>"<?php echo playform_srcset( (string) $p['img'], '320px' ); // phpcs:ignore ?> alt="" loading="lazy">
-											<span class="mm__promo-body"><span class="mm__promo-title">Tilbud på <?php echo esc_html( mb_strtolower( $p['label'] ) ); ?></span><span class="mm__promo-sub">Aktuelle tilbud fra butikkerne</span></span>
-											<span class="mm__promo-arrow" aria-hidden="true"><?php echo playform_icon( 'arrow-right', 18, 1.4 ); // phpcs:ignore ?></span>
-										</a>
-									</div>
-								<?php endforeach; ?>
+								<div class="mm__col">
+									<span class="mm__title">Købsguides</span>
+									<?php foreach ( $item['guides'] as [ $label, $url ] ) : ?>
+										<a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?></a>
+									<?php endforeach; ?>
+									<a href="<?php echo esc_url( playform_guide_url() ); ?>" class="mm__more">Alle købsguides &rarr;</a>
+								</div>
+								<a href="<?php echo esc_url( $item['tilbud'] ); ?>" class="mm__promo">
+									<img src="<?php echo esc_url( $item['img'] ); ?>"<?php echo playform_srcset( (string) $item['img'], '560px' ); // phpcs:ignore ?> alt="" loading="lazy">
+									<span class="mm__promo-body"><span class="mm__promo-title">Tilbud på <?php echo esc_html( mb_strtolower( $item['slug'] === 'fiskeri' ? 'fiskeri' : $item['label'] ) ); ?></span><span class="mm__promo-sub">Aktuelle tilbud fra butikkerne</span></span>
+									<span class="mm__promo-arrow" aria-hidden="true"><?php echo playform_icon( 'arrow-right', 18, 1.4 ); // phpcs:ignore ?></span>
+								</a>
 							</div>
 						</div>
 					</div>

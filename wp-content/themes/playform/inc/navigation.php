@@ -204,8 +204,37 @@ function playform_is_tilbud_page(): bool {
 }
 
 /**
- * Topmenuen. Hvert punkt: label, slug, url og 'primary' = kategorierne i venstre kolonne. Hver af dem har
- * 'subs' (midterkolonnen), 'prices' (højre kolonne) og 'tilbud' (link til Tilbud på …).
+ * Topmenuen (ejerens valg 29. dec. 2026): seks punkter med 5-6 underkategorier og 2-3 købsguides hver, så den interne
+ * linkværdi samles på de sider, folk søger efter. De øvrige underkategorier står
+ * som faner på hovedkategorien; Vandsport (og Jagt for sig selv) ligger i sidefoden og mobilmenuen.
+ * playform_menu_spec() har fortsat alle 8 hovedkategorier – den styrer URL-regler, så den må ikke skæres ned.
+ */
+function playform_menu_top(): array {
+	return [
+		[ 'camping', 'Camping', [ 'telte', 'soveposer', 'liggeunderlag', 'haengekoejer', 'campingmoebler', 'tarp-shelter' ], [ 'familietelt' => 'Bedste familietelt', 'sovepose' => 'Bedste sovepose', 'campingstol' => 'Bedste campingstol' ] ],
+		[ 'friluftskoekken', 'Friluftskøkken', [ 'stormkoekken', 'kogegrej', 'grill', 'koeletasker', 'baal', 'vandfilter' ], [ 'lille-grill-transportabel' => 'Bedste transportable grill', 'bedste-koelebox' => 'Bedste køleboks', 'baalfad' => 'Bedste bålfad' ] ],
+		[ 'rygsaekke', 'Rygsække', [ 'vandrerygsaekke', 'dagsrygsaekke', 'duffelbags' ], [ 'vandrerygsaek' => 'Bedste vandrerygsæk', 'bedste-dagsrygsaek' => 'Bedste dagsrygsæk' ] ],
+		[ 'fodtoej', 'Fodtøj', [ 'vandrestoevler', 'vandresko' ], [ 'vandrestoevler' => 'Bedste vandrestøvler' ] ],
+		[ 'udstyr', 'Udstyr', [ 'kikkerter', 'pandelamper', 'lommelygter', 'knive', 'multitools', 'vandrestave' ], [ 'bedste-kikkert' => 'Bedste kikkert', 'bedste-pandelampe' => 'Bedste pandelampe', 'lommelygte' => 'Bedste lommelygte' ] ],
+		[ 'fiskeri', 'Fiskeri & jagt', [ 'fiskestaenger', 'fiskehjul', 'waders', 'jagttoej', 'jagtoptik', 'jagtstoevler' ], [ 'bedste-waders' => 'Bedste waders', 'termisk-kikkert' => 'Bedste termiske kikkert', 'vildtkamera' => 'Bedste vildtkamera' ], 'jagt' ],
+	];
+}
+
+/** Hovedkategorier, der ikke står i topmenuen (sidefod og mobilmenu). */
+function playform_menu_rest(): array {
+	$out = [];
+	foreach ( [ 'jagt', 'vandsport' ] as $slug ) {
+		$t = get_term_by( 'slug', $slug, 'product_cat' );
+		if ( $t instanceof WP_Term && $t->count > 0 ) {
+			$out[] = [ playform_cat_label( $t ), playform_category_url( $slug ), $slug ];
+		}
+	}
+	return $out;
+}
+
+/**
+ * Topmenuens data. Hvert punkt: label, slug, url, tilbud, 'all' = "Se alle"-links, 'primary' = underkategorier
+ * og 'guides' = [ navn, url ].
  *
  * @return array<int,array>
  */
@@ -215,47 +244,39 @@ function playform_menu(): array {
 		return $menu;
 	}
 	$menu = [];
-	foreach ( playform_menu_spec() as [ $slug, $cats ] ) {
+	foreach ( playform_menu_top() as $def ) {
+		[ $slug, $label, $cats, $guides ] = $def;
 		$term = get_term_by( 'slug', $slug, 'product_cat' );
 		if ( ! $term ) {
 			continue;
 		}
-		if ( $cats === null ) {
-			$cats = array_map( static fn( $s ) => $s[1]['sub'], playform_sub_links( $slug ) );
-			// Ingen underkategorier (fx Pizzaskærere): vis kategorien selv, så menupanelet ikke står tomt.
-			$cats = $cats ?: [ $slug ];
-		}
 		$primary = [];
-		foreach ( $cats as $c ) {
-			$cslug = is_array( $c ) ? $c[0] : $c;
-			$ct    = get_term_by( 'slug', $cslug, 'product_cat' );
-			if ( ! $ct || $ct->count < 1 ) {
-				continue;
+		foreach ( $cats as $cslug ) {
+			$ct = get_term_by( 'slug', $cslug, 'product_cat' );
+			if ( $ct && $ct->count > 0 ) {
+				$primary[] = [ 'label' => playform_cat_label( $ct ), 'slug' => $cslug, 'url' => playform_category_url( $cslug ), 'tilbud' => playform_tilbud_url( $ct ), 'img' => playform_category_image( $cslug, $slug ), 'subs' => [], 'prices' => [] ];
 			}
-			$subs = [];
-			foreach ( playform_sub_links( $cslug ) as [ $sl, $args ] ) {
-				$subs[] = [ $sl, playform_category_url( $args['sub'] ) ];
+		}
+		$all = [];
+		foreach ( array_filter( [ $slug, $def[4] ?? '' ] ) as $a ) {
+			$t = get_term_by( 'slug', $a, 'product_cat' );
+			if ( $t ) {
+				$all[] = [ 'Se alt i ' . mb_strtolower( playform_cat_label( $t ) ), playform_category_url( $a ) ];
 			}
-			$prices = [];
-			foreach ( playform_price_ranges( $ct ) as [ $pl, $key ] ) {
-				$prices[] = [ $pl, playform_category_url( $cslug, [ 'pris' => $key ] ) ];
-			}
-			$primary[] = [
-				'label'  => playform_cat_label( $ct ),
-				'slug'   => $cslug,
-				'url'    => playform_category_url( $cslug ),
-				'tilbud' => playform_tilbud_url( $ct ),
-				'img'    => playform_category_image( $cslug, $slug ),
-				'subs'   => $subs,
-				'prices' => $prices,
-			];
+		}
+		$links = [];
+		foreach ( $guides as $g => $name ) {
+			$links[] = [ $name, home_url( "/$g/" ) ];
 		}
 		$menu[] = [
-			'label'   => playform_cat_label( $term ),
+			'label'   => $label,
 			'slug'    => $slug,
 			'url'     => playform_category_url( $slug ),
 			'tilbud'  => playform_tilbud_url( $term ),
+			'img'     => playform_category_image( $slug ),
+			'all'     => $all,
 			'primary' => $primary,
+			'guides'  => $links,
 		];
 	}
 	return $menu;

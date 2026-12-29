@@ -10,8 +10,9 @@
 			</div>
 			<div class="foot__col">
 				<span class="foot__title">Kategorier</span>
-				<?php foreach ( array_slice( playform_menu(), 0, 7 ) as $item ) : ?>
-					<a href="<?php echo esc_url( playform_category_url( $item['slug'] ) ); ?>"><?php echo esc_html( $item['label'] ); ?></a>
+				<?php foreach ( playform_menu_spec() as [ $slug ] ) : ?>
+					<?php $t = get_term_by( 'slug', $slug, 'product_cat' ); ?>
+					<?php if ( $t instanceof WP_Term ) : ?><a href="<?php echo esc_url( playform_category_url( $slug ) ); ?>"><?php echo esc_html( playform_cat_label( $t ) ); ?></a><?php endif; ?>
 				<?php endforeach; ?>
 			</div>
 			<div class="foot__col">

@@ -100,6 +100,7 @@
 				var was = panel.getAttribute('style') || '';
 				panel.style.cssText = 'display:block;visibility:hidden;pointer-events:none';
 				inner.style.minHeight = '0';
+				max = Math.max(max, inner.offsetHeight);
 				var active = inner.querySelector('.mm__pane.is-active');
 				inner.querySelectorAll('.mm__pane').forEach(function (pane) {
 					inner.querySelectorAll('.mm__pane').forEach(function (x) { x.classList.toggle('is-active', x === pane); });

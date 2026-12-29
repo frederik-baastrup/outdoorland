@@ -64,7 +64,9 @@ add_filter(
 		$empty_offers = playform_is_tilbud_page() && ! playform_catalog_state()['total'];
 		// Også en kategori uden produkter lige nu (fx ny underkategori før importen) skal ikke i Google som tom side.
 		$empty_cat = ! $noise && is_tax( 'product_cat' ) && ! playform_catalog_state()['total'];
-		if ( $noise || is_search() || $empty_offers || $empty_cat ) {
+		// Tilbudssider pr. kategori viser de samme varer som kategorien: kun den samlede /tilbud/ i Google (29. dec. 2026).
+		$cat_offers = playform_is_tilbud_page() && is_tax( 'product_cat' );
+		if ( $noise || is_search() || $empty_offers || $empty_cat || $cat_offers ) {
 			$robots['noindex'] = true;
 			$robots['follow']  = true;
 			unset( $robots['max-image-preview'] );
@@ -231,8 +233,9 @@ function playform_front_og_image(): string {
 /** Må produktet i Google? Kun med egen, godkendt tekst (ellers er siden tynd: specifikationer og pris). */
 function playform_product_indexable( int $id ): bool {
 	// 14. dec. 2026 (som Kitzhen 12. dec.: Outdoorland har kun ca. 55 visninger om dagen i Google trods 11.000 sider i sitemap): kun produktsider med egen tekst, som folk
-	// søger på og køber, må i Google: prissammenligning (2+ butikker), valgt i en købsguide, fra 500 kr, eller klikket videre
+	// søger på og køber, må i Google: prissammenligning (2+ butikker), valgt i en købsguide eller klikket videre
 	// til butikken inden for 90 dage. Billige småting uden klik bliver på sitet (noindex, follow) og ude af sitemap.
+	// 29. dec. 2026: reglen "alt fra 500 kr" er fjernet (som Kitzhen).
 	// Udsolgt: bliver i Google de første 30 dage (varen kommer ofte hurtigt igen), så siden ikke svinger ind og ud.
 	if ( get_post_meta( $id, '_pf_ai_status', true ) !== 'approved' ) {
 		return false;
@@ -244,7 +247,6 @@ function playform_product_indexable( int $id ): bool {
 		}
 	}
 	return (int) get_post_meta( $id, '_pf_shop_count', true ) >= 2
-		|| (float) get_post_meta( $id, '_price', true ) >= 500
 		|| in_array( (string) get_post_meta( $id, '_pf_ean', true ), playform_guide_eans(), true )
 		|| isset( playform_clicked_slugs()[ (string) get_post_field( 'post_name', $id ) ] );
 }
@@ -253,11 +255,11 @@ function playform_product_indexable( int $id ): bool {
 function playform_clicked_slugs(): array {
 	static $set = null;
 	if ( null === $set ) {
-		$set = get_transient( 'playform_clicked_slugs' );
+		$set = get_transient( 'playform_clicked_slugs_v2' );
 		if ( ! is_array( $set ) ) {
 			global $wpdb;
-			$set = array_fill_keys( (array) $wpdb->get_col( "SELECT DISTINCT item FROM {$wpdb->prefix}pf_clicks WHERE day >= DATE_SUB(CURDATE(), INTERVAL 90 DAY)" ), true ); // phpcs:ignore
-			set_transient( 'playform_clicked_slugs', $set, 12 * HOUR_IN_SECONDS );
+			$set = array_fill_keys( (array) $wpdb->get_col( "SELECT DISTINCT item FROM {$wpdb->prefix}pf_clicks WHERE day >= GREATEST( DATE_SUB(CURDATE(), INTERVAL 90 DAY), '2026-12-19' )" ), true ); // før 19. dec. talte robotter med // phpcs:ignore
+			set_transient( 'playform_clicked_slugs_v2', $set, 12 * HOUR_IN_SECONDS );
 		}
 	}
 	return $set;
@@ -290,7 +292,7 @@ add_filter(
 	'wp_sitemaps_posts_query_args',
 	static function ( array $args, string $post_type ): array {
 		if ( 'product' === $post_type ) {
-			$or = [ 'relation' => 'OR', [ 'key' => '_pf_shop_count', 'value' => 2, 'compare' => '>=', 'type' => 'NUMERIC' ], [ 'key' => '_price', 'value' => 500, 'compare' => '>=', 'type' => 'NUMERIC' ] ];
+			$or = [ 'relation' => 'OR', [ 'key' => '_pf_shop_count', 'value' => 2, 'compare' => '>=', 'type' => 'NUMERIC' ] ];
 			if ( playform_guide_eans() ) {
 				$or[] = [ 'key' => '_pf_ean', 'value' => playform_guide_eans(), 'compare' => 'IN' ];
 			}

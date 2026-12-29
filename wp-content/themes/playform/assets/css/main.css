@@ -1937,3 +1937,7 @@ html { scroll-behavior: smooth; }
 .about__who span:not(.avatar-pf) { font-size: 14px; color: var(--muted-2, var(--muted)); }
 .about__who a { margin-top: 6px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .about .specs { margin-top: 24px; }
+
+/* Topmenuen: underkategorier | købsguides | tilbud (29. dec. 2026) */
+.mm__inner--flat { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1.8fr); }
+.mm__inner--flat .mm__promo { grid-column: 3; }

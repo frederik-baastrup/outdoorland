@@ -49,6 +49,15 @@ $head = static function ( string $title ) use ( $back ): void {
 						</a>
 					</li>
 				<?php endforeach; ?>
+				<?php foreach ( playform_menu_rest() as [ $label, $url, $slug ] ) : ?>
+					<li>
+						<a class="dr__row" href="<?php echo esc_url( $url ); ?>">
+							<?php echo $row_img( playform_category_thumb( $slug ) ); // phpcs:ignore ?>
+							<span class="dr__name"><?php echo esc_html( $label ); ?></span>
+							<?php echo $chev; // phpcs:ignore ?>
+						</a>
+					</li>
+				<?php endforeach; ?>
 				<li>
 					<a class="dr__row dr__row--sale" href="<?php echo esc_url( playform_tilbud_url() ); ?>">
 						<span class="dr__thumb dr__thumb--icon"><?php echo playform_icon( 'tag', 20, 1.5 ); // phpcs:ignore ?></span>
@@ -78,7 +87,9 @@ $head = static function ( string $title ) use ( $back ): void {
 			?>
 			<section class="dr__view" data-view="m-<?php echo esc_attr( $item['slug'] ); ?>">
 				<?php $head( $item['label'] ); ?>
-				<a class="dr__all" href="<?php echo esc_url( $item['url'] ); ?>">Se alle <?php echo esc_html( mb_strtolower( $item['label'] ) ); ?><?php echo $chev; // phpcs:ignore ?></a>
+				<?php foreach ( $item['all'] as [ $label, $url ] ) : ?>
+					<a class="dr__all" href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?><?php echo $chev; // phpcs:ignore ?></a>
+				<?php endforeach; ?>
 				<ul class="dr__list<?php echo $use_thumbs ? ' dr__list--big' : ''; ?>">
 					<?php foreach ( $item['primary'] as $i => $p ) : ?>
 						<?php $deeper = $p['subs'] || $p['prices']; ?>
@@ -91,7 +102,13 @@ $head = static function ( string $title ) use ( $back ): void {
 						</li>
 					<?php endforeach; ?>
 				</ul>
-				<?php $promo( $item['tilbud'], $item['label'], playform_category_image( $item['slug'] ) ); ?>
+				<span class="dr__label">Købsguides</span>
+				<ul class="dr__list dr__list--small">
+					<?php foreach ( $item['guides'] as [ $label, $url ] ) : ?>
+						<li><a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $label ); ?></a></li>
+					<?php endforeach; ?>
+				</ul>
+				<?php $promo( $item['tilbud'], 'fiskeri' === $item['slug'] ? 'fiskeri' : $item['label'], playform_category_image( $item['slug'] ) ); ?>
 			</section>
 		<?php endforeach; ?>
 
