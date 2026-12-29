@@ -8,29 +8,24 @@ return [
 	'excerpt' => 'Outdoorland samler udstyr til camping, vandring, fiskeri og jagt fra de butikker, vi samarbejder med. Læs, hvem der driver siden, og hvordan den fungerer.',
 	'labels'  => [ 'more' => 'Se profil og artikler', 'owner' => 'Ejer', 'editor' => 'Ansvarlig redaktør', 'shops' => 'Butikker, vi samarbejder med', 'shops_url' => '/vores-butikker/', 'contact' => 'Kontakt' ],
 	'html'    => <<<'HTML'
-<p class="lead">Det forkerte telt opdager man som regel først, når det regner. Outdoorland er lavet, så du kan sammenligne udstyret hjemme i sofaen, mens der stadig er tid til at vælge om.</p>
+<p class="lead">Outdoorland er for dig, der hellere vil være ude end inde. Vi samler udstyr til camping, vandring, vandsport, fiskeri og jagt fra en lang række danske butikker.</p>
 
-<h2>Fra soveposer til fiskehjul</h2>
-<p>Siden dækker camping, friluftskøkken, rygsække, vandrestøvler, vandsport, fiskeri og jagt. Udstyret kommer fra <a href="/vores-butikker/">de butikker, vi har en aftale med</a>. Mange af dem er specialbutikker, som man ikke nødvendigvis støder på, når man søger bredt.</p>
-<p>Ved du ikke, hvad du skal kigge efter, så find <a href="/koebsguide/">en købsguide</a> til emnet. Der står, hvad der er værd at betale for, og hvornår den billige model er rigelig.</p>
+<h2>Hvad er Outdoorland?</h2>
+<p>Friluftsliv kan være en nat i telt med børnene, en uge på vandretur eller en tidlig morgen ved åen. Outdoorland samler udstyret til det hele på ét sted, så du kan planlægge turen uden at skulle lede i mange forskellige shops.</p>
+<p>Hos os finder du telte, soveposer, rygsække, vandrestøvler, friluftskøkkener, fiskegrej og jagtudstyr fra <a href="/vores-butikker/">de butikker, vi samarbejder med</a>. Flere af dem er mindre specialbutikker med stor viden om deres felt. Priser og lagerstatus opdateres hver dag.</p>
+
+<h2>Få hjælp til at pakke rigtigt</h2>
+<p>Hvor stort skal teltet være til fire personer? Hvilken kølebokstype passer til din ferie? Den slags svarer vi på i <a href="/koebsguide/">købsguiderne</a>, som hjælper dig med at vælge ud fra den tur, du skal på.</p>
 
 <h2>Hvem har lavet Outdoorland?</h2>
 {WHO}
-<p>Det har Frederik Jensen. Han er redaktør og ejer af virksomheden Mondae, som siden hører under. Outdoorland er uafhængig af de butikker og mærker, du finder på siden.</p>
+<p>Frederik Jensen er redaktør og har bygget Outdoorland som en del af sin virksomhed, Mondae. Idéen er at gøre vejen fra lysten til en tur til en pakket rygsæk så kort som muligt.</p>
 
-<h2>Sådan bliver indholdet til</h2>
-<ul>
-<li>Pris og lagerstatus henter vi hver dag i butikkernes egne data.</li>
-<li>Købsguiderne sammenligner specifikationer, pris og anmeldelser fra andre. Vi har ikke haft udstyret med på tur, og det skjuler vi ikke. Metoden står <a href="/saadan-vaelger-vi-produkter/">her</a>.</li>
-<li>Teksterne skrives med AI. Den må kun bruge oplysninger, der findes i forvejen, og redaktøren hæfter for resultatet.</li>
-<li>Betalte artikler får mærket "Annonce", så du altid kan se forskel.</li>
-</ul>
+<h2>Fra Outdoorland til butikken</h2>
+<p>Finder du noget, du vil have med på tur, fører linket dig til butikken, hvor du køber det. Butikken betaler os en provision, og derfor er siden gratis at bruge. Du kan læse mere om <a href="/saadan-vaelger-vi-produkter/">udvælgelsen af produkter</a> og om, <a href="/saadan-tjener-vi-penge/">hvordan vi tjener penge</a>.</p>
 
-<h2>Hvad koster det dig?</h2>
-<p>Ingenting. Butikken betaler os en provision, hvis du handler efter et klik herfra, og din pris er uændret. Vil du have hele forklaringen, så læs <a href="/saadan-tjener-vi-penge/">Sådan tjener vi penge</a>.</p>
-
-<h2>Kontakt Outdoorland</h2>
-<p>Ris, ros og rettelser er velkomne på {MAIL}. Driver du en butik og vil have dit udstyr med, kan du bruge samme adresse. Ordrer og reklamationer klarer du direkte med butikken.</p>
+<h2>Skriv til os</h2>
+<p>Har du et forslag til en guide, eller driver du en butik med udstyr til friluftsliv? Så kontakt os på {MAIL}.</p>
 {FACTS}
 HTML,
 ];
